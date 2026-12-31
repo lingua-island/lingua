@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "bookId": "the-wonderful-wizard-of-oz",
+  "chapterId": "front-01",
+  "order": 1,
+  "group": "front",
+  "type": "introduction",
+  "title": "Introduction",
+  "wordCount": 183,
+  "paragraphCount": 4,
+  "blockCount": 4,
+  "sourceFile": "OEBPS/4219894926018364867_55-h-1.htm.xhtml",
+  "sourceAnchor": "chap00",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Folklore, legends, myths and fairy tales have followed childhood through the ages, for every healthy youngster has a wholesome and instinctive love for stories fantastic, marvelous and manifestly unreal. The winged fairies of Grimm and Andersen have brought more happiness to childish hearts than all other human creations.",
+      "id": "the-wonderful-wizard-of-oz-front-01-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Yet the old time fairy tale, having served for generations, may now be classed as “historical” in the children’s library; for the time has come for a series of newer “wonder tales” in which the stereotyped genie, dwarf and fairy are eliminated, together with all the horrible and blood-curdling incidents devised by their authors to point a fearsome moral to each tale. Modern education includes morality; therefore the modern child seeks only entertainment in its wonder tales and gladly dispenses with all disagreeable incident.",
+      "id": "the-wonderful-wizard-of-oz-front-01-p0002"
+    },
+    {
+      "type": "p",
+      "text": "Having this thought in mind, the story of “The Wonderful Wizard of Oz” was written solely to please children of today. It aspires to being a modernized fairy tale, in which the wonderment and joy are retained and the heartaches and nightmares are left out.",
+      "id": "the-wonderful-wizard-of-oz-front-01-p0003"
+    },
+    {
+      "type": "p",
+      "text": "L. Frank Baum\nChicago, April, 1900.",
+      "id": "the-wonderful-wizard-of-oz-front-01-p0004"
+    }
+  ]
+}

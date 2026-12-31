@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "bookId": "the-wonderful-wizard-of-oz",
+  "chapterId": "024",
+  "order": 25,
+  "group": "chapter",
+  "type": "chapter",
+  "title": "Chapter XXIV Home Again",
+  "wordCount": 74,
+  "paragraphCount": 3,
+  "blockCount": 3,
+  "sourceFile": "OEBPS/4219894926018364867_55-h-25.htm.xhtml",
+  "sourceAnchor": "chap24",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Aunt Em had just come out of the house to water the cabbages when she looked up and saw Dorothy running toward her.",
+      "id": "the-wonderful-wizard-of-oz-024-p0001"
+    },
+    {
+      "type": "p",
+      "text": "“My darling child!” she cried, folding the little girl in her arms and covering her face with kisses. “Where in the world did you come from?”",
+      "id": "the-wonderful-wizard-of-oz-024-p0002"
+    },
+    {
+      "type": "p",
+      "text": "“From the Land of Oz,” said Dorothy gravely. “And here is Toto, too. And oh, Aunt Em! I’m so glad to be at home again!”",
+      "id": "the-wonderful-wizard-of-oz-024-p0003"
+    }
+  ]
+}
