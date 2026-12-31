@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "287",
+  "order": 289,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Fox and the Bramble",
+  "wordCount": 81,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-290.htm.xhtml",
+  "sourceAnchor": "chap287",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A FOX was mounting a hedge when he lost his footing and caught hold of a Bramble to save himself. Having pricked and grievously torn the soles of his feet, he accused the Bramble because, when he had fled to her for assistance, she had used him worse than the hedge itself. The Bramble, interrupting him, said, “But you really must have been out of your senses to fasten yourself on me, who am myself always accustomed to fasten upon others.”",
+      "id": "aesops-fables-287-p0001"
+    }
+  ]
+}

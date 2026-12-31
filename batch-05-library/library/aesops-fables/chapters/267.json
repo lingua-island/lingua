@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "267",
+  "order": 269,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Dogs and the Hides",
+  "wordCount": 45,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-270.htm.xhtml",
+  "sourceAnchor": "chap267",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "SOME DOGS famished with hunger saw a number of cowhides steeping in a river. Not being able to reach them, they agreed to drink up the river, but it happened that they burst themselves with drinking long before they reached the hides.",
+      "id": "aesops-fables-267-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Attempt not impossibilities.",
+      "id": "aesops-fables-267-p0002"
+    }
+  ]
+}

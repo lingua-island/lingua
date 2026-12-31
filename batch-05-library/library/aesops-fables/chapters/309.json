@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "309",
+  "order": 311,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Crow and the Serpent",
+  "wordCount": 59,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-312.htm.xhtml",
+  "sourceAnchor": "chap309",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A CROW in great want of food saw a Serpent asleep in a sunny nook, and flying down, greedily seized him. The Serpent, turning about, bit the Crow with a mortal wound. In the agony of death, the bird exclaimed: “O unhappy me! who have found in that which I deemed a happy windfall the source of my destruction.”",
+      "id": "aesops-fables-309-p0001"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "304",
+  "order": 306,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Eagle and the Beetle",
+  "wordCount": 126,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-307.htm.xhtml",
+  "sourceAnchor": "chap304",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "THE EAGLE and the Beetle were at enmity together, and they destroyed one another’s nests. The Eagle gave the first provocation in seizing upon and in eating the young ones of the Beetle. The Beetle got by stealth at the Eagle’s eggs, and rolled them out of the nest, and followed the Eagle even into the presence of Jupiter. On the Eagle making his complaint, Jupiter ordered him to make his nest in his lap; and while Jupiter had the eggs in his lap, the Beetle came flying about him, and Jupiter rising up unawares, to drive him away from his head, threw down the eggs, and broke them.",
+      "id": "aesops-fables-304-p0001"
+    },
+    {
+      "type": "p",
+      "text": "The weak often revenge themselves on those who use them ill, even though they be more powerful.",
+      "id": "aesops-fables-304-p0002"
+    }
+  ]
+}

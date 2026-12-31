@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "253",
+  "order": 255,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Sparrow and the Hare",
+  "wordCount": 82,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-256.htm.xhtml",
+  "sourceAnchor": "chap253",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A HARE pounced upon by an eagle sobbed very much and uttered cries like a child. A Sparrow upbraided her and said, “Where now is thy remarkable swiftness of foot? Why were your feet so slow?” While the Sparrow was thus speaking, a hawk suddenly seized him and killed him. The Hare was comforted in her death, and expiring said, “Ah! you who so lately, when you supposed yourself safe, exulted over my calamity, have now reason to deplore a similar misfortune.”",
+      "id": "aesops-fables-253-p0001"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "296",
+  "order": 298,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Viper and the File",
+  "wordCount": 72,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-299.htm.xhtml",
+  "sourceAnchor": "chap296",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A VIPER, entering the workshop of a smith, sought from the tools the means of satisfying his hunger. He more particularly addressed himself to a File, and asked of him the favour of a meal. The File replied, “You must indeed be a simple-minded fellow if you expect to get anything from me, who am accustomed to take from everyone, and never to give anything in return.”",
+      "id": "aesops-fables-296-p0001"
+    },
+    {
+      "type": "p",
+      "text": "The covetous are poor givers.",
+      "id": "aesops-fables-296-p0002"
+    }
+  ]
+}

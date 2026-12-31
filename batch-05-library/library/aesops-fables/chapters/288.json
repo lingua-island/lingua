@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "288",
+  "order": 290,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Ass and the Charger",
+  "wordCount": 78,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-291.htm.xhtml",
+  "sourceAnchor": "chap288",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "AN ASS congratulated a Horse on being so ungrudgingly and carefully provided for, while he himself had scarcely enough to eat and not even that without hard work. But when war broke out, a heavily armed soldier mounted the Horse, and riding him to the charge, rushed into the very midst of the enemy. The Horse was wounded and fell dead on the battlefield. Then the Ass, seeing all these things, changed his mind, and commiserated the Horse.",
+      "id": "aesops-fables-288-p0001"
+    }
+  ]
+}

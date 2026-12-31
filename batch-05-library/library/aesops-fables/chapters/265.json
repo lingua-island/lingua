@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "265",
+  "order": 267,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Gnat and the Bull",
+  "wordCount": 77,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-268.htm.xhtml",
+  "sourceAnchor": "chap265",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A GNAT settled on the horn of a Bull, and sat there a long time. Just as he was about to fly off, he made a buzzing noise, and inquired of the Bull if he would like him to go. The Bull replied, “I did not know you had come, and I shall not miss you when you go away.”",
+      "id": "aesops-fables-265-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Some men are of more consequence in their own eyes than in the eyes of their neighbors.",
+      "id": "aesops-fables-265-p0002"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "282",
+  "order": 284,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Hen and the Swallow",
+  "wordCount": 48,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-285.htm.xhtml",
+  "sourceAnchor": "chap282",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A HEN finding the eggs of a viper and carefully keeping them warm, nourished them into life. A Swallow, observing what she had done, said, “You silly creature! why have you hatched these vipers which, when they shall have grown, will inflict injury on all, beginning with yourself?”",
+      "id": "aesops-fables-282-p0001"
+    }
+  ]
+}

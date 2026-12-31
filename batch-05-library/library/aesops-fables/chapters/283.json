@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "283",
+  "order": 285,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Rose and the Amaranth",
+  "wordCount": 80,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-286.htm.xhtml",
+  "sourceAnchor": "chap283",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "AN AMARANTH planted in a garden near a Rose-Tree, thus addressed it: “What a lovely flower is the Rose, a favourite alike with Gods and with men. I envy you your beauty and your perfume.” The Rose replied, “I indeed, dear Amaranth, flourish but for a brief season! If no cruel hand pluck me from my stem, yet I must perish by an early doom. But thou art immortal and dost never fade, but bloomest for ever in renewed youth.”",
+      "id": "aesops-fables-283-p0001"
+    }
+  ]
+}

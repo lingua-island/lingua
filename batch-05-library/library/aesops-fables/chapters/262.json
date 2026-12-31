@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "262",
+  "order": 264,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Bitch and Her Whelps",
+  "wordCount": 74,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-265.htm.xhtml",
+  "sourceAnchor": "chap262",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A BITCH, ready to whelp, earnestly begged a shepherd for a place where she might litter. When her request was granted, she besought permission to rear her puppies in the same spot. The shepherd again consented. But at last the Bitch, protected by the bodyguard of her Whelps, who had now grown up and were able to defend themselves, asserted her exclusive right to the place and would not permit the shepherd to approach.",
+      "id": "aesops-fables-262-p0001"
+    }
+  ]
+}

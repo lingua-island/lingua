@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "242",
+  "order": 244,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Dog’s House",
+  "wordCount": 73,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-245.htm.xhtml",
+  "sourceAnchor": "chap242",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "IN THE WINTERTIME, a Dog curled up in as small a space as possible on account of the cold, determined to make himself a house. However when the summer returned again, he lay asleep stretched at his full length and appeared to himself to be of a great size. Now he considered that it would be neither an easy nor a necessary work to make himself such a house as would accommodate him.",
+      "id": "aesops-fables-242-p0001"
+    }
+  ]
+}

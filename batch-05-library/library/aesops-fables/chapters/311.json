@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "311",
+  "order": 313,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Olive-Tree and the Fig-Tree",
+  "wordCount": 80,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-314.htm.xhtml",
+  "sourceAnchor": "chap311",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "THE OLIVE-TREE ridiculed the Fig-Tree because, while she was green all the year round, the Fig-Tree changed its leaves with the seasons. A shower of snow fell upon them, and, finding the Olive full of foliage, it settled upon its branches and broke them down with its weight, at once despoiling it of its beauty and killing the tree. But finding the Fig-Tree denuded of leaves, the snow fell through to the ground, and did not injure it at all.",
+      "id": "aesops-fables-311-p0001"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "280",
+  "order": 282,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Thrush and the Fowler",
+  "wordCount": 67,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-283.htm.xhtml",
+  "sourceAnchor": "chap280",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A THRUSH was feeding on a myrtle-tree and did not move from it because its berries were so delicious. A Fowler observed her staying so long in one spot, and having well bird-limed his reeds, caught her. The Thrush, being at the point of death, exclaimed, “O foolish creature that I am! For the sake of a little pleasant food I have deprived myself of my life.”",
+      "id": "aesops-fables-280-p0001"
+    }
+  ]
+}

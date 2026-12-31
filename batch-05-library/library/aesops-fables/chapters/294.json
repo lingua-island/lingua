@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "294",
+  "order": 296,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Flea and the Man",
+  "wordCount": 83,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-297.htm.xhtml",
+  "sourceAnchor": "chap294",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A MAN, very much annoyed with a Flea, caught him at last, and said, “Who are you who dare to feed on my limbs, and to cost me so much trouble in catching you?” The Flea replied, “O my dear sir, pray spare my life, and destroy me not, for I cannot possibly do you much harm.” The Man, laughing, replied, “Now you shall certainly die by mine own hands, for no evil, whether it be small or large, ought to be tolerated.”",
+      "id": "aesops-fables-294-p0001"
+    }
+  ]
+}

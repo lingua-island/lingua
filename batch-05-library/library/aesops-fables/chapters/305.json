@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "305",
+  "order": 307,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The She-Goats and Their Beards",
+  "wordCount": 74,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-308.htm.xhtml",
+  "sourceAnchor": "chap305",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "THE SHE-GOATS having obtained a beard by request to Jupiter, the He-Goats were sorely displeased and made complaint that the females equaled them in dignity. “Allow them,” said Jupiter, “to enjoy an empty honour and to assume the badge of your nobler sex, so long as they are not your equals in strength or courage.”",
+      "id": "aesops-fables-305-p0001"
+    },
+    {
+      "type": "p",
+      "text": "It matters little if those who are inferior to us in merit should be like us in outside appearances.",
+      "id": "aesops-fables-305-p0002"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "255",
+  "order": 257,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Ass and His Purchaser",
+  "wordCount": 131,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-258.htm.xhtml",
+  "sourceAnchor": "chap255",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A MAN wished to purchase an Ass, and agreed with its owner that he should try out the animal before he bought him. He took the Ass home and put him in the straw-yard with his other Asses, upon which the new animal left all the others and at once joined the one that was most idle and the greatest eater of them all. Seeing this, the man put a halter on him and led him back to his owner. On being asked how, in so short a time, he could have made a trial of him, he answered, “I do not need a trial; I know that he will be just the same as the one he chose for his companion.”",
+      "id": "aesops-fables-255-p0001"
+    },
+    {
+      "type": "p",
+      "text": "A man is known by the company he keeps.",
+      "id": "aesops-fables-255-p0002"
+    }
+  ]
+}

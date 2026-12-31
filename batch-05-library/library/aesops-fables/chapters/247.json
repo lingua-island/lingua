@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "247",
+  "order": 249,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Birds, the Beasts, and the Bat",
+  "wordCount": 76,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-250.htm.xhtml",
+  "sourceAnchor": "chap247",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "THE BIRDS waged war with the Beasts, and each were by turns the conquerors. A Bat, fearing the uncertain issues of the fight, always fought on the side which he felt was the strongest. When peace was proclaimed, his deceitful conduct was apparent to both combatants. Therefore being condemned by each for his treachery, he was driven forth from the light of day, and henceforth concealed himself in dark hiding-places, flying always alone and at night.",
+      "id": "aesops-fables-247-p0001"
+    }
+  ]
+}

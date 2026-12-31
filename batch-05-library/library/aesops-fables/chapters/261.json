@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "261",
+  "order": 263,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Two Bags",
+  "wordCount": 60,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-264.htm.xhtml",
+  "sourceAnchor": "chap261",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "EVERY MAN, according to an ancient legend, is born into the world with two bags suspended from his neck all bag in front full of his neighbors’ faults, and a large bag behind filled with his own faults. Hence it is that men are quick to see the faults of others, and yet are often blind to their own failings.",
+      "id": "aesops-fables-261-p0001"
+    }
+  ]
+}

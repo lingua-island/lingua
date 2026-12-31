@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "298",
+  "order": 300,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Camel and Jupiter",
+  "wordCount": 71,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-301.htm.xhtml",
+  "sourceAnchor": "chap298",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "THE CAMEL, when he saw the Bull adorned with horns, envied him and wished that he himself could obtain the same honours. He went to Jupiter, and besought him to give him horns. Jupiter, vexed at his request because he was not satisfied with his size and strength of body, and desired yet more, not only refused to give him horns, but even deprived him of a portion of his ears.",
+      "id": "aesops-fables-298-p0001"
+    }
+  ]
+}

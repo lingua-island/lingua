@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "273",
+  "order": 275,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Trees Under the Protection of the Gods",
+  "wordCount": 110,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-276.htm.xhtml",
+  "sourceAnchor": "chap273",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "THE GODS, according to an ancient legend, made choice of certain trees to be under their special protection. Jupiter chose the oak, Venus the myrtle, Apollo the laurel, Cybele the pine, and Hercules the poplar. Minerva, wondering why they had preferred trees not yielding fruit, inquired the reason for their choice. Jupiter replied, “It is lest we should seem to covet the honour for the fruit.” But said Minerva, “Let anyone say what he will the olive is more dear to me on account of its fruit.” Then said Jupiter, “My daughter, you are rightly called wise; for unless what we do is useful, the glory of it is vain.”",
+      "id": "aesops-fables-273-p0001"
+    }
+  ]
+}

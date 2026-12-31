@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "278",
+  "order": 280,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Lion and the Eagle",
+  "wordCount": 66,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-281.htm.xhtml",
+  "sourceAnchor": "chap278",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "AN EAGLE stayed his flight and entreated a Lion to make an alliance with him to their mutual advantage. The Lion replied, “I have no objection, but you must excuse me for requiring you to find surety for your good faith, for how can I trust anyone as a friend who is able to fly away from his bargain whenever he pleases?”",
+      "id": "aesops-fables-278-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Try before you trust.",
+      "id": "aesops-fables-278-p0002"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "277",
+  "order": 279,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Manslayer",
+  "wordCount": 82,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-280.htm.xhtml",
+  "sourceAnchor": "chap277",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A MAN committed a murder, and was pursued by the relations of the man whom he murdered. On his reaching the river Nile he saw a Lion on its bank and being fearfully afraid, climbed up a tree. He found a serpent in the upper branches of the tree, and again being greatly alarmed, he threw himself into the river, where a crocodile caught him and ate him. Thus the earth, the air, and the water alike refused shelter to a murderer.",
+      "id": "aesops-fables-277-p0001"
+    }
+  ]
+}

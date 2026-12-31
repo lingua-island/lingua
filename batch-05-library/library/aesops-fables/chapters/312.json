@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "312",
+  "order": 314,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Frogs’ Complaint Against the Sun",
+  "wordCount": 76,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-315.htm.xhtml",
+  "sourceAnchor": "chap312",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "ONCE UPON A TIME, when the Sun announced his intention to take a wife, the Frogs lifted up their voices in clamor to the sky. Jupiter, disturbed by the noise of their croaking, inquired the cause of their complaint. One of them said, “The Sun, now while he is single, parches up the marsh, and compels us to die miserably in our arid homes. What will be our future condition if he should beget other suns?”",
+      "id": "aesops-fables-312-p0001"
+    }
+  ]
+}

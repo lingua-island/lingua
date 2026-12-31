@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "292",
+  "order": 294,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Lamb and the Wolf",
+  "wordCount": 56,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-295.htm.xhtml",
+  "sourceAnchor": "chap292",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A WOLF pursued a Lamb, which fled for refuge to a certain Temple. The Wolf called out to him and said, “The Priest will slay you in sacrifice, if he should catch you.” On which the Lamb replied, “It would be better for me to be sacrificed in the Temple than to be eaten by you.”",
+      "id": "aesops-fables-292-p0001"
+    }
+  ]
+}

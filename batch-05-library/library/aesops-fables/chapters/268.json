@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "268",
+  "order": 270,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Jackdaw and the Fox",
+  "wordCount": 70,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-271.htm.xhtml",
+  "sourceAnchor": "chap268",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A HALF-FAMISHED JACKDAW seated himself on a fig-tree, which had produced some fruit entirely out of season, and waited in the hope that the figs would ripen. A Fox seeing him sitting so long and learning the reason of his doing so, said to him, “You are indeed, sir, sadly deceiving yourself; you are indulging a hope strong enough to cheat you, but which will never reward you with enjoyment.”",
+      "id": "aesops-fables-268-p0001"
+    }
+  ]
+}

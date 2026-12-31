@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "249",
+  "order": 251,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Trumpeter Taken Prisoner",
+  "wordCount": 84,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-252.htm.xhtml",
+  "sourceAnchor": "chap249",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A TRUMPETER, bravely leading on the soldiers, was captured by the enemy. He cried out to his captors, “Pray spare me, and do not take my life without cause or without inquiry. I have not slain a single man of your troop. I have no arms, and carry nothing but this one brass trumpet.” “That is the very reason for which you should be put to death,” they said; “for, while you do not fight yourself, your trumpet stirs all the others to battle.”",
+      "id": "aesops-fables-249-p0001"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "310",
+  "order": 312,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Hunter and the Horseman",
+  "wordCount": 103,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-313.htm.xhtml",
+  "sourceAnchor": "chap310",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A CERTAIN HUNTER, having snared a hare, placed it upon his shoulders and set out homewards. On his way he met a man on horseback who begged the hare of him, under the pretense of purchasing it. However, when the Horseman got the hare, he rode off as fast as he could. The Hunter ran after him, as if he was sure of overtaking him, but the Horseman increased more and more the distance between them. The Hunter, sorely against his will, called out to him and said, “Get along with you! for I will now make you a present of the hare.”",
+      "id": "aesops-fables-310-p0001"
+    }
+  ]
+}
