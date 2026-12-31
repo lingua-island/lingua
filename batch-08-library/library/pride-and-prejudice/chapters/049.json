@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "bookId": "pride-and-prejudice",
+  "chapterId": "049",
+  "order": 49,
+  "group": "chapter",
+  "type": "chapter",
+  "title": "XLIX",
+  "wordCount": 2242,
+  "paragraphCount": 57,
+  "blockCount": 57,
+  "sourceFile": "text/chapter-49.xhtml",
+  "sourceAnchor": "chapter-49",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Two days after Mr. Bennet’s return, as Jane and Elizabeth were walking together in the shrubbery behind the house, they saw the housekeeper coming towards them, and, concluding that she came to call them to their mother, went forward to meet her; but, instead of the expected summons, when they approached her, she said to Miss Bennet, “I beg your pardon, madam, for interrupting you, but I was in hopes you might have got some good news from town, so I took the liberty of coming to ask.”",
+      "id": "pride-and-prejudice-049-p0001"
+    },
+    {
+      "type": "p",
+      "text": "“What do you mean, Hill? We have heard nothing from town.”",
+      "id": "pride-and-prejudice-049-p0002"
+    },
+    {
+      "type": "p",
+      "text": "“Dear madam,” cried Mrs. Hill, in great astonishment, “don’t you know there is an express come for master from Mr. Gardiner? He has been here this half hour, and master has had a letter.”",
+      "id": "pride-and-prejudice-049-p0003"
+    },
+    {
+      "type": "p",
+      "text": "Away ran the girls, too eager to get in to have time for speech. They ran through the vestibule into the breakfast room; from thence to the library;—their father was in neither; and they were on the point of seeking him upstairs with their mother, when they were met by the butler, who said—",
+      "id": "pride-and-prejudice-049-p0004"
+    },
+    {
+      "type": "p",
+      "text": "“If you are looking for my master, ma’am, he is walking towards the little copse.”",
+      "id": "pride-and-prejudice-049-p0005"
+    },
+    {
+      "type": "p",
+      "text": "Upon this information, they instantly passed through the hall once more, and ran across the lawn after their father, who was deliberately pursuing his way towards a small wood on one side of the paddock.",
+      "id": "pride-and-prejudice-049-p0006"
+    },
+    {
+      "type": "p",
+      "text": "Jane, who was not so light, nor so much in the habit of running as Elizabeth, soon lagged behind, while her sister, panting for breath, came up with him, and eagerly cried out—",
+      "id": "pride-and-prejudice-049-p0007"
+    },
+    {
+      "type": "p",
+      "text": "“Oh, Papa, what news? what news? have you heard from my uncle?”",
+      "id": "pride-and-prejudice-049-p0008"
+    },
+    {
+      "type": "p",
+      "text": "“Yes, I have had a letter from him by express.”",
+      "id": "pride-and-prejudice-049-p0009"
+    },
+    {
+      "type": "p",
+      "text": "“Well, and what news does it bring? good or bad?”",
+      "id": "pride-and-prejudice-049-p0010"
+    },
+    {
+      "type": "p",
+      "text": "“What is there of good to be expected?” said he, taking the letter from his pocket; “but perhaps you would like to read it.”",
+      "id": "pride-and-prejudice-049-p0011"
+    },
+    {
+      "type": "p",
+      "text": "Elizabeth impatiently caught it from his hand. Jane now came up.",
+      "id": "pride-and-prejudice-049-p0012"
+    },
+    {
+      "type": "p",
+      "text": "“Read it aloud,” said their father, “for I hardly know myself what it is about.”",
+      "id": "pride-and-prejudice-049-p0013"
+    },
+    {
+      "type": "letter",
+      "text": "“Gracechurch-street, Monday,\nAugust 2.",
+      "id": "pride-and-prejudice-049-p0014"
+    },
+    {
+      "type": "letter",
+      "text": "“My dear Brother,",
+      "id": "pride-and-prejudice-049-p0015"
+    },
+    {
+      "type": "letter",
+      "text": "“At last I am able to send you some tidings of my niece, and such as, upon the whole, I hope will give you satisfaction. Soon after you left me on Saturday, I was fortunate enough to find out in what part of London they were. The particulars, I reserve till we meet. It is enough to know they are discovered, I have seen them both—”",
+      "id": "pride-and-prejudice-049-p0016"
+    },
+    {
+      "type": "p",
+      "text": "“Then it is, as I always hoped,” cried Jane; “they are married!”",
+      "id": "pride-and-prejudice-049-p0017"
+    },
+    {
+      "type": "p",
+      "text": "Elizabeth read on;",
+      "id": "pride-and-prejudice-049-p0018"
+    },
+    {
+      "type": "letter",
+      "text": "“I have seen them both. They are not married, nor can I find there was any intention of being so; but if you are willing to perform the engagements which I have ventured to make on your side, I hope it will not be long before they are. All that is required of you is, to assure to your daughter, by settlement, her equal share of the five thousand pounds, secured among your children after the decease of yourself and my sister; and, moreover, to enter into an engagement of allowing her, during your life, one hundred pounds per annum. These are conditions, which, considering everything, I had no hesitation in complying with, as far as I thought myself privileged, for you. I shall send this by express, that no time may be lost in bringing me your answer. You will easily comprehend, from these particulars, that Mr. Wickham’s circumstances are not so hopeless as they are generally believed to be. The world has been deceived in that respect; and I am happy to say, there will be some little money, even when all his debts are discharged, to settle on my niece, in addition to her own fortune. If, as I conclude will be the case, you send me full powers to act in your name, throughout the whole of this business, I will immediately give directions to Haggerston for preparing a proper settlement. There will not be the smallest occasion for your coming to town again; therefore, stay quietly at Longbourn, and depend on my diligence and care. Send back your answer as soon as you can, and be careful to write explicitly. We have judged it best, that my niece should be married from this house, of which I hope you will approve. She comes to us today. I shall write again as soon as anything more is determined on. Yours, etc.",
+      "id": "pride-and-prejudice-049-p0019"
+    },
+    {
+      "type": "letter",
+      "text": "“Edw. Gardiner.”",
+      "id": "pride-and-prejudice-049-p0020"
+    },
+    {
+      "type": "p",
+      "text": "“Is it possible!” cried Elizabeth, when she had finished. “Can it be possible that he will marry her?”",
+      "id": "pride-and-prejudice-049-p0021"
+    },
+    {
+      "type": "p",
+      "text": "“Wickham is not so undeserving, then, as we have thought him;” said her sister. “My dear father, I congratulate you.”",
+      "id": "pride-and-prejudice-049-p0022"
+    },
+    {
+      "type": "p",
+      "text": "“And have you answered the letter?” said Elizabeth.",
+      "id": "pride-and-prejudice-049-p0023"
+    },
+    {
+      "type": "p",
+      "text": "“No; but it must be done soon.”",
+      "id": "pride-and-prejudice-049-p0024"
+    },
+    {
+      "type": "p",
+      "text": "Most earnestly did she then entreat him to lose no more time before he wrote.",
+      "id": "pride-and-prejudice-049-p0025"
+    },
+    {
+      "type": "p",
+      "text": "“Oh! my dear father,” she cried, “come back, and write immediately. Consider how important every moment is, in such a case.”",
+      "id": "pride-and-prejudice-049-p0026"
+    },
+    {
+      "type": "p",
+      "text": "“Let me write for you,” said Jane, “if you dislike the trouble yourself.”",
+      "id": "pride-and-prejudice-049-p0027"
+    },
+    {
+      "type": "p",
+      "text": "“I dislike it very much,” he replied; “but it must be done.”",
+      "id": "pride-and-prejudice-049-p0028"
+    },
+    {
+      "type": "p",
+      "text": "And so saying, he turned back with them, and walked towards the house.",
+      "id": "pride-and-prejudice-049-p0029"
+    },
+    {
+      "type": "p",
+      "text": "“And may I ask?” said Elizabeth, “but the terms, I suppose, must be complied with.”",
+      "id": "pride-and-prejudice-049-p0030"
+    },
+    {
+      "type": "p",
+      "text": "“Complied with! I am only ashamed of his asking so little.”",
+      "id": "pride-and-prejudice-049-p0031"
+    },
+    {
+      "type": "p",
+      "text": "“And they must marry! Yet he is such a man!”",
+      "id": "pride-and-prejudice-049-p0032"
+    },
+    {
+      "type": "p",
+      "text": "“Yes, yes, they must marry. There is nothing else to be done. But there are two things that I want very much to know:—one is, how much money your uncle has laid down, to bring it about; and the other, how I am ever to pay him.”",
+      "id": "pride-and-prejudice-049-p0033"
+    },
+    {
+      "type": "p",
+      "text": "“Money! my uncle!” cried Jane, “what do you mean, Sir?”",
+      "id": "pride-and-prejudice-049-p0034"
+    },
+    {
+      "type": "p",
+      "text": "“I mean, that no man in his senses would marry Lydia on so slight a temptation as one hundred a year during my life, and fifty after I am gone.”",
+      "id": "pride-and-prejudice-049-p0035"
+    },
+    {
+      "type": "p",
+      "text": "“That is very true,” said Elizabeth; “though it had not occurred to me before. His debts to be discharged, and something still to remain! Oh! it must be my uncle’s doings! Generous, good man, I am afraid he has distressed himself. A small sum could not do all this.”",
+      "id": "pride-and-prejudice-049-p0036"
+    },
+    {
+      "type": "p",
+      "text": "“No,” said her father, “Wickham’s a fool, if he takes her with a farthing less than ten thousand pounds. I should be sorry to think so ill of him, in the very beginning of our relationship.”",
+      "id": "pride-and-prejudice-049-p0037"
+    },
+    {
+      "type": "p",
+      "text": "“Ten thousand pounds! Heaven forbid! How is half such a sum to be repaid?”",
+      "id": "pride-and-prejudice-049-p0038"
+    },
+    {
+      "type": "p",
+      "text": "Mr. Bennet made no answer, and each of them, deep in thought, continued silent till they reached the house. Their father then went to the library to write, and the girls walked into the breakfast-room.",
+      "id": "pride-and-prejudice-049-p0039"
+    },
+    {
+      "type": "p",
+      "text": "“And they are really to be married!” cried Elizabeth, as soon as they were by themselves. “How strange this is! And for this we are to be thankful. That they should marry, small as is their chance of happiness, and wretched as is his character, we are forced to rejoice! Oh, Lydia!”",
+      "id": "pride-and-prejudice-049-p0040"
+    },
+    {
+      "type": "p",
+      "text": "“I comfort myself with thinking,” replied Jane, “that he certainly would not marry Lydia, if he had not a real regard for her. Though our kind uncle has done something towards clearing him, I cannot believe that ten thousand pounds, or anything like it, has been advanced. He has children of his own, and may have more. How could he spare half ten thousand pounds?”",
+      "id": "pride-and-prejudice-049-p0041"
+    },
+    {
+      "type": "p",
+      "text": "“If we are ever able to learn what Wickham’s debts have been,” said Elizabeth, “and how much is settled on his side on our sister, we shall exactly know what Mr. Gardiner has done for them, because Wickham has not sixpence of his own. The kindness of my uncle and aunt can never be requited. Their taking her home, and affording her their personal protection and countenance, is such a sacrifice to her advantage as years of gratitude cannot enough acknowledge. By this time she is actually with them! If such goodness does not make her miserable now, she will never deserve to be happy! What a meeting for her, when she first sees my aunt!”",
+      "id": "pride-and-prejudice-049-p0042"
+    },
+    {
+      "type": "p",
+      "text": "“We must endeavour to forget all that has passed on either side,” said Jane: “I hope and trust they will yet be happy. His consenting to marry her is a proof, I will believe, that he is come to a right way of thinking. Their mutual affection will steady them; and I flatter myself they will settle so quietly, and live in so rational a manner, as may in time make their past imprudence forgotten.”",
+      "id": "pride-and-prejudice-049-p0043"
+    },
+    {
+      "type": "p",
+      "text": "“Their conduct has been such,” replied Elizabeth, “as neither you, nor I, nor anybody, can ever forget. It is useless to talk of it.”",
+      "id": "pride-and-prejudice-049-p0044"
+    },
+    {
+      "type": "p",
+      "text": "It now occurred to the girls that their mother was in all likelihood perfectly ignorant of what had happened. They went to the library, therefore, and asked their father whether he would not wish them to make it known to her. He was writing, and, without raising his head, coolly replied—",
+      "id": "pride-and-prejudice-049-p0045"
+    },
+    {
+      "type": "p",
+      "text": "“Just as you please.”",
+      "id": "pride-and-prejudice-049-p0046"
+    },
+    {
+      "type": "p",
+      "text": "“May we take my uncle’s letter to read to her?”",
+      "id": "pride-and-prejudice-049-p0047"
+    },
+    {
+      "type": "p",
+      "text": "“Take whatever you like, and get away.”",
+      "id": "pride-and-prejudice-049-p0048"
+    },
+    {
+      "type": "p",
+      "text": "Elizabeth took the letter from his writing table, and they went upstairs together. Mary and Kitty were both with Mrs. Bennet: one communication would, therefore, do for all. After a slight preparation for good news, the letter was read aloud. Mrs. Bennet could hardly contain herself. As soon as Jane had read Mr. Gardiner’s hope of Lydia’s being soon married, her joy burst forth, and every following sentence added to its exuberance. She was now in an irritation as violent from delight, as she had ever been fidgety from alarm and vexation. To know that her daughter would be married was enough. She was disturbed by no fear for her felicity, nor humbled by any remembrance of her misconduct.",
+      "id": "pride-and-prejudice-049-p0049"
+    },
+    {
+      "type": "p",
+      "text": "“My dear, dear Lydia!” she cried: “This is delightful indeed!—She will be married!—I shall see her again!—She will be married at sixteen!—My good, kind brother!—I knew how it would be—I knew he would manage everything. How I long to see her! and to see dear Wickham too! But the clothes, the wedding clothes! I will write to my sister Gardiner about them directly. Lizzy, my dear, run down to your father, and ask him how much he will give her. Stay, stay, I will go myself. Ring the bell, Kitty, for Hill. I will put on my things in a moment. My dear, dear Lydia!—How merry we shall be together when we meet!”",
+      "id": "pride-and-prejudice-049-p0050"
+    },
+    {
+      "type": "p",
+      "text": "Her eldest daughter endeavoured to give some relief to the violence of these transports, by leading her thoughts to the obligations which Mr. Gardiner’s behaviour laid them all under.",
+      "id": "pride-and-prejudice-049-p0051"
+    },
+    {
+      "type": "p",
+      "text": "“For we must attribute this happy conclusion,” she added, “in a great measure, to his kindness. We are persuaded that he has pledged himself to assist Mr. Wickham with money.”",
+      "id": "pride-and-prejudice-049-p0052"
+    },
+    {
+      "type": "p",
+      "text": "“Well,” cried her mother, “it is all very right; who should do it but her own uncle? If he had not had a family of his own, I and my children must have had all his money you know, and it is the first time we have ever had anything from him, except a few presents. Well! I am so happy. In a short time, I shall have a daughter married. Mrs. Wickham! How well it sounds. And she was only sixteen last June. My dear Jane, I am in such a flutter, that I am sure I can’t write; so I will dictate, and you write for me. We will settle with your father about the money afterwards; but the things should be ordered immediately.”",
+      "id": "pride-and-prejudice-049-p0053"
+    },
+    {
+      "type": "p",
+      "text": "She was then proceeding to all the particulars of calico, muslin, and cambric, and would shortly have dictated some very plentiful orders, had not Jane, though with some difficulty, persuaded her to wait, till her father was at leisure to be consulted. One day’s delay she observed, would be of small importance; and her mother was too happy, to be quite so obstinate as usual. Other schemes too came into her head.",
+      "id": "pride-and-prejudice-049-p0054"
+    },
+    {
+      "type": "p",
+      "text": "“I will go to Meryton,” said she, “as soon as I am dressed, and tell the good, good news to my sister Philips. And as I come back, I can call on Lady Lucas and Mrs. Long. Kitty, run down and order the carriage. An airing would do me a great deal of good, I am sure. Girls, can I do anything for you in Meryton? Oh! here comes Hill. My dear Hill, have you heard the good news? Miss Lydia is going to be married; and you shall all have a bowl of punch, to make merry at her wedding.”",
+      "id": "pride-and-prejudice-049-p0055"
+    },
+    {
+      "type": "p",
+      "text": "Mrs. Hill began instantly to express her joy. Elizabeth received her congratulations amongst the rest, and then, sick of this folly, took refuge in her own room, that she might think with freedom.",
+      "id": "pride-and-prejudice-049-p0056"
+    },
+    {
+      "type": "p",
+      "text": "Poor Lydia’s situation must, at best, be bad enough; but that it was no worse, she had need to be thankful. She felt it so; and though, in looking forward, neither rational happiness nor worldly prosperity, could be justly expected for her sister; in looking back to what they had feared, only two hours ago, she felt all the advantages of what they had gained.",
+      "id": "pride-and-prejudice-049-p0057"
+    }
+  ]
+}

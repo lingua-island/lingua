@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "pride-and-prejudice",
+  "order": 2,
+  "title": "Pride and Prejudice",
+  "titleZh": "傲慢与偏见",
+  "author": "Jane Austen",
+  "authorZh": "简·奥斯汀",
+  "translator": "",
+  "description": "班纳特家有五个待嫁的女儿，新搬来的彬格莱先生与达西先生搅动了整个乡间。伊丽莎白与达西在误解、傲慢与偏见中反复试探，最终走向彼此理解。完整六十一章。",
+  "language": "en-GB",
+  "level": "B2–C1 · 文学经典",
+  "tags": [
+    "英国文学",
+    "爱情",
+    "社会"
+  ],
+  "cover": "cover.webp",
+  "coverNote": "词屿 Lingua 原创排版封面（未使用来源 edition 的封面图，避免第三方封面版权问题）。",
+  "source": {
+    "provider": "Standard Ebooks",
+    "providerUrl": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice",
+    "repoUrl": "https://github.com/standardebooks/jane-austen_pride-and-prejudice",
+    "edition": "Standard Ebooks edition · 2014-05-25（GitHub master 源文件）",
+    "editionDate": "2014-05-25",
+    "identifier": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice",
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "readingOrder": "EPUB OPF spine + EPUB nav/NCX 目录（非文件名排序）",
+    "sourceSpineDocuments": 65,
+    "sourceTocEntries": 65,
+    "excludedDocuments": [
+      {
+        "file": "text/titlepage.xhtml",
+        "reason": "版本扉页/版权页/版式页（来源与许可信息已保留在 metadata）"
+      },
+      {
+        "file": "text/imprint.xhtml",
+        "reason": "版本扉页/版权页/版式页（来源与许可信息已保留在 metadata）"
+      },
+      {
+        "file": "text/colophon.xhtml",
+        "reason": "版本扉页/版权页/版式页（来源与许可信息已保留在 metadata）"
+      },
+      {
+        "file": "text/uncopyright.xhtml",
+        "reason": "版本扉页/版权页/版式页（来源与许可信息已保留在 metadata）"
+      }
+    ],
+    "gutenbergId": null
+  },
+  "license": {
+    "status": "public-domain-us",
+    "publicDomain": true,
+    "distribution": "public",
+    "summary": "原文与插图据 Standard Ebooks 标注为美国公版（United States public domain）；Standard Ebooks 贡献者的编辑贡献以 CC0 1.0 放弃权利。其他国家和地区请自行确认当地法律。",
+    "sourceText": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "editorialContributions": "CC0 1.0 Universal Public Domain Dedication",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "provider": "Standard Ebooks",
+    "providerUrl": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice",
+    "repoUrl": "https://github.com/standardebooks/jane-austen_pride-and-prejudice",
+    "edition": "Standard Ebooks edition · 2014-05-25（GitHub master 源文件）",
+    "editionDate": "2014-05-25",
+    "identifier": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice",
+    "attribution": "Text & artwork: Standard Ebooks (https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice); original edition by Jane Austen."
+  },
+  "illustrations": "本书正文无插图。",
+  "translation": {
+    "included": false,
+    "coverage": 0,
+    "note": "公开书库仅收录英文原著完整版，不包含任何现代中文出版社的受版权保护译文；translations/ 目录预留给后续经确认授权的译文。"
+  },
+  "counts": {
+    "chapters": 61,
+    "extras": 0,
+    "totalSections": 61,
+    "words": 121917,
+    "paragraphs": 2043,
+    "blocks": 2049,
+    "images": 0,
+    "contentWords": 121917,
+    "contentParagraphs": 2043,
+    "contentBlocks": 2049,
+    "contentImages": 0,
+    "extraWords": 0,
+    "extraParagraphs": 0,
+    "extraBlocks": 0,
+    "extraImages": 0
+  },
+  "stats": {
+    "expectedChapters": 61,
+    "missingChapters": [],
+    "anomalies": [],
+    "warnings": []
+  },
+  "importedAt": "2026-12-31T03:27:57.210Z",
+  "importerVersion": "1.0.0"
+}
