@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1,
+  "bookId": "alice-adventures-in-wonderland",
+  "chapterId": "011",
+  "order": 12,
+  "group": "chapter",
+  "type": "chapter",
+  "title": "XI: Who Stole the Tarts?",
+  "wordCount": 1878,
+  "paragraphCount": 74,
+  "blockCount": 77,
+  "sourceFile": "text/chapter-11.xhtml",
+  "sourceAnchor": "chapter-11",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "The King and Queen of Hearts were seated on their throne when they arrived, with a great crowd assembled about them—all sorts of little birds and beasts, as well as the whole pack of cards: the Knave was standing before them, in chains, with a soldier on each side to guard him; and near the King was the White Rabbit, with a trumpet in one hand, and a scroll of parchment in the other. In the very middle of the court was a table, with a large dish of tarts upon it: they looked so good, that it made Alice quite hungry to look at them—“I wish they’d get the trial done,” she thought, “and hand round the refreshments!” But there seemed to be no chance of this, so she began looking at everything about her, to pass away the time.",
+      "id": "alice-adventures-in-wonderland-011-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Alice had never been in a court of justice before, but she had read about them in books, and she was quite pleased to find that she knew the name of nearly everything there. “That’s the judge,” she said to herself, “because of his great wig.”",
+      "id": "alice-adventures-in-wonderland-011-p0002"
+    },
+    {
+      "type": "p",
+      "text": "The judge, by the way, was the King; and as he wore his crown over the wig, (look at the frontispiece if you want to see how he did it,) he did not look at all comfortable, and it was certainly not becoming.",
+      "id": "alice-adventures-in-wonderland-011-p0003"
+    },
+    {
+      "type": "p",
+      "text": "“And that’s the jury-box,” thought Alice, “and those twelve creatures,” (she was obliged to say “creatures,” you see, because some of them were animals, and some were birds,) “I suppose they are the jurors.” She said this last word two or three times over to herself, being rather proud of it: for she thought, and rightly too, that very few little girls of her age knew the meaning of it at all. However, “jurymen” would have done just as well.",
+      "id": "alice-adventures-in-wonderland-011-p0004"
+    },
+    {
+      "type": "p",
+      "text": "The twelve jurors were all writing very busily on slates. “What are they doing?” Alice whispered to the Gryphon. “They can’t have anything to put down yet, before the trial’s begun.”",
+      "id": "alice-adventures-in-wonderland-011-p0005"
+    },
+    {
+      "type": "p",
+      "text": "“They’re putting down their names,” the Gryphon whispered in reply, “for fear they should forget them before the end of the trial.”",
+      "id": "alice-adventures-in-wonderland-011-p0006"
+    },
+    {
+      "type": "p",
+      "text": "“Stupid things!” Alice began in a loud, indignant voice, but she stopped hastily, for the White Rabbit cried out, “Silence in the court!” and the King put on his spectacles and looked anxiously round, to make out who was talking.",
+      "id": "alice-adventures-in-wonderland-011-p0007"
+    },
+    {
+      "type": "p",
+      "text": "Alice could see, as well as if she were looking over their shoulders, that all the jurors were writing down “stupid things!” on their slates, and she could even make out that one of them didn’t know how to spell “stupid,” and that he had to ask his neighbour to tell him. “A nice muddle their slates’ll be in before the trial’s over!” thought Alice.",
+      "id": "alice-adventures-in-wonderland-011-p0008"
+    },
+    {
+      "type": "p",
+      "text": "One of the jurors had a pencil that squeaked. This of course, Alice could not stand, and she went round the court and got behind him, and very soon found an opportunity of taking it away. She did it so quickly that the poor little juror (it was Bill, the Lizard) could not make out at all what had become of it; so, after hunting all about for it, he was obliged to write with one finger for the rest of the day; and this was of very little use, as it left no mark on the slate.",
+      "id": "alice-adventures-in-wonderland-011-p0009"
+    },
+    {
+      "type": "p",
+      "text": "“Herald, read the accusation!” said the King.",
+      "id": "alice-adventures-in-wonderland-011-p0010"
+    },
+    {
+      "type": "image",
+      "src": "images/img-c3f605e3eb3b.svg",
+      "alt": "A white rabbit stands upright, dressed in livery patterned with hearts. With one hand he is blowing a small trumpet and holding a scroll in his other hand.",
+      "caption": "",
+      "id": "alice-adventures-in-wonderland-011-p0011"
+    },
+    {
+      "type": "p",
+      "text": "On this the White Rabbit blew three blasts on the trumpet, and then unrolled the parchment scroll, and read as follows:—",
+      "id": "alice-adventures-in-wonderland-011-p0012"
+    },
+    {
+      "type": "poem",
+      "text": "“The Queen of Hearts, she made some tarts,\nAll on a summer day:\nThe Knave of Hearts, he stole those tarts,\nAnd took them quite away!”",
+      "id": "alice-adventures-in-wonderland-011-p0013"
+    },
+    {
+      "type": "p",
+      "text": "“Consider your verdict,” the King said to the jury.",
+      "id": "alice-adventures-in-wonderland-011-p0014"
+    },
+    {
+      "type": "p",
+      "text": "“Not yet, not yet!” the Rabbit hastily interrupted. “There’s a great deal to come before that!”",
+      "id": "alice-adventures-in-wonderland-011-p0015"
+    },
+    {
+      "type": "p",
+      "text": "“Call the first witness,” said the King; and the White Rabbit blew three blasts on the trumpet, and called out, “First witness!”",
+      "id": "alice-adventures-in-wonderland-011-p0016"
+    },
+    {
+      "type": "p",
+      "text": "The first witness was the Hatter. He came in with a teacup in one hand and a piece of bread-and-butter in the other. “I beg pardon, your Majesty,” he began, “for bringing these in: but I hadn’t quite finished my tea when I was sent for.”",
+      "id": "alice-adventures-in-wonderland-011-p0017"
+    },
+    {
+      "type": "p",
+      "text": "“You ought to have finished,” said the King. “When did you begin?”",
+      "id": "alice-adventures-in-wonderland-011-p0018"
+    },
+    {
+      "type": "p",
+      "text": "The Hatter looked at the March Hare, who had followed him into the court, arm-in-arm with the Dormouse. “Fourteenth of March, I think it was,” he said.",
+      "id": "alice-adventures-in-wonderland-011-p0019"
+    },
+    {
+      "type": "p",
+      "text": "“Fifteenth,” said the March Hare.",
+      "id": "alice-adventures-in-wonderland-011-p0020"
+    },
+    {
+      "type": "p",
+      "text": "“Sixteenth,” added the Dormouse.",
+      "id": "alice-adventures-in-wonderland-011-p0021"
+    },
+    {
+      "type": "p",
+      "text": "“Write that down,” the King said to the jury, and the jury eagerly wrote down all three dates on their slates, and then added them up, and reduced the answer to shillings and pence.",
+      "id": "alice-adventures-in-wonderland-011-p0022"
+    },
+    {
+      "type": "p",
+      "text": "“Take off your hat,” the King said to the Hatter.",
+      "id": "alice-adventures-in-wonderland-011-p0023"
+    },
+    {
+      "type": "p",
+      "text": "“It isn’t mine,” said the Hatter.",
+      "id": "alice-adventures-in-wonderland-011-p0024"
+    },
+    {
+      "type": "p",
+      "text": "“Stolen!” the King exclaimed, turning to the jury, who instantly made a memorandum of the fact.",
+      "id": "alice-adventures-in-wonderland-011-p0025"
+    },
+    {
+      "type": "p",
+      "text": "“I keep them to sell,” the Hatter added as an explanation; “I’ve none of my own. I’m a hatter.”",
+      "id": "alice-adventures-in-wonderland-011-p0026"
+    },
+    {
+      "type": "p",
+      "text": "Here the Queen put on her spectacles, and began staring at the Hatter, who turned pale and fidgeted.",
+      "id": "alice-adventures-in-wonderland-011-p0027"
+    },
+    {
+      "type": "p",
+      "text": "“Give your evidence,” said the King; “and don’t be nervous, or I’ll have you executed on the spot.”",
+      "id": "alice-adventures-in-wonderland-011-p0028"
+    },
+    {
+      "type": "p",
+      "text": "This did not seem to encourage the witness at all: he kept shifting from one foot to the other, looking uneasily at the Queen, and in his confusion he bit a large piece out of his teacup instead of the bread-and-butter.",
+      "id": "alice-adventures-in-wonderland-011-p0029"
+    },
+    {
+      "type": "p",
+      "text": "Just at this moment Alice felt a very curious sensation, which puzzled her a good deal until she made out what it was: she was beginning to grow larger again, and she thought at first she would get up and leave the court; but on second thoughts she decided to remain where she was as long as there was room for her.",
+      "id": "alice-adventures-in-wonderland-011-p0030"
+    },
+    {
+      "type": "p",
+      "text": "“I wish you wouldn’t squeeze so,” said the Dormouse, who was sitting next to her. “I can hardly breathe.”",
+      "id": "alice-adventures-in-wonderland-011-p0031"
+    },
+    {
+      "type": "p",
+      "text": "“I can’t help it,” said Alice very meekly: “I’m growing.”",
+      "id": "alice-adventures-in-wonderland-011-p0032"
+    },
+    {
+      "type": "p",
+      "text": "“You’ve no right to grow here,” said the Dormouse.",
+      "id": "alice-adventures-in-wonderland-011-p0033"
+    },
+    {
+      "type": "p",
+      "text": "“Don’t talk nonsense,” said Alice more boldly: “you know you’re growing too.”",
+      "id": "alice-adventures-in-wonderland-011-p0034"
+    },
+    {
+      "type": "p",
+      "text": "“Yes, but I grow at a reasonable pace,” said the Dormouse: “not in that ridiculous fashion.” And he got up very sulkily and crossed over to the other side of the court.",
+      "id": "alice-adventures-in-wonderland-011-p0035"
+    },
+    {
+      "type": "p",
+      "text": "All this time the Queen had never left off staring at the Hatter, and, just as the Dormouse crossed the court, she said to one of the officers of the court, “Bring me the list of the singers in the last concert!” on which the wretched Hatter trembled so, that he shook both his shoes off.",
+      "id": "alice-adventures-in-wonderland-011-p0036"
+    },
+    {
+      "type": "p",
+      "text": "“Give your evidence,” the King repeated angrily, “or I’ll have you executed, whether you’re nervous or not.”",
+      "id": "alice-adventures-in-wonderland-011-p0037"
+    },
+    {
+      "type": "image",
+      "src": "images/img-89744fbed6d6.svg",
+      "alt": "A hatter stands holding a cup of tea in one hand and a sandwich in the other. He is in his stockinged feet, with his shoes cast aside.",
+      "caption": "",
+      "id": "alice-adventures-in-wonderland-011-p0038"
+    },
+    {
+      "type": "p",
+      "text": "“I’m a poor man, your Majesty,” the Hatter began, in a trembling voice, “—and I hadn’t begun my tea—not above a week or so—and what with the bread-and-butter getting so thin—and the twinkling of the tea—”",
+      "id": "alice-adventures-in-wonderland-011-p0039"
+    },
+    {
+      "type": "p",
+      "text": "“The twinkling of the what?” said the King.",
+      "id": "alice-adventures-in-wonderland-011-p0040"
+    },
+    {
+      "type": "p",
+      "text": "“It began with the tea,” the Hatter replied.",
+      "id": "alice-adventures-in-wonderland-011-p0041"
+    },
+    {
+      "type": "p",
+      "text": "“Of course twinkling begins with a T!” said the King sharply. “Do you take me for a dunce? Go on!”",
+      "id": "alice-adventures-in-wonderland-011-p0042"
+    },
+    {
+      "type": "p",
+      "text": "“I’m a poor man,” the Hatter went on, “and most things twinkled after that—only the March Hare said—”",
+      "id": "alice-adventures-in-wonderland-011-p0043"
+    },
+    {
+      "type": "p",
+      "text": "“I didn’t!” the March Hare interrupted in a great hurry.",
+      "id": "alice-adventures-in-wonderland-011-p0044"
+    },
+    {
+      "type": "p",
+      "text": "“You did!” said the Hatter.",
+      "id": "alice-adventures-in-wonderland-011-p0045"
+    },
+    {
+      "type": "p",
+      "text": "“I deny it!” said the March Hare.",
+      "id": "alice-adventures-in-wonderland-011-p0046"
+    },
+    {
+      "type": "p",
+      "text": "“He denies it,” said the King: “leave out that part.”",
+      "id": "alice-adventures-in-wonderland-011-p0047"
+    },
+    {
+      "type": "p",
+      "text": "“Well, at any rate, the Dormouse said—” the Hatter went on, looking anxiously round to see if he would deny it too: but the Dormouse denied nothing, being fast asleep.",
+      "id": "alice-adventures-in-wonderland-011-p0048"
+    },
+    {
+      "type": "p",
+      "text": "“After that,” continued the Hatter, “I cut some more bread-and-butter—”",
+      "id": "alice-adventures-in-wonderland-011-p0049"
+    },
+    {
+      "type": "p",
+      "text": "“But what did the Dormouse say?” one of the jury asked.",
+      "id": "alice-adventures-in-wonderland-011-p0050"
+    },
+    {
+      "type": "p",
+      "text": "“That I can’t remember,” said the Hatter.",
+      "id": "alice-adventures-in-wonderland-011-p0051"
+    },
+    {
+      "type": "p",
+      "text": "“You must remember,” remarked the King, “or I’ll have you executed.”",
+      "id": "alice-adventures-in-wonderland-011-p0052"
+    },
+    {
+      "type": "p",
+      "text": "The miserable Hatter dropped his teacup and bread-and-butter, and went down on one knee. “I’m a poor man, your Majesty,” he began.",
+      "id": "alice-adventures-in-wonderland-011-p0053"
+    },
+    {
+      "type": "p",
+      "text": "“You’re a very poor speaker,” said the King.",
+      "id": "alice-adventures-in-wonderland-011-p0054"
+    },
+    {
+      "type": "p",
+      "text": "Here one of the guinea-pigs cheered, and was immediately suppressed by the officers of the court. (As that is rather a hard word, I will just explain to you how it was done. They had a large canvas bag, which tied up at the mouth with strings: into this they slipped the guinea-pig, head first, and then sat upon it.)",
+      "id": "alice-adventures-in-wonderland-011-p0055"
+    },
+    {
+      "type": "p",
+      "text": "“I’m glad I’ve seen that done,” thought Alice. “I’ve so often read in the newspapers, at the end of trials, ‘There was some attempts at applause, which was immediately suppressed by the officers of the court,’ and I never understood what it meant till now.”",
+      "id": "alice-adventures-in-wonderland-011-p0056"
+    },
+    {
+      "type": "image",
+      "src": "images/img-35f5a977db74.svg",
+      "alt": "A hatter runs off to the right. He is holding a cup of tea and a sandwich.",
+      "caption": "",
+      "id": "alice-adventures-in-wonderland-011-p0057"
+    },
+    {
+      "type": "p",
+      "text": "“If that’s all you know about it, you may stand down,” continued the King.",
+      "id": "alice-adventures-in-wonderland-011-p0058"
+    },
+    {
+      "type": "p",
+      "text": "“I can’t go no lower,” said the Hatter: “I’m on the floor, as it is.”",
+      "id": "alice-adventures-in-wonderland-011-p0059"
+    },
+    {
+      "type": "p",
+      "text": "“Then you may sit down,” the King replied.",
+      "id": "alice-adventures-in-wonderland-011-p0060"
+    },
+    {
+      "type": "p",
+      "text": "Here the other guinea-pig cheered, and was suppressed.",
+      "id": "alice-adventures-in-wonderland-011-p0061"
+    },
+    {
+      "type": "p",
+      "text": "“Come, that finished the guinea-pigs!” thought Alice. “Now we shall get on better.”",
+      "id": "alice-adventures-in-wonderland-011-p0062"
+    },
+    {
+      "type": "p",
+      "text": "“I’d rather finish my tea,” said the Hatter, with an anxious look at the Queen, who was reading the list of singers.",
+      "id": "alice-adventures-in-wonderland-011-p0063"
+    },
+    {
+      "type": "p",
+      "text": "“You may go,” said the King, and the Hatter hurriedly left the court, without even waiting to put his shoes on.",
+      "id": "alice-adventures-in-wonderland-011-p0064"
+    },
+    {
+      "type": "p",
+      "text": "“—and just take his head off outside,” the Queen added to one of the officers: but the Hatter was out of sight before the officer could get to the door.",
+      "id": "alice-adventures-in-wonderland-011-p0065"
+    },
+    {
+      "type": "p",
+      "text": "“Call the next witness!” said the King.",
+      "id": "alice-adventures-in-wonderland-011-p0066"
+    },
+    {
+      "type": "p",
+      "text": "The next witness was the Duchess’s cook. She carried the pepper-box in her hand, and Alice guessed who it was, even before she got into the court, by the way the people near the door began sneezing all at once.",
+      "id": "alice-adventures-in-wonderland-011-p0067"
+    },
+    {
+      "type": "p",
+      "text": "“Give your evidence,” said the King.",
+      "id": "alice-adventures-in-wonderland-011-p0068"
+    },
+    {
+      "type": "p",
+      "text": "“Shan’t,” said the cook.",
+      "id": "alice-adventures-in-wonderland-011-p0069"
+    },
+    {
+      "type": "p",
+      "text": "The King looked anxiously at the White Rabbit, who said in a low voice, “Your Majesty must cross-examine this witness.”",
+      "id": "alice-adventures-in-wonderland-011-p0070"
+    },
+    {
+      "type": "p",
+      "text": "“Well, if I must, I must,” the King said, with a melancholy air, and, after folding his arms and frowning at the cook till his eyes were nearly out of sight, he said in a deep voice, “What are tarts made of?”",
+      "id": "alice-adventures-in-wonderland-011-p0071"
+    },
+    {
+      "type": "p",
+      "text": "“Pepper, mostly,” said the cook.",
+      "id": "alice-adventures-in-wonderland-011-p0072"
+    },
+    {
+      "type": "p",
+      "text": "“Treacle,” said a sleepy voice behind her.",
+      "id": "alice-adventures-in-wonderland-011-p0073"
+    },
+    {
+      "type": "p",
+      "text": "“Collar that Dormouse,” the Queen shrieked out. “Behead that Dormouse! Turn that Dormouse out of court! Suppress him! Pinch him! Off with his whiskers!”",
+      "id": "alice-adventures-in-wonderland-011-p0074"
+    },
+    {
+      "type": "p",
+      "text": "For some minutes the whole court was in confusion, getting the Dormouse turned out, and, by the time they had settled down again, the cook had disappeared.",
+      "id": "alice-adventures-in-wonderland-011-p0075"
+    },
+    {
+      "type": "p",
+      "text": "“Never mind!” said the King, with an air of great relief. “Call the next witness.” And he added in an undertone to the Queen, “Really, my dear, you must cross-examine the next witness. It quite makes my forehead ache!”",
+      "id": "alice-adventures-in-wonderland-011-p0076"
+    },
+    {
+      "type": "p",
+      "text": "Alice watched the White Rabbit as he fumbled over the list, feeling very curious to see what the next witness would be like, “—for they haven’t got much evidence yet,” she said to herself. Imagine her surprise, when the White Rabbit read out, at the top of his shrill little voice, the name “Alice!”",
+      "id": "alice-adventures-in-wonderland-011-p0077"
+    }
+  ]
+}

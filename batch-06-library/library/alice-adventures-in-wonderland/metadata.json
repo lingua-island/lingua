@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "id": "alice-adventures-in-wonderland",
+  "order": 1,
+  "title": "Alice's Adventures in Wonderland",
+  "titleZh": "爱丽丝梦游仙境",
+  "author": "Lewis Carroll",
+  "authorZh": "刘易斯·卡罗尔",
+  "translator": "",
+  "description": "掉进兔子洞的爱丽丝闯入一个逻辑颠倒的奇妙世界：会说话的兔子、抽水烟的毛毛虫、永远在喝茶的帽匠，还有动不动就要砍人头的红心王后。完整十二章，配约翰·坦尼尔原版插图。",
+  "language": "en-GB",
+  "level": "A2–B1 · 入门经典",
+  "tags": [
+    "童话",
+    "奇幻",
+    "英国文学"
+  ],
+  "cover": "cover.webp",
+  "coverNote": "词屿 Lingua 原创排版封面（未使用来源 edition 的封面图，避免第三方封面版权问题）。",
+  "source": {
+    "provider": "Standard Ebooks",
+    "providerUrl": "https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel",
+    "repoUrl": "https://github.com/standardebooks/lewis-carroll_alices-adventures-in-wonderland_john-tenniel",
+    "edition": "Standard Ebooks edition · 2014-05-25（GitHub master 源文件）",
+    "editionDate": "2014-05-25",
+    "identifier": "https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel",
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "readingOrder": "EPUB OPF spine + EPUB nav/NCX 目录（非文件名排序）",
+    "sourceSpineDocuments": 20,
+    "sourceTocEntries": 20,
+    "excludedDocuments": [
+      {
+        "file": "text/titlepage.xhtml",
+        "reason": "版本扉页/版权页/版式页（来源与许可信息已保留在 metadata）"
+      },
+      {
+        "file": "text/imprint.xhtml",
+        "reason": "版本扉页/版权页/版式页（来源与许可信息已保留在 metadata）"
+      },
+      {
+        "file": "text/frontispiece.xhtml",
+        "reason": "版本扉页/版权页/版式页（来源与许可信息已保留在 metadata）"
+      },
+      {
+        "file": "text/halftitlepage.xhtml",
+        "reason": "版本扉页/版权页/版式页（来源与许可信息已保留在 metadata）"
+      },
+      {
+        "file": "text/loi.xhtml",
+        "reason": "版本扉页/版权页/版式页（来源与许可信息已保留在 metadata）"
+      },
+      {
+        "file": "text/colophon.xhtml",
+        "reason": "版本扉页/版权页/版式页（来源与许可信息已保留在 metadata）"
+      },
+      {
+        "file": "text/uncopyright.xhtml",
+        "reason": "版本扉页/版权页/版式页（来源与许可信息已保留在 metadata）"
+      }
+    ],
+    "gutenbergId": null
+  },
+  "license": {
+    "status": "public-domain-us",
+    "publicDomain": true,
+    "distribution": "public",
+    "summary": "原文与插图据 Standard Ebooks 标注为美国公版（United States public domain）；Standard Ebooks 贡献者的编辑贡献以 CC0 1.0 放弃权利。其他国家和地区请自行确认当地法律。",
+    "sourceText": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "editorialContributions": "CC0 1.0 Universal Public Domain Dedication",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "provider": "Standard Ebooks",
+    "providerUrl": "https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel",
+    "repoUrl": "https://github.com/standardebooks/lewis-carroll_alices-adventures-in-wonderland_john-tenniel",
+    "edition": "Standard Ebooks edition · 2014-05-25（GitHub master 源文件）",
+    "editionDate": "2014-05-25",
+    "identifier": "https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel",
+    "attribution": "Text & artwork: Standard Ebooks (https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel); original edition by Lewis Carroll."
+  },
+  "illustrations": "正文插图来自 Standard Ebooks 版本（据其标注为美国公版原版插图，如 John Tenniel 为《爱丽丝梦游仙境》所作插图）；原图未改写。",
+  "translation": {
+    "included": false,
+    "coverage": 0,
+    "note": "公开书库仅收录英文原著完整版，不包含任何现代中文出版社的受版权保护译文；translations/ 目录预留给后续经确认授权的译文。"
+  },
+  "counts": {
+    "chapters": 12,
+    "extras": 1,
+    "totalSections": 13,
+    "words": 26674,
+    "paragraphs": 774,
+    "blocks": 815,
+    "images": 41,
+    "contentWords": 26445,
+    "contentParagraphs": 773,
+    "contentBlocks": 814,
+    "contentImages": 41,
+    "extraWords": 229,
+    "extraParagraphs": 1,
+    "extraBlocks": 1,
+    "extraImages": 0
+  },
+  "stats": {
+    "expectedChapters": 12,
+    "missingChapters": [],
+    "anomalies": [],
+    "warnings": []
+  },
+  "importedAt": "2026-12-31T03:27:56.471Z",
+  "importerVersion": "1.0.0"
+}

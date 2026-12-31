@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "bookId": "alice-adventures-in-wonderland",
+  "chapterId": "010",
+  "order": 11,
+  "group": "chapter",
+  "type": "chapter",
+  "title": "X: The Lobster Quadrille",
+  "wordCount": 2022,
+  "paragraphCount": 76,
+  "blockCount": 78,
+  "sourceFile": "text/chapter-10.xhtml",
+  "sourceAnchor": "chapter-10",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "The Mock Turtle sighed deeply, and drew the back of one flapper across his eyes. He looked at Alice, and tried to speak, but for a minute or two sobs choked his voice. “Same as if he had a bone in his throat,” said the Gryphon: and it set to work shaking him and punching him in the back. At last the Mock Turtle recovered his voice, and, with tears running down his cheeks, he went on again:—",
+      "id": "alice-adventures-in-wonderland-010-p0001"
+    },
+    {
+      "type": "p",
+      "text": "“You may not have lived much under the sea—” (“I haven’t,” said Alice)—“and perhaps you were never even introduced to a lobster—” (Alice began to say “I once tasted—” but checked herself hastily, and said “No, never”) “—so you can have no idea what a delightful thing a Lobster Quadrille is!”",
+      "id": "alice-adventures-in-wonderland-010-p0002"
+    },
+    {
+      "type": "p",
+      "text": "“No, indeed,” said Alice. “What sort of a dance is it?”",
+      "id": "alice-adventures-in-wonderland-010-p0003"
+    },
+    {
+      "type": "p",
+      "text": "“Why,” said the Gryphon, “you first form into a line along the seashore—”",
+      "id": "alice-adventures-in-wonderland-010-p0004"
+    },
+    {
+      "type": "p",
+      "text": "“Two lines!” cried the Mock Turtle. “Seals, turtles, salmon, and so on; then, when you’ve cleared all the jellyfish out of the way—”",
+      "id": "alice-adventures-in-wonderland-010-p0005"
+    },
+    {
+      "type": "p",
+      "text": "“That generally takes some time,” interrupted the Gryphon.",
+      "id": "alice-adventures-in-wonderland-010-p0006"
+    },
+    {
+      "type": "p",
+      "text": "“—you advance twice—”",
+      "id": "alice-adventures-in-wonderland-010-p0007"
+    },
+    {
+      "type": "p",
+      "text": "“Each with a lobster as a partner!” cried the Gryphon.",
+      "id": "alice-adventures-in-wonderland-010-p0008"
+    },
+    {
+      "type": "p",
+      "text": "“Of course,” the Mock Turtle said: “advance twice, set to partners—”",
+      "id": "alice-adventures-in-wonderland-010-p0009"
+    },
+    {
+      "type": "p",
+      "text": "“—change lobsters, and retire in same order,” continued the Gryphon.",
+      "id": "alice-adventures-in-wonderland-010-p0010"
+    },
+    {
+      "type": "p",
+      "text": "“Then, you know,” the Mock Turtle went on, “you throw the—”",
+      "id": "alice-adventures-in-wonderland-010-p0011"
+    },
+    {
+      "type": "p",
+      "text": "“The lobsters!” shouted the Gryphon, with a bound into the air.",
+      "id": "alice-adventures-in-wonderland-010-p0012"
+    },
+    {
+      "type": "p",
+      "text": "“—as far out to sea as you can—”",
+      "id": "alice-adventures-in-wonderland-010-p0013"
+    },
+    {
+      "type": "p",
+      "text": "“Swim after them!” screamed the Gryphon.",
+      "id": "alice-adventures-in-wonderland-010-p0014"
+    },
+    {
+      "type": "p",
+      "text": "“Turn a somersault in the sea!” cried the Mock Turtle, capering wildly about.",
+      "id": "alice-adventures-in-wonderland-010-p0015"
+    },
+    {
+      "type": "p",
+      "text": "“Change lobsters again!” yelled the Gryphon at the top of its voice.",
+      "id": "alice-adventures-in-wonderland-010-p0016"
+    },
+    {
+      "type": "p",
+      "text": "“Back to land again, and that’s all the first figure,” said the Mock Turtle, suddenly dropping his voice; and the two creatures, who had been jumping about like mad things all this time, sat down again very sadly and quietly, and looked at Alice.",
+      "id": "alice-adventures-in-wonderland-010-p0017"
+    },
+    {
+      "type": "p",
+      "text": "“It must be a very pretty dance,” said Alice timidly.",
+      "id": "alice-adventures-in-wonderland-010-p0018"
+    },
+    {
+      "type": "p",
+      "text": "“Would you like to see a little of it?” said the Mock Turtle.",
+      "id": "alice-adventures-in-wonderland-010-p0019"
+    },
+    {
+      "type": "p",
+      "text": "“Very much indeed,” said Alice.",
+      "id": "alice-adventures-in-wonderland-010-p0020"
+    },
+    {
+      "type": "p",
+      "text": "“Come, let’s try the first figure!” said the Mock Turtle to the Gryphon. “We can do without lobsters, you know. Which shall sing?”",
+      "id": "alice-adventures-in-wonderland-010-p0021"
+    },
+    {
+      "type": "image",
+      "src": "images/img-01c76adcb0c1.svg",
+      "alt": "A turtle with the head of a calf and a gryphon dance around Alice.",
+      "caption": "",
+      "id": "alice-adventures-in-wonderland-010-p0022"
+    },
+    {
+      "type": "p",
+      "text": "“Oh, you sing,” said the Gryphon. “I’ve forgotten the words.”",
+      "id": "alice-adventures-in-wonderland-010-p0023"
+    },
+    {
+      "type": "p",
+      "text": "So they began solemnly dancing round and round Alice, every now and then treading on her toes when they passed too close, and waving their forepaws to mark the time, while the Mock Turtle sang this, very slowly and sadly:—",
+      "id": "alice-adventures-in-wonderland-010-p0024"
+    },
+    {
+      "type": "poem",
+      "text": "“ ‘Will you walk a little faster?’ said a whiting to a snail.\n‘There’s a porpoise close behind us, and he’s treading on my tail.\n\nSee how eagerly the lobsters and the turtles all advance!\nThey are waiting on the shingle—will you come and join the dance?\n\nWill you, won’t you, will you, won’t you, will you join the dance?\nWill you, won’t you, will you, won’t you, won’t you join the dance?\n\nYou can really have no notion how delightful it will be,\nWhen they take us up and throw us, with the lobsters, out to sea!’\nBut the snail replied ‘Too far, too far!’ and gave a look askance—\nSaid he thanked the whiting kindly, but he would not join the dance.\n\nWould not, could not, would not, could not, would not join the dance.\nWould not, could not, would not, could not, could not join the dance.\n\n‘What matters it how far we go?’ his scaly friend replied.\n‘There is another shore, you know, upon the other side.\nThe further off from England the nearer is to France—\nThen turn not pale, beloved snail, but come and join the dance.\n\nWill you, won’t you, will you, won’t you, will you join the dance?\nWill you, won’t you, will you, won’t you, won’t you join the dance?’ ”",
+      "id": "alice-adventures-in-wonderland-010-p0025"
+    },
+    {
+      "type": "p",
+      "text": "“Thank you, it’s a very interesting dance to watch,” said Alice, feeling very glad that it was over at last: “and I do so like that curious song about the whiting!”",
+      "id": "alice-adventures-in-wonderland-010-p0026"
+    },
+    {
+      "type": "p",
+      "text": "“Oh, as to the whiting,” said the Mock Turtle, “they—you’ve seen them, of course?”",
+      "id": "alice-adventures-in-wonderland-010-p0027"
+    },
+    {
+      "type": "p",
+      "text": "“Yes,” said Alice, “I’ve often seen them at dinn—” she checked herself hastily.",
+      "id": "alice-adventures-in-wonderland-010-p0028"
+    },
+    {
+      "type": "p",
+      "text": "“I don’t know where Dinn may be,” said the Mock Turtle, “but if you’ve seen them so often, of course you know what they’re like.”",
+      "id": "alice-adventures-in-wonderland-010-p0029"
+    },
+    {
+      "type": "p",
+      "text": "“I believe so,” Alice replied thoughtfully. “They have their tails in their mouths—and they’re all over crumbs.”",
+      "id": "alice-adventures-in-wonderland-010-p0030"
+    },
+    {
+      "type": "p",
+      "text": "“You’re wrong about the crumbs,” said the Mock Turtle: “crumbs would all wash off in the sea. But they have their tails in their mouths; and the reason is—” here the Mock Turtle yawned and shut his eyes.—“Tell her about the reason and all that,” he said to the Gryphon.",
+      "id": "alice-adventures-in-wonderland-010-p0031"
+    },
+    {
+      "type": "p",
+      "text": "“The reason is,” said the Gryphon, “that they would go with the lobsters to the dance. So they got thrown out to sea. So they had to fall a long way. So they got their tails fast in their mouths. So they couldn’t get them out again. That’s all.”",
+      "id": "alice-adventures-in-wonderland-010-p0032"
+    },
+    {
+      "type": "p",
+      "text": "“Thank you,” said Alice, “it’s very interesting. I never knew so much about a whiting before.”",
+      "id": "alice-adventures-in-wonderland-010-p0033"
+    },
+    {
+      "type": "p",
+      "text": "“I can tell you more than that, if you like,” said the Gryphon. “Do you know why it’s called a whiting?”",
+      "id": "alice-adventures-in-wonderland-010-p0034"
+    },
+    {
+      "type": "p",
+      "text": "“I never thought about it,” said Alice. “Why?”",
+      "id": "alice-adventures-in-wonderland-010-p0035"
+    },
+    {
+      "type": "p",
+      "text": "“It does the boots and shoes,” the Gryphon replied very solemnly.",
+      "id": "alice-adventures-in-wonderland-010-p0036"
+    },
+    {
+      "type": "p",
+      "text": "Alice was thoroughly puzzled. “Does the boots and shoes!” she repeated in a wondering tone.",
+      "id": "alice-adventures-in-wonderland-010-p0037"
+    },
+    {
+      "type": "p",
+      "text": "“Why, what are your shoes done with?” said the Gryphon. “I mean, what makes them so shiny?”",
+      "id": "alice-adventures-in-wonderland-010-p0038"
+    },
+    {
+      "type": "p",
+      "text": "Alice looked down at them, and considered a little before she gave her answer. “They’re done with blacking, I believe.”",
+      "id": "alice-adventures-in-wonderland-010-p0039"
+    },
+    {
+      "type": "p",
+      "text": "“Boots and shoes under the sea,” the Gryphon went on in a deep voice, “are done with a whiting. Now you know.”",
+      "id": "alice-adventures-in-wonderland-010-p0040"
+    },
+    {
+      "type": "p",
+      "text": "“And what are they made of?” Alice asked in a tone of great curiosity.",
+      "id": "alice-adventures-in-wonderland-010-p0041"
+    },
+    {
+      "type": "p",
+      "text": "“Soles and eels, of course,” the Gryphon replied rather impatiently: “any shrimp could have told you that.”",
+      "id": "alice-adventures-in-wonderland-010-p0042"
+    },
+    {
+      "type": "p",
+      "text": "“If I’d been the whiting,” said Alice, whose thoughts were still running on the song, “I’d have said to the porpoise, ‘Keep back, please: we don’t want you with us!’ ”",
+      "id": "alice-adventures-in-wonderland-010-p0043"
+    },
+    {
+      "type": "p",
+      "text": "“They were obliged to have him with them,” the Mock Turtle said: “no wise fish would go anywhere without a porpoise.”",
+      "id": "alice-adventures-in-wonderland-010-p0044"
+    },
+    {
+      "type": "p",
+      "text": "“Wouldn’t it really?” said Alice in a tone of great surprise.",
+      "id": "alice-adventures-in-wonderland-010-p0045"
+    },
+    {
+      "type": "p",
+      "text": "“Of course not,” said the Mock Turtle: “why, if a fish came to me, and told me he was going a journey, I should say ‘With what porpoise?’ ”",
+      "id": "alice-adventures-in-wonderland-010-p0046"
+    },
+    {
+      "type": "p",
+      "text": "“Don’t you mean ‘purpose’?” said Alice.",
+      "id": "alice-adventures-in-wonderland-010-p0047"
+    },
+    {
+      "type": "p",
+      "text": "“I mean what I say,” the Mock Turtle replied in an offended tone. And the Gryphon added, “Come, let’s hear some of your adventures.”",
+      "id": "alice-adventures-in-wonderland-010-p0048"
+    },
+    {
+      "type": "p",
+      "text": "“I could tell you my adventures—beginning from this morning,” said Alice a little timidly: “but it’s no use going back to yesterday, because I was a different person then.”",
+      "id": "alice-adventures-in-wonderland-010-p0049"
+    },
+    {
+      "type": "p",
+      "text": "“Explain all that,” said the Mock Turtle.",
+      "id": "alice-adventures-in-wonderland-010-p0050"
+    },
+    {
+      "type": "p",
+      "text": "“No, no! The adventures first,” said the Gryphon in an impatient tone: “explanations take such a dreadful time.”",
+      "id": "alice-adventures-in-wonderland-010-p0051"
+    },
+    {
+      "type": "p",
+      "text": "So Alice began telling them her adventures from the time when she first saw the White Rabbit. She was a little nervous about it just at first, the two creatures got so close to her, one on each side, and opened their eyes and mouths so very wide, but she gained courage as she went on. Her listeners were perfectly quiet till she got to the part about her repeating “You are old, Father William,” to the Caterpillar, and the words all coming different, and then the Mock Turtle drew a long breath, and said, “That’s very curious.”",
+      "id": "alice-adventures-in-wonderland-010-p0052"
+    },
+    {
+      "type": "p",
+      "text": "“It’s all about as curious as it can be,” said the Gryphon.",
+      "id": "alice-adventures-in-wonderland-010-p0053"
+    },
+    {
+      "type": "p",
+      "text": "“It all came different!” the Mock Turtle repeated thoughtfully. “I should like to hear her try and repeat something now. Tell her to begin.” He looked at the Gryphon as if he thought it had some kind of authority over Alice.",
+      "id": "alice-adventures-in-wonderland-010-p0054"
+    },
+    {
+      "type": "p",
+      "text": "“Stand up and repeat ‘ ’Tis the voice of the sluggard,’ ” said the Gryphon.",
+      "id": "alice-adventures-in-wonderland-010-p0055"
+    },
+    {
+      "type": "image",
+      "src": "images/img-ebb9f8a41a0b.svg",
+      "alt": "A lobster stands upright before a dressing-table, holding a hair-brush.",
+      "caption": "",
+      "id": "alice-adventures-in-wonderland-010-p0056"
+    },
+    {
+      "type": "p",
+      "text": "“How the creatures order one about, and make one repeat lessons!” thought Alice; “I might as well be at school at once.” However, she got up, and began to repeat it, but her head was so full of the Lobster Quadrille, that she hardly knew what she was saying, and the words came very queer indeed:—",
+      "id": "alice-adventures-in-wonderland-010-p0057"
+    },
+    {
+      "type": "poem",
+      "text": "“ ’Tis the voice of the Lobster; I heard him declare,\n‘You have baked me too brown, I must sugar my hair.’\nAs a duck with its eyelids, so he with his nose\nTrims his belt and his buttons, and turns out his toes.”\n\nWhen the sands are all dry, he is gay as a lark,\nAnd will talk in contemptuous tones of the Shark,\nBut when the tide rises and sharks are around,\nHis voice has a timid and tremulous sound.",
+      "id": "alice-adventures-in-wonderland-010-p0058"
+    },
+    {
+      "type": "p",
+      "text": "“That’s different from what I used to say when I was a child,” said the Gryphon.",
+      "id": "alice-adventures-in-wonderland-010-p0059"
+    },
+    {
+      "type": "p",
+      "text": "“Well, I never heard it before,” said the Mock Turtle; “but it sounds uncommon nonsense.”",
+      "id": "alice-adventures-in-wonderland-010-p0060"
+    },
+    {
+      "type": "p",
+      "text": "Alice said nothing; she had sat down with her face in her hands, wondering if anything would ever happen in a natural way again.",
+      "id": "alice-adventures-in-wonderland-010-p0061"
+    },
+    {
+      "type": "p",
+      "text": "“I should like to have it explained,” said the Mock Turtle.",
+      "id": "alice-adventures-in-wonderland-010-p0062"
+    },
+    {
+      "type": "p",
+      "text": "“She can’t explain it,” said the Gryphon hastily. “Go on with the next verse.”",
+      "id": "alice-adventures-in-wonderland-010-p0063"
+    },
+    {
+      "type": "p",
+      "text": "“But about his toes?” the Mock Turtle persisted. “How could he turn them out with his nose, you know?”",
+      "id": "alice-adventures-in-wonderland-010-p0064"
+    },
+    {
+      "type": "p",
+      "text": "“It’s the first position in dancing,” Alice said; but was dreadfully puzzled by the whole thing, and longed to change the subject.",
+      "id": "alice-adventures-in-wonderland-010-p0065"
+    },
+    {
+      "type": "p",
+      "text": "“Go on with the next verse,” the Gryphon repeated impatiently: “it begins ‘I passed by his garden.’ ”",
+      "id": "alice-adventures-in-wonderland-010-p0066"
+    },
+    {
+      "type": "p",
+      "text": "Alice did not dare to disobey, though she felt sure it would all come wrong, and she went on in a trembling voice:—",
+      "id": "alice-adventures-in-wonderland-010-p0067"
+    },
+    {
+      "type": "poem",
+      "text": "“I passed by his garden, and marked, with one eye,\nHow the Owl and the Panther were sharing a pie—\nThe Panther took piecrust, and gravy, and meat,\nWhile the Owl had the dish as its share of the treat.\nWhen the pie was all finished, the Owl, as a boon,\nWas kindly permitted to pocket the spoon:\nWhile the Panther received knife and fork with a growl,\nAnd concluded the banquet—”",
+      "id": "alice-adventures-in-wonderland-010-p0068"
+    },
+    {
+      "type": "p",
+      "text": "“What is the use of repeating all that stuff,” the Mock Turtle interrupted, “if you don’t explain it as you go on? It’s by far the most confusing thing I ever heard!”",
+      "id": "alice-adventures-in-wonderland-010-p0069"
+    },
+    {
+      "type": "p",
+      "text": "“Yes, I think you’d better leave off,” said the Gryphon: and Alice was only too glad to do so.",
+      "id": "alice-adventures-in-wonderland-010-p0070"
+    },
+    {
+      "type": "p",
+      "text": "“Shall we try another figure of the Lobster Quadrille?” the Gryphon went on. “Or would you like the Mock Turtle to sing you a song?”",
+      "id": "alice-adventures-in-wonderland-010-p0071"
+    },
+    {
+      "type": "p",
+      "text": "“Oh, a song, please, if the Mock Turtle would be so kind,” Alice replied, so eagerly that the Gryphon said, in a rather offended tone, “Hm! No accounting for tastes! Sing her ‘Turtle Soup,’ will you, old fellow?”",
+      "id": "alice-adventures-in-wonderland-010-p0072"
+    },
+    {
+      "type": "p",
+      "text": "The Mock Turtle sighed deeply, and began, in a voice sometimes choked with sobs, to sing this:—",
+      "id": "alice-adventures-in-wonderland-010-p0073"
+    },
+    {
+      "type": "poem",
+      "text": "“Beautiful Soup, so rich and green,\nWaiting in a hot tureen!\nWho for such dainties would not stoop?\nSoup of the evening, beautiful Soup!\nSoup of the evening, beautiful Soup!\nBeau-ootiful Soo-oop!\nBeau-ootiful Soo-oop!\nSoo—oop of the e-e-evening,\nBeautiful, beautiful Soup!\n\n“Beautiful Soup! Who cares for fish,\nGame, or any other dish?\nWho would not give all else for two\nPennyworth only of beautiful Soup?\nPennyworth only of beautiful Soup?\nBeau-ootiful Soo-oop!\nBeau-ootiful Soo-oop!\nSoo—oop of the e-e-evening,\nBeautiful, beauti-ful soup!”",
+      "id": "alice-adventures-in-wonderland-010-p0074"
+    },
+    {
+      "type": "p",
+      "text": "“Chorus again!” cried the Gryphon, and the Mock Turtle had just begun to repeat it, when a cry of “The trial’s beginning!” was heard in the distance.",
+      "id": "alice-adventures-in-wonderland-010-p0075"
+    },
+    {
+      "type": "p",
+      "text": "“Come on!” cried the Gryphon, and, taking Alice by the hand, it hurried off, without waiting for the end of the song.",
+      "id": "alice-adventures-in-wonderland-010-p0076"
+    },
+    {
+      "type": "p",
+      "text": "“What trial is it?” Alice panted as she ran; but the Gryphon only answered “Come on!” and ran the faster, while more and more faintly came, carried on the breeze that followed them, the melancholy words:—",
+      "id": "alice-adventures-in-wonderland-010-p0077"
+    },
+    {
+      "type": "poem",
+      "text": "“Soo-oop of the e-e-evening,\nBeautiful, beautiful Soup!”",
+      "id": "alice-adventures-in-wonderland-010-p0078"
+    }
+  ]
+}
