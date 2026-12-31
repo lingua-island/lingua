@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "035",
+  "order": 37,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Oxen and the Axle-Trees",
+  "wordCount": 60,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-38.htm.xhtml",
+  "sourceAnchor": "chap35",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A HEAVY WAGON was being dragged along a country lane by a team of Oxen. The Axle-trees groaned and creaked terribly; whereupon the Oxen, turning round, thus addressed the wheels: “Hullo there! why do you make so much noise? We bear all the labor, and we, not you, ought to cry out.”",
+      "id": "aesops-fables-035-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Those who suffer most cry out the least.",
+      "id": "aesops-fables-035-p0002"
+    }
+  ]
+}

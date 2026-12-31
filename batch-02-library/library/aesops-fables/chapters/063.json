@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "063",
+  "order": 65,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Astronomer",
+  "wordCount": 85,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-66.htm.xhtml",
+  "sourceAnchor": "chap63",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "AN ASTRONOMER used to go out at night to observe the stars. One evening, as he wandered through the suburbs with his whole attention fixed on the sky, he fell accidentally into a deep well. While he lamented and bewailed his sores and bruises, and cried loudly for help, a neighbor ran to the well, and learning what had happened said: “Hark ye, old fellow, why, in striving to pry into what is in heaven, do you not manage to see what is on earth?”",
+      "id": "aesops-fables-063-p0001"
+    }
+  ]
+}

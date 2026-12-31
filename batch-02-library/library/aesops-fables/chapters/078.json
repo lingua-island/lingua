@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "078",
+  "order": 80,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Vine and the Goat",
+  "wordCount": 95,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-81.htm.xhtml",
+  "sourceAnchor": "chap78",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A VINE was luxuriant in the time of vintage with leaves and grapes. A Goat, passing by, nibbled its young tendrils and its leaves. The Vine addressed him and said: “Why do you thus injure me without a cause, and crop my leaves? Is there no young grass left? But I shall not have to wait long for my just revenge; for if you now should crop my leaves, and cut me down to my root, I shall provide the wine to pour over you when you are led as a victim to the sacrifice.”",
+      "id": "aesops-fables-078-p0001"
+    }
+  ]
+}

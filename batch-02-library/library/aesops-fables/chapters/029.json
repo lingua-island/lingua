@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "029",
+  "order": 31,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Bear and the Fox",
+  "wordCount": 62,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-32.htm.xhtml",
+  "sourceAnchor": "chap29",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A BEAR boasted very much of his philanthropy, saying that of all animals he was the most tender in his regard for man, for he had such respect for him that he would not even touch his dead body. A Fox hearing these words said with a smile to the Bear, “Oh! that you would eat the dead and not the living.”",
+      "id": "aesops-fables-029-p0001"
+    }
+  ]
+}

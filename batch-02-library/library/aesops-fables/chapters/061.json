@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "061",
+  "order": 63,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Sick Stag",
+  "wordCount": 65,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-64.htm.xhtml",
+  "sourceAnchor": "chap61",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A SICK STAG lay down in a quiet corner of its pasture-ground. His companions came in great numbers to inquire after his health, and each one helped himself to a share of the food which had been placed for his use; so that he died, not from his sickness, but from the failure of the means of living.",
+      "id": "aesops-fables-061-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Evil companions bring more hurt than profit.",
+      "id": "aesops-fables-061-p0002"
+    }
+  ]
+}

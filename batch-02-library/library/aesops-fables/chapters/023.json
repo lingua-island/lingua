@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "023",
+  "order": 25,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Lioness",
+  "wordCount": 89,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-26.htm.xhtml",
+  "sourceAnchor": "chap23",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A CONTROVERSY prevailed among the beasts of the field as to which of the animals deserved the most credit for producing the greatest number of whelps at a birth. They rushed clamorously into the presence of the Lioness and demanded of her the settlement of the dispute. “And you,” they said, “how many sons have you at a birth?” The Lioness laughed at them, and said: “Why! I have only one; but that one is altogether a thoroughbred Lion.”",
+      "id": "aesops-fables-023-p0001"
+    },
+    {
+      "type": "p",
+      "text": "The value is in the worth, not in the number.",
+      "id": "aesops-fables-023-p0002"
+    }
+  ]
+}

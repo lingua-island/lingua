@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "014",
+  "order": 16,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Boy Hunting Locusts",
+  "wordCount": 54,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-17.htm.xhtml",
+  "sourceAnchor": "chap14",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A BOY was hunting for locusts. He had caught a goodly number, when he saw a Scorpion, and mistaking him for a locust, reached out his hand to take him. The Scorpion, showing his sting, said: “If you had but touched me, my friend, you would have lost me, and all your locusts too!”",
+      "id": "aesops-fables-014-p0001"
+    }
+  ]
+}

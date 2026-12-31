@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "013",
+  "order": 15,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Charcoal-Burner And The Fuller",
+  "wordCount": 73,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-16.htm.xhtml",
+  "sourceAnchor": "chap13",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A CHARCOAL-BURNER carried on his trade in his own house. One day he met a friend, a Fuller, and entreated him to come and live with him, saying that they should be far better neighbors and that their housekeeping expenses would be lessened. The Fuller replied, “The arrangement is impossible as far as I am concerned, for whatever I should whiten, you would immediately blacken again with your charcoal.”",
+      "id": "aesops-fables-013-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Like will draw like.",
+      "id": "aesops-fables-013-p0002"
+    }
+  ]
+}

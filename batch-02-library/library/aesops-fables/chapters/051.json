@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "051",
+  "order": 53,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Horse and Groom",
+  "wordCount": 52,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-54.htm.xhtml",
+  "sourceAnchor": "chap51",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A GROOM used to spend whole days in currycombing and rubbing down his Horse, but at the same time stole his oats and sold them for his own profit. “Alas!” said the Horse, “if you really wish me to be in good condition, you should groom me less, and feed me more.”",
+      "id": "aesops-fables-051-p0001"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "062",
+  "order": 64,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Boy and the Nettles",
+  "wordCount": 71,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-65.htm.xhtml",
+  "sourceAnchor": "chap62",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A BOY was stung by a Nettle. He ran home and told his Mother, saying, “Although it hurts me very much, I only touched it gently.” “That was just why it stung you,” said his Mother. “The next time you touch a Nettle, grasp it boldly, and it will be soft as silk to your hand, and not in the least hurt you.”",
+      "id": "aesops-fables-062-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Whatever you do, do with all your might.",
+      "id": "aesops-fables-062-p0002"
+    }
+  ]
+}

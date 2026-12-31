@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-31T03:28:08.095Z",
+  "count": 12,
+  "books": [
+    {
+      "id": "alice-adventures-in-wonderland",
+      "order": 1,
+      "title": "Alice's Adventures in Wonderland",
+      "titleZh": "爱丽丝梦游仙境",
+      "author": "Lewis Carroll",
+      "authorZh": "刘易斯·卡罗尔",
+      "translator": "",
+      "description": "掉进兔子洞的爱丽丝闯入一个逻辑颠倒的奇妙世界：会说话的兔子、抽水烟的毛毛虫、永远在喝茶的帽匠，还有动不动就要砍人头的红心王后。完整十二章，配约翰·坦尼尔原版插图。",
+      "level": "A2–B1 · 入门经典",
+      "tags": [
+        "童话",
+        "奇幻",
+        "英国文学"
+      ],
+      "cover": "cover.webp",
+      "chapterCount": 12,
+      "extraCount": 1,
+      "wordCount": 26674,
+      "paragraphCount": 774,
+      "imageCount": 41,
+      "source": {
+        "provider": "Standard Ebooks",
+        "providerUrl": "https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel",
+        "edition": "Standard Ebooks edition · 2014-05-25（GitHub master 源文件）"
+      },
+      "licenseStatus": "public-domain-us",
+      "licenseSummary": "原文与插图据 Standard Ebooks 标注为美国公版（United States public domain）；Standard Ebooks 贡献者的编辑贡献以 CC0 1.0 放弃权利。其他国家和地区请自行确认当地法律。",
+      "language": "en-GB"
+    },
+    {
+      "id": "pride-and-prejudice",
+      "order": 2,
+      "title": "Pride and Prejudice",
+      "titleZh": "傲慢与偏见",
+      "author": "Jane Austen",
+      "authorZh": "简·奥斯汀",
+      "translator": "",
+      "description": "班纳特家有五个待嫁的女儿，新搬来的彬格莱先生与达西先生搅动了整个乡间。伊丽莎白与达西在误解、傲慢与偏见中反复试探，最终走向彼此理解。完整六十一章。",
+      "level": "B2–C1 · 文学经典",
+      "tags": [
+        "英国文学",
+        "爱情",
+        "社会"
+      ],
+      "cover": "cover.webp",
+      "chapterCount": 61,
+      "extraCount": 0,
+      "wordCount": 121917,
+      "paragraphCount": 2043,
+      "imageCount": 0,
+      "source": {
+        "provider": "Standard Ebooks",
+        "providerUrl": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice",
+        "edition": "Standard Ebooks edition · 2014-05-25（GitHub master 源文件）"
+      },
+      "licenseStatus": "public-domain-us",
+      "licenseSummary": "原文与插图据 Standard Ebooks 标注为美国公版（United States public domain）；Standard Ebooks 贡献者的编辑贡献以 CC0 1.0 放弃权利。其他国家和地区请自行确认当地法律。",
+      "language": "en-GB"
+    },
+    {
+      "id": "jane-eyre",
+      "order": 3,
+      "title": "Jane Eyre",
+      "titleZh": "简·爱",
+      "author": "Charlotte Brontë",
+      "authorZh": "夏洛蒂·勃朗特",
+      "translator": "",
+      "description": "孤女简·爱在舅妈家受尽冷眼，在洛伍德学校历经磨难，成年后到桑菲尔德庄园担任家庭教师，与罗切斯特先生相爱，却在婚礼当天发现一个被藏在阁楼里的秘密。完整三十八章，含版本前言、编辑说明与尾注。",
+      "level": "B2–C1 · 文学经典",
+      "tags": [
+        "英国文学",
+        "成长",
+        "女性"
+      ],
+      "cover": "cover.webp",
+      "chapterCount": 38,
+      "extraCount": 3,
+      "wordCount": 187467,
+      "paragraphCount": 4078,
+      "imageCount": 0,
+      "source": {
+        "provider": "Standard Ebooks",
+        "providerUrl": "https://standardebooks.org/ebooks/charlotte-bronte/jane-eyre",
+        "edition": "Standard Ebooks edition · 2019-11-10（GitHub master 源文件）"
+      },
+      "licenseStatus": "public-domain-us",
+      "licenseSummary": "原文与插图据 Standard Ebooks 标注为美国公版（United States public domain）；Standard Ebooks 贡献者的编辑贡献以 CC0 1.0 放弃权利。其他国家和地区请自行确认当地法律。",
+      "language": "en-GB"
+    },
+    {
+      "id": "the-great-gatsby",
+      "order": 4,
+      "title": "The Great Gatsby",
+      "titleZh": "了不起的盖茨比",
+      "author": "F. Scott Fitzgerald",
+      "authorZh": "F. S. 菲茨杰拉德",
+      "translator": "",
+      "description": "尼克搬到长岛西卵，隔壁住着夜夜笙歌的神秘富豪盖茨比。河对岸的绿灯、旧情人黛西、写满金字的派对，构成了爵士时代最璀璨也最易碎的幻梦。完整九章。",
+      "level": "B2–C1 · 文学经典",
+      "tags": [
+        "美国文学",
+        "爵士时代",
+        "社会"
+      ],
+      "cover": "cover.webp",
+      "chapterCount": 9,
+      "extraCount": 2,
+      "wordCount": 48443,
+      "paragraphCount": 1612,
+      "imageCount": 0,
+      "source": {
+        "provider": "Standard Ebooks",
+        "providerUrl": "https://standardebooks.org/ebooks/f-scott-fitzgerald/the-great-gatsby",
+        "edition": "Standard Ebooks edition · 2021-01-01（GitHub master 源文件）"
+      },
+      "licenseStatus": "public-domain-us",
+      "licenseSummary": "原文与插图据 Standard Ebooks 标注为美国公版（United States public domain）；Standard Ebooks 贡献者的编辑贡献以 CC0 1.0 放弃权利。其他国家和地区请自行确认当地法律。",
+      "language": "en-GB"
+    },
+    {
+      "id": "the-adventures-of-sherlock-holmes",
+      "order": 5,
+      "title": "The Adventures of Sherlock Holmes",
+      "titleZh": "福尔摩斯冒险史",
+      "author": "Arthur Conan Doyle",
+      "authorZh": "阿瑟·柯南·道尔",
+      "translator": "",
+      "description": "贝克街 221B 的侦探与医生搭档，在十二个独立案件中抽丝剥茧：波希米亚丑闻、红发会、斑点带子案、蓝宝石案……每一案都从细节出发，完整收录十二篇故事。",
+      "level": "B1–B2 · 悬疑经典",
+      "tags": [
+        "侦探",
+        "短篇集",
+        "英国文学"
+      ],
+      "cover": "cover.webp",
+      "chapterCount": 12,
+      "extraCount": 0,
+      "wordCount": 104526,
+      "paragraphCount": 2531,
+      "imageCount": 0,
+      "source": {
+        "provider": "Standard Ebooks",
+        "providerUrl": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-adventures-of-sherlock-holmes",
+        "edition": "Standard Ebooks edition · 2018-05-08（GitHub master 源文件）"
+      },
+      "licenseStatus": "public-domain-us",
+      "licenseSummary": "原文与插图据 Standard Ebooks 标注为美国公版（United States public domain）；Standard Ebooks 贡献者的编辑贡献以 CC0 1.0 放弃权利。其他国家和地区请自行确认当地法律。",
+      "language": "en-GB"
+    },
+    {
+      "id": "the-gift-of-the-magi",
+      "order": 6,
+      "title": "The Gift of the Magi",
+      "titleZh": "麦琪的礼物",
+      "author": "O. Henry",
+      "authorZh": "欧·亨利",
+      "translator": "",
+      "description": "德拉与吉姆只有一块八毛七分钱，却都想在圣诞前夜送出最好的礼物。欧·亨利最著名的短篇，完整保留原文，从第一句读到最后一句。",
+      "level": "A2–B1 · 短篇经典",
+      "tags": [
+        "短篇",
+        "美国文学",
+        "温情"
+      ],
+      "cover": "cover.webp",
+      "chapterCount": 1,
+      "extraCount": 0,
+      "wordCount": 2073,
+      "paragraphCount": 45,
+      "imageCount": 0,
+      "source": {
+        "provider": "Project Gutenberg",
+        "providerUrl": "https://www.gutenberg.org/ebooks/7256",
+        "edition": "Project Gutenberg eBook #7256 · ePub3 with images"
+      },
+      "licenseStatus": "public-domain-us",
+      "licenseSummary": "Project Gutenberg 标注为美国公版（Public domain in the USA）。按 Project Gutenberg License 使用，保留 eBook 编号、来源链接与许可说明；其他国家和地区请自行确认当地法律。",
+      "language": "en"
+    },
+    {
+      "id": "aesops-fables",
+      "order": 7,
+      "title": "Aesop's Fables",
+      "titleZh": "伊索寓言",
+      "author": "Aesop",
+      "authorZh": "伊索",
+      "translator": "George Fyler Townsend",
+      "description": "狐狸与葡萄、龟兔赛跑、狼来了……古希腊寓言经乔治·菲勒·汤森英译，收录三百余则完整寓言。每则独立成章，书前附前言与《伊索生平》，书后附注释与索引。",
+      "level": "A1–B1 · 寓言集",
+      "tags": [
+        "寓言",
+        "短篇集",
+        "古典"
+      ],
+      "cover": "cover.webp",
+      "chapterCount": 313,
+      "extraCount": 3,
+      "wordCount": 40205,
+      "paragraphCount": 470,
+      "imageCount": 0,
+      "source": {
+        "provider": "Project Gutenberg",
+        "providerUrl": "https://www.gutenberg.org/ebooks/21",
+        "edition": "Project Gutenberg eBook #21 · ePub3 with images"
+      },
+      "licenseStatus": "public-domain-us",
+      "licenseSummary": "Project Gutenberg 标注为美国公版（Public domain in the USA）。按 Project Gutenberg License 使用，保留 eBook 编号、来源链接与许可说明；其他国家和地区请自行确认当地法律。",
+      "language": "en"
+    },
+    {
+      "id": "the-happy-prince-and-other-tales",
+      "order": 8,
+      "title": "The Happy Prince and Other Tales",
+      "titleZh": "快乐王子及其他故事",
+      "author": "Oscar Wilde",
+      "authorZh": "奥斯卡·王尔德",
+      "translator": "",
+      "description": "一只燕子停在快乐王子的雕像肩头，替他摘下宝石送给城中的穷人；夜莺用生命歌唱一朵红玫瑰……王尔德五篇经典童话，完整收录，保留原版插图。",
+      "level": "A2–B1 · 童话经典",
+      "tags": [
+        "童话",
+        "短篇集",
+        "英国文学"
+      ],
+      "cover": "cover.webp",
+      "chapterCount": 5,
+      "extraCount": 0,
+      "wordCount": 16162,
+      "paragraphCount": 396,
+      "imageCount": 12,
+      "source": {
+        "provider": "Project Gutenberg",
+        "providerUrl": "https://www.gutenberg.org/ebooks/902",
+        "edition": "Project Gutenberg eBook #902 · ePub3 with images"
+      },
+      "licenseStatus": "public-domain-us",
+      "licenseSummary": "Project Gutenberg 标注为美国公版（Public domain in the USA）。按 Project Gutenberg License 使用，保留 eBook 编号、来源链接与许可说明；其他国家和地区请自行确认当地法律。",
+      "language": "en"
+    },
+    {
+      "id": "the-secret-garden",
+      "order": 9,
+      "title": "The Secret Garden",
+      "titleZh": "秘密花园",
+      "author": "Frances Hodgson Burnett",
+      "authorZh": "弗朗西丝·霍奇森·伯内特",
+      "translator": "",
+      "description": "父母双亡的玛丽被送到约克郡的庄园，在一只知更鸟的带领下找到了被锁了十年的秘密花园。随着花园复苏，她也和少爷科林一起重新学会奔跑与欢笑。完整二十七章。",
+      "level": "A2–B1 · 成长经典",
+      "tags": [
+        "儿童文学",
+        "成长",
+        "英国文学"
+      ],
+      "cover": "cover.webp",
+      "chapterCount": 27,
+      "extraCount": 0,
+      "wordCount": 80783,
+      "paragraphCount": 2131,
+      "imageCount": 0,
+      "source": {
+        "provider": "Project Gutenberg",
+        "providerUrl": "https://www.gutenberg.org/ebooks/113",
+        "edition": "Project Gutenberg eBook #113 · ePub3 with images"
+      },
+      "licenseStatus": "public-domain-us",
+      "licenseSummary": "Project Gutenberg 标注为美国公版（Public domain in the USA）。按 Project Gutenberg License 使用，保留 eBook 编号、来源链接与许可说明；其他国家和地区请自行确认当地法律。",
+      "language": "en"
+    },
+    {
+      "id": "the-adventures-of-tom-sawyer",
+      "order": 10,
+      "title": "The Adventures of Tom Sawyer",
+      "titleZh": "汤姆·索亚历险记",
+      "author": "Mark Twain",
+      "authorZh": "马克·吐温",
+      "translator": "",
+      "description": "刷篱笆、逃学、当海盗、参加自己的葬礼，还在山洞里撞见一桩谋杀案——密西西比河畔的汤姆·索亚把童年过成了冒险。完整三十五章，保留原书插图。",
+      "level": "A2–B2 · 冒险经典",
+      "tags": [
+        "冒险",
+        "成长",
+        "美国文学"
+      ],
+      "cover": "cover.webp",
+      "chapterCount": 35,
+      "extraCount": 1,
+      "wordCount": 70684,
+      "paragraphCount": 1863,
+      "imageCount": 161,
+      "source": {
+        "provider": "Project Gutenberg",
+        "providerUrl": "https://www.gutenberg.org/ebooks/74",
+        "edition": "Project Gutenberg eBook #74 · ePub3 with images"
+      },
+      "licenseStatus": "public-domain-us",
+      "licenseSummary": "Project Gutenberg 标注为美国公版（Public domain in the USA）。按 Project Gutenberg License 使用，保留 eBook 编号、来源链接与许可说明；其他国家和地区请自行确认当地法律。",
+      "language": "en"
+    },
+    {
+      "id": "the-wonderful-wizard-of-oz",
+      "order": 11,
+      "title": "The Wonderful Wizard of Oz",
+      "titleZh": "绿野仙踪",
+      "author": "L. Frank Baum",
+      "authorZh": "L. 弗兰克·鲍姆",
+      "translator": "",
+      "description": "龙卷风把多萝西吹到了奥兹国。她沿着黄砖路寻找回家的方法，途中遇见稻草人、铁皮樵夫和胆小的狮子，也遇见了翡翠城背后的真相。完整二十四章，附原版插图。",
+      "level": "A2–B1 · 童话经典",
+      "tags": [
+        "童话",
+        "奇幻",
+        "冒险"
+      ],
+      "cover": "cover.webp",
+      "chapterCount": 24,
+      "extraCount": 1,
+      "wordCount": 39322,
+      "paragraphCount": 1108,
+      "imageCount": 0,
+      "source": {
+        "provider": "Project Gutenberg",
+        "providerUrl": "https://www.gutenberg.org/ebooks/55",
+        "edition": "Project Gutenberg eBook #55 · ePub3 with images"
+      },
+      "licenseStatus": "public-domain-us",
+      "licenseSummary": "Project Gutenberg 标注为美国公版（Public domain in the USA）。按 Project Gutenberg License 使用，保留 eBook 编号、来源链接与许可说明；其他国家和地区请自行确认当地法律。",
+      "language": "en"
+    },
+    {
+      "id": "peter-pan",
+      "order": 12,
+      "title": "Peter Pan",
+      "titleZh": "彼得·潘",
+      "author": "J. M. Barrie",
+      "authorZh": "J. M. 巴里",
+      "translator": "",
+      "description": "永远长不大的彼得·潘带着温迪和弟弟们飞往永无岛，那里有迷失的孩子、人鱼、印第安人和虎克船长。十七个完整章节，从“彼得闯进来”到“温迪长大以后”。",
+      "level": "A2–B1 · 童话经典",
+      "tags": [
+        "童话",
+        "奇幻",
+        "英国文学"
+      ],
+      "cover": "cover.webp",
+      "chapterCount": 17,
+      "extraCount": 0,
+      "wordCount": 47088,
+      "paragraphCount": 1654,
+      "imageCount": 0,
+      "source": {
+        "provider": "Project Gutenberg",
+        "providerUrl": "https://www.gutenberg.org/ebooks/16",
+        "edition": "Project Gutenberg eBook #16 · ePub3 with images"
+      },
+      "licenseStatus": "public-domain-us",
+      "licenseSummary": "Project Gutenberg 标注为美国公版（Public domain in the USA）。按 Project Gutenberg License 使用，保留 eBook 编号、来源链接与许可说明；其他国家和地区请自行确认当地法律。",
+      "language": "en"
+    }
+  ],
+  "restrictedNotices": [
+    {
+      "slug": "the-little-prince",
+      "title": "The Little Prince",
+      "titleZh": "小王子",
+      "reason": "Katherine Woods 1943 年英文译本在美国仍受版权保护（预计 2039 年才进入公有领域），无法确认可公开再发布，因此完整英文版不加入公开书库；原有节选保留为精读版，个人本地学习可通过导入工具以 --personal 模式自行导入。"
+    }
+  ]
+}

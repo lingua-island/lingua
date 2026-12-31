@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "054",
+  "order": 56,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Oxen and the Butchers",
+  "wordCount": 124,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-57.htm.xhtml",
+  "sourceAnchor": "chap54",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "THE OXEN once upon a time sought to destroy the Butchers, who practiced a trade destructive to their race. They assembled on a certain day to carry out their purpose, and sharpened their horns for the contest. But one of them who was exceedingly old (for many a field had he plowed) thus spoke: “These Butchers, it is true, slaughter us, but they do so with skillful hands, and with no unnecessary pain. If we get rid of them, we shall fall into the hands of unskillful operators, and thus suffer a double death: for you may be assured, that though all the Butchers should perish, yet will men never want beef.”",
+      "id": "aesops-fables-054-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Do not be in a hurry to change one evil for another.",
+      "id": "aesops-fables-054-p0002"
+    }
+  ]
+}

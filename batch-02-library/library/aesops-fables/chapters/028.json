@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "028",
+  "order": 30,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Mountain in Labor",
+  "wordCount": 47,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-31.htm.xhtml",
+  "sourceAnchor": "chap28",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A MOUNTAIN was once greatly agitated. Loud groans and noises were heard, and crowds of people came from all parts to see what was the matter. While they were assembled in anxious expectation of some terrible calamity, out came a Mouse.",
+      "id": "aesops-fables-028-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Don’t make much ado about nothing.",
+      "id": "aesops-fables-028-p0002"
+    }
+  ]
+}

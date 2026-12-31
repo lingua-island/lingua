@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "056",
+  "order": 58,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Boys and the Frogs",
+  "wordCount": 53,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-59.htm.xhtml",
+  "sourceAnchor": "chap56",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "SOME BOYS, playing near a pond, saw a number of Frogs in the water and began to pelt them with stones. They killed several of them, when one of the Frogs, lifting his head out of the water, cried out: “Pray stop, my boys: what is sport to you, is death to us.”",
+      "id": "aesops-fables-056-p0001"
+    }
+  ]
+}

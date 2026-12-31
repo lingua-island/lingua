@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "046",
+  "order": 48,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Porker, the Sheep, and the Goat",
+  "wordCount": 86,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-49.htm.xhtml",
+  "sourceAnchor": "chap46",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A young Pig was shut up in a fold-yard with a Goat and a Sheep. On one occasion the shepherd laid hold of him, when he grunted, and squeaked, and resisted violently. The Sheep and the Goat complained of his distressing cries, and said, “He often handles us, and we do not cry out.” To this he replied, “Your handling and mine are very different things. He catches you only for your wool, or your milk, but he lays hold on me for my very life.”",
+      "id": "aesops-fables-046-p0001"
+    }
+  ]
+}

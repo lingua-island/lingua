@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "067",
+  "order": 69,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Kid and the Wolf",
+  "wordCount": 64,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-70.htm.xhtml",
+  "sourceAnchor": "chap67",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A KID standing on the roof of a house, out of harm’s way, saw a Wolf passing by and immediately began to taunt and revile him. The Wolf, looking up, said, “Sirrah! I hear thee: yet it is not thou who mockest me, but the roof on which thou art standing.”",
+      "id": "aesops-fables-067-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Time and place often give the advantage to the weak over the strong.",
+      "id": "aesops-fables-067-p0002"
+    }
+  ]
+}

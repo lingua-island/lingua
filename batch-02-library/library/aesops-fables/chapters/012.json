@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "012",
+  "order": 14,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Hare and the Tortoise",
+  "wordCount": 134,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-15.htm.xhtml",
+  "sourceAnchor": "chap12",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A HARE one day ridiculed the short feet and slow pace of the Tortoise, who replied, laughing: “Though you be swift as the wind, I will beat you in a race.” The Hare, believing her assertion to be simply impossible, assented to the proposal; and they agreed that the Fox should choose the course and fix the goal. On the day appointed for the race the two started together. The Tortoise never for a moment stopped, but went on with a slow but steady pace straight to the end of the course. The Hare, lying down by the wayside, fell fast asleep. At last waking up, and moving as fast as he could, he saw the Tortoise had reached the goal, and was comfortably dozing after her fatigue.",
+      "id": "aesops-fables-012-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Slow but steady wins the race.",
+      "id": "aesops-fables-012-p0002"
+    }
+  ]
+}

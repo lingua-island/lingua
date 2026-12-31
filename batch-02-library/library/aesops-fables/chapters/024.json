@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "024",
+  "order": 26,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Farmer and the Snake",
+  "wordCount": 72,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-27.htm.xhtml",
+  "sourceAnchor": "chap24",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "ONE WINTER a Farmer found a Snake stiff and frozen with cold. He had compassion on it, and taking it up, placed it in his bosom. The Snake was quickly revived by the warmth, and resuming its natural instincts, bit its benefactor, inflicting on him a mortal wound. “Oh,” cried the Farmer with his last breath, “I am rightly served for pitying a scoundrel.”",
+      "id": "aesops-fables-024-p0001"
+    },
+    {
+      "type": "p",
+      "text": "The greatest kindness will not bind the ungrateful.",
+      "id": "aesops-fables-024-p0002"
+    }
+  ]
+}

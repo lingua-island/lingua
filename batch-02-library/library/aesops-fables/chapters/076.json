@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "076",
+  "order": 78,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Belly and the Members",
+  "wordCount": 70,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-79.htm.xhtml",
+  "sourceAnchor": "chap76",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "THE MEMBERS of the Body rebelled against the Belly, and said, “Why should we be perpetually engaged in administering to your wants, while you do nothing but take your rest, and enjoy yourself in luxury and self-indulgence?” The Members carried out their resolve and refused their assistance to the Belly. The whole Body quickly became debilitated, and the hands, feet, mouth, and eyes, when too late, repented of their folly.",
+      "id": "aesops-fables-076-p0001"
+    }
+  ]
+}

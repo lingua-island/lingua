@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "034",
+  "order": 36,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Dog in the Manger",
+  "wordCount": 52,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-37.htm.xhtml",
+  "sourceAnchor": "chap34",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A DOG lay in a manger, and by his growling and snapping prevented the oxen from eating the hay which had been placed for them. “What a selfish Dog!” said one of them to his companions; “he cannot eat the hay himself, and yet refuses to allow those to eat who can.”",
+      "id": "aesops-fables-034-p0001"
+    }
+  ]
+}

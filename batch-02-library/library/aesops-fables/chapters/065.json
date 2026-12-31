@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "065",
+  "order": 67,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Cat and the Birds",
+  "wordCount": 93,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-68.htm.xhtml",
+  "sourceAnchor": "chap65",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A CAT, hearing that the Birds in a certain aviary were ailing dressed himself up as a physician, and, taking his cane and a bag of instruments becoming his profession, went to call on them. He knocked at the door and inquired of the inmates how they all did, saying that if they were ill, he would be happy to prescribe for them and cure them. They replied, “We are all very well, and shall continue so, if you will only be good enough to go away, and leave us as we are.”",
+      "id": "aesops-fables-065-p0001"
+    }
+  ]
+}

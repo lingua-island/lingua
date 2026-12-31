@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "050",
+  "order": 52,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Lion, the Mouse, and the Fox",
+  "wordCount": 86,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-53.htm.xhtml",
+  "sourceAnchor": "chap50",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A LION, fatigued by the heat of a summer’s day, fell fast asleep in his den. A Mouse ran over his mane and ears and woke him from his slumbers. He rose up and shook himself in great wrath, and searched every corner of his den to find the Mouse. A Fox seeing him said: “A fine Lion you are, to be frightened of a Mouse.” “’Tis not the Mouse I fear,” said the Lion; “I resent his familiarity and ill-breeding.”",
+      "id": "aesops-fables-050-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Little liberties are great offenses.",
+      "id": "aesops-fables-050-p0002"
+    }
+  ]
+}

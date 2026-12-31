@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "079",
+  "order": 81,
+  "group": "chapter",
+  "type": "fable",
+  "title": "Jupiter and the Monkey",
+  "wordCount": 103,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-82.htm.xhtml",
+  "sourceAnchor": "chap79",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "JUPITER ISSUED a proclamation to all the beasts of the forest and promised a royal reward to the one whose offspring should be deemed the handsomest. The Monkey came with the rest and presented, with all a mother’s tenderness, a flat-nosed, hairless, ill-featured young Monkey as a candidate for the promised reward. A general laugh saluted her on the presentation of her son. She resolutely said, “I know not whether Jupiter will allot the prize to my son, but this I do know, that he is at least in the eyes of me his mother, the dearest, handsomest, and most beautiful of all.”",
+      "id": "aesops-fables-079-p0001"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "026",
+  "order": 28,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Pomegranate, Apple-Tree, and Bramble",
+  "wordCount": 49,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-29.htm.xhtml",
+  "sourceAnchor": "lchap26",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "THE POMEGRANATE and Apple-Tree disputed as to which was the most beautiful. When their strife was at its height, a Bramble from the neighboring hedge lifted up its voice, and said in a boastful tone: “Pray, my dear friends, in my presence at least cease from such vain disputings.”",
+      "id": "aesops-fables-026-p0001"
+    }
+  ]
+}

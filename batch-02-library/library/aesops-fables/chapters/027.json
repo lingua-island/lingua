@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "027",
+  "order": 29,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Farmer and the Stork",
+  "wordCount": 145,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-30.htm.xhtml",
+  "sourceAnchor": "chap27",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A FARMER placed nets on his newly-sown plowlands and caught a number of Cranes, which came to pick up his seed. With them he trapped a Stork that had fractured his leg in the net and was earnestly beseeching the Farmer to spare his life. “Pray save me, Master,” he said, “and let me go free this once. My broken limb should excite your pity. Besides, I am no Crane, I am a Stork, a bird of excellent character; and see how I love and slave for my father and mother. Look too, at my feathers—they are not the least like those of a Crane.” The Farmer laughed aloud and said, “It may be all as you say, I only know this: I have taken you with these robbers, the Cranes, and you must die in their company.”",
+      "id": "aesops-fables-027-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Birds of a feather flock together.",
+      "id": "aesops-fables-027-p0002"
+    }
+  ]
+}

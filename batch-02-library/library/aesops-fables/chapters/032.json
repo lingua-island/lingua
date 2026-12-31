@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "032",
+  "order": 34,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Raven and the Swan",
+  "wordCount": 84,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-35.htm.xhtml",
+  "sourceAnchor": "chap32",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A RAVEN saw a Swan and desired to secure for himself the same beautiful plumage. Supposing that the Swan’s splendid white color arose from his washing in the water in which he swam, the Raven left the altars in the neighborhood where he picked up his living, and took up residence in the lakes and pools. But cleansing his feathers as often as he would, he could not change their color, while through want of food he perished.",
+      "id": "aesops-fables-032-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Change of habit cannot alter Nature.",
+      "id": "aesops-fables-032-p0002"
+    }
+  ]
+}

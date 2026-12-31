@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "030",
+  "order": 32,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Tortoise and the Eagle",
+  "wordCount": 148,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-33.htm.xhtml",
+  "sourceAnchor": "chap30",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A TORTOISE, lazily basking in the sun, complained to the sea-birds of her hard fate, that no one would teach her to fly. An Eagle, hovering near, heard her lamentation and demanded what reward she would give him if he would take her aloft and float her in the air. “I will give you,” she said, “all the riches of the Red Sea.” “I will teach you to fly then,” said the Eagle; and taking her up in his talons he carried her almost to the clouds suddenly he let her go, and she fell on a lofty mountain, dashing her shell to pieces. The Tortoise exclaimed in the moment of death: “I have deserved my present fate; for what had I to do with wings and clouds, who can with difficulty move about on the earth?”",
+      "id": "aesops-fables-030-p0001"
+    },
+    {
+      "type": "p",
+      "text": "If men had all they wished, they would be often ruined.",
+      "id": "aesops-fables-030-p0002"
+    }
+  ]
+}

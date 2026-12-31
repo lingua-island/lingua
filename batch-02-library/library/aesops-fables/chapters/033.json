@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "033",
+  "order": 35,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Thirsty Pigeon",
+  "wordCount": 65,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-36.htm.xhtml",
+  "sourceAnchor": "chap33",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A PIGEON, oppressed by excessive thirst, saw a goblet of water painted on a signboard. Not supposing it to be only a picture, she flew towards it with a loud whir and unwittingly dashed against the signboard, jarring herself terribly. Having broken her wings by the blow, she fell to the ground, and was caught by one of the bystanders.",
+      "id": "aesops-fables-033-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Zeal should not outrun discretion.",
+      "id": "aesops-fables-033-p0002"
+    }
+  ]
+}

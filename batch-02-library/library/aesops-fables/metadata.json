@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "aesops-fables",
+  "order": 7,
+  "title": "Aesop's Fables",
+  "titleZh": "伊索寓言",
+  "author": "Aesop",
+  "authorZh": "伊索",
+  "translator": "George Fyler Townsend",
+  "description": "狐狸与葡萄、龟兔赛跑、狼来了……古希腊寓言经乔治·菲勒·汤森英译，收录三百余则完整寓言。每则独立成章，书前附前言与《伊索生平》，书后附注释与索引。",
+  "language": "en",
+  "level": "A1–B1 · 寓言集",
+  "tags": [
+    "寓言",
+    "短篇集",
+    "古典"
+  ],
+  "cover": "cover.webp",
+  "coverNote": "词屿 Lingua 原创排版封面（未使用来源 edition 的封面图，避免第三方封面版权问题）。",
+  "source": {
+    "provider": "Project Gutenberg",
+    "providerUrl": "https://www.gutenberg.org/ebooks/21",
+    "repoUrl": "",
+    "edition": "Project Gutenberg eBook #21 · ePub3 with images",
+    "editionDate": "2008-06-25",
+    "identifier": "http://www.gutenberg.org/21",
+    "rights": "Public domain in the USA.",
+    "readingOrder": "EPUB OPF spine + EPUB nav/NCX 目录（非文件名排序）",
+    "sourceSpineDocuments": 321,
+    "sourceTocEntries": 322,
+    "excludedDocuments": [
+      {
+        "file": "OEBPS/wrap0000.xhtml",
+        "reason": "封面包装页（原创封面由词屿生成）"
+      },
+      {
+        "file": "OEBPS/1921880951563966176_21-h-0.htm.xhtml",
+        "reason": "Project Gutenberg 文件头（来源与许可信息已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/1921880951563966176_21-h-1.htm.xhtml",
+        "reason": "目录/插图目录/索引页（CONTENTS），不属原著正文"
+      },
+      {
+        "file": "OEBPS/1921880951563966176_21-h-318.htm.xhtml",
+        "reason": "目录/插图目录/索引页（INDEX），不属原著正文"
+      },
+      {
+        "file": "OEBPS/1921880951563966176_21-h-319.htm.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      }
+    ],
+    "gutenbergId": 21
+  },
+  "license": {
+    "status": "public-domain-us",
+    "publicDomain": true,
+    "distribution": "public",
+    "summary": "Project Gutenberg 标注为美国公版（Public domain in the USA）。按 Project Gutenberg License 使用，保留 eBook 编号、来源链接与许可说明；其他国家和地区请自行确认当地法律。",
+    "sourceText": "Public domain in the USA.",
+    "editorialContributions": "Project Gutenberg 数字化整理；词屿 Lingua 仅做章节结构提取与排版展示，不改写原文。",
+    "licenseUrl": "https://www.gutenberg.org/policy/license.html",
+    "provider": "Project Gutenberg",
+    "providerUrl": "https://www.gutenberg.org/ebooks/21",
+    "edition": "Project Gutenberg eBook #21 · ePub3 with images",
+    "editionDate": "2008-06-25",
+    "identifier": "http://www.gutenberg.org/21",
+    "attribution": "Project Gutenberg eBook #21 (https://www.gutenberg.org/ebooks/21); by Aesop; translated by George Fyler Townsend."
+  },
+  "illustrations": "本书正文无插图。",
+  "translation": {
+    "included": false,
+    "coverage": 0,
+    "note": "公开书库仅收录英文原著完整版，不包含任何现代中文出版社的受版权保护译文；translations/ 目录预留给后续经确认授权的译文。"
+  },
+  "counts": {
+    "chapters": 313,
+    "extras": 3,
+    "totalSections": 316,
+    "words": 40205,
+    "paragraphs": 470,
+    "blocks": 471,
+    "images": 0,
+    "contentWords": 34074,
+    "contentParagraphs": 427,
+    "contentBlocks": 427,
+    "contentImages": 0,
+    "extraWords": 6131,
+    "extraParagraphs": 43,
+    "extraBlocks": 44,
+    "extraImages": 0
+  },
+  "stats": {
+    "expectedChapters": 313,
+    "missingChapters": [],
+    "anomalies": [],
+    "warnings": [
+      "存在重复标题：the kid and the wolf；the fox and the monkey；the wolf and the lion；the two frogs；the fox and the lion"
+    ]
+  },
+  "importedAt": "2026-12-31T03:28:00.469Z",
+  "importerVersion": "1.0.0"
+}

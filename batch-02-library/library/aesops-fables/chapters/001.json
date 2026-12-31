@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "001",
+  "order": 3,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Lion And The Mouse",
+  "wordCount": 133,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-4.htm.xhtml",
+  "sourceAnchor": "chap01",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A LION was awakened from sleep by a Mouse running over his face. Rising up angrily, he caught him and was about to kill him, when the Mouse piteously entreated, saying: “If you would only spare my life, I would be sure to repay your kindness.” The Lion laughed and let him go. It happened shortly after this that the Lion was caught by some hunters, who bound him by strong ropes to the ground. The Mouse, recognizing his roar, came and gnawed the rope with his teeth, and set him free, exclaiming:",
+      "id": "aesops-fables-001-p0001"
+    },
+    {
+      "type": "p",
+      "text": "“You ridiculed the idea of my ever being able to help you, not expecting to receive from me any repayment of your favour; now you know that it is possible for even a Mouse to confer benefits on a Lion.”",
+      "id": "aesops-fables-001-p0002"
+    }
+  ]
+}
