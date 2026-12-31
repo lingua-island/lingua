@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "111",
+  "order": 113,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Ass, the Cock, and the Lion",
+  "wordCount": 105,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-114.htm.xhtml",
+  "sourceAnchor": "chap111",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "AN ASS and a Cock were in a straw-yard together when a Lion, desperate from hunger, approached the spot. He was about to spring upon the Ass, when the Cock (to the sound of whose voice the Lion, it is said, has a singular aversion) crowed loudly, and the Lion fled away as fast as he could. The Ass, observing his trepidation at the mere crowing of a Cock summoned courage to attack him, and galloped after him for that purpose. He had run no long distance, when the Lion, turning about, seized him and tore him to pieces.",
+      "id": "aesops-fables-111-p0001"
+    },
+    {
+      "type": "p",
+      "text": "False confidence often leads into danger.",
+      "id": "aesops-fables-111-p0002"
+    }
+  ]
+}

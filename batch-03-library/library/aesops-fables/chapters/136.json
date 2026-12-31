@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "136",
+  "order": 138,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Swan and the Goose",
+  "wordCount": 96,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-139.htm.xhtml",
+  "sourceAnchor": "chap136",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A CERTAIN rich man bought in the market a Goose and a Swan. He fed the one for his table and kept the other for the sake of its song. When the time came for killing the Goose, the cook went to get him at night, when it was dark, and he was not able to distinguish one bird from the other. By mistake he caught the Swan instead of the Goose. The Swan, threatened with death, burst forth into song and thus made himself known by his voice, and preserved his life by his melody.",
+      "id": "aesops-fables-136-p0001"
+    }
+  ]
+}

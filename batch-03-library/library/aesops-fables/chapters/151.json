@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "151",
+  "order": 153,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Traveler and Fortune",
+  "wordCount": 111,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-154.htm.xhtml",
+  "sourceAnchor": "chap151",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A TRAVELER wearied from a long journey lay down, overcome with fatigue, on the very brink of a deep well. Just as he was about to fall into the water, Dame Fortune, it is said, appeared to him and waking him from his slumber thus addressed him: “Good Sir, pray wake up: for if you fall into the well, the blame will be thrown on me, and I shall get an ill name among mortals; for I find that men are sure to impute their calamities to me, however much by their own folly they have really brought them on themselves.”",
+      "id": "aesops-fables-151-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Everyone is more or less master of his own fate.",
+      "id": "aesops-fables-151-p0002"
+    }
+  ]
+}

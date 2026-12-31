@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "123",
+  "order": 125,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Wolf and the Shepherds",
+  "wordCount": 37,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-126.htm.xhtml",
+  "sourceAnchor": "chap123",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A WOLF, passing by, saw some Shepherds in a hut eating a haunch of mutton for their dinner. Approaching them, he said, “What a clamor you would raise if I were to do as you are doing!”",
+      "id": "aesops-fables-123-p0001"
+    }
+  ]
+}

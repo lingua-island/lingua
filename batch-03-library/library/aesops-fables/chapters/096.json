@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "096",
+  "order": 98,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Huntsman and the Fisherman",
+  "wordCount": 118,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-99.htm.xhtml",
+  "sourceAnchor": "chap96",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A HUNTSMAN, returning with his dogs from the field, fell in by chance with a Fisherman who was bringing home a basket well laden with fish. The Huntsman wished to have the fish, and their owner experienced an equal longing for the contents of the game-bag. They quickly agreed to exchange the produce of their day’s sport. Each was so well pleased with his bargain that they made for some time the same exchange day after day. Finally a neighbor said to them, “If you go on in this way, you will soon destroy by frequent use the pleasure of your exchange, and each will again wish to retain the fruits of his own sport.”",
+      "id": "aesops-fables-096-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Abstain and enjoy.",
+      "id": "aesops-fables-096-p0002"
+    }
+  ]
+}

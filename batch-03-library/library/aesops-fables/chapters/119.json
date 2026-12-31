@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "119",
+  "order": 121,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Master and His Dogs",
+  "wordCount": 94,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-122.htm.xhtml",
+  "sourceAnchor": "chap119",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A CERTAIN MAN, detained by a storm in his country house, first of all killed his sheep, and then his goats, for the maintenance of his household. The storm still continuing, he was obliged to slaughter his yoke oxen for food. On seeing this, his Dogs took counsel together, and said, “It is time for us to be off, for if the master spare not his oxen, who work for his gain, how can we expect him to spare us?”",
+      "id": "aesops-fables-119-p0001"
+    },
+    {
+      "type": "p",
+      "text": "He is not to be trusted as a friend who mistreats his own family.",
+      "id": "aesops-fables-119-p0002"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "115",
+  "order": 117,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Bee and Jupiter",
+  "wordCount": 136,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-118.htm.xhtml",
+  "sourceAnchor": "chap115",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A BEE from Mount Hymettus, the queen of the hive, ascended to Olympus to present Jupiter some honey fresh from her combs. Jupiter, delighted with the offering of honey, promised to give whatever she should ask. She therefore besought him, saying, “Give me, I pray thee, a sting, that if any mortal shall approach to take my honey, I may kill him.” Jupiter was much displeased, for he loved the race of man, but could not refuse the request because of his promise. He thus answered the Bee: “You shall have your request, but it will be at the peril of your own life. For if you use your sting, it shall remain in the wound you make, and then you will die from the loss of it.”",
+      "id": "aesops-fables-115-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Evil wishes, like chickens, come home to roost.",
+      "id": "aesops-fables-115-p0002"
+    }
+  ]
+}

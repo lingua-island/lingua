@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "142",
+  "order": 144,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Lamp",
+  "wordCount": 62,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-145.htm.xhtml",
+  "sourceAnchor": "chap142",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A LAMP, soaked with too much oil and flaring brightly, boasted that it gave more light than the sun. Then a sudden puff of wind arose, and the Lamp was immediately extinguished. Its owner lit it again, and said: “Boast no more, but henceforth be content to give thy light in silence. Know that not even the stars need to be relit.”",
+      "id": "aesops-fables-142-p0001"
+    }
+  ]
+}

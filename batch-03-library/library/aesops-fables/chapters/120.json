@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "120",
+  "order": 122,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Old Hound",
+  "wordCount": 114,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-123.htm.xhtml",
+  "sourceAnchor": "chap120",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A HOUND, who in the days of his youth and strength had never yielded to any beast of the forest, encountered in his old age a boar in the chase. He seized him boldly by the ear, but could not retain his hold because of the decay of his teeth, so that the boar escaped. His master, quickly coming up, was very much disappointed, and fiercely abused the dog. The Hound looked up and said, “It was not my fault master: my spirit was as good as ever, but I could not help my infirmities. I rather deserve to be praised for what I have been, than to be blamed for what I am.”",
+      "id": "aesops-fables-120-p0001"
+    }
+  ]
+}

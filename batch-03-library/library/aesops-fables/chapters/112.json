@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "112",
+  "order": 114,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Rivers and the Sea",
+  "wordCount": 66,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-115.htm.xhtml",
+  "sourceAnchor": "chap112",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "THE RIVERS joined together to complain to the Sea, saying, “Why is it that when we flow into your tides so potable and sweet, you work in us such a change, and make us salty and unfit to drink?” The Sea, perceiving that they intended to throw the blame on him, said, “Pray cease to flow into me, and then you will not be made briny.”",
+      "id": "aesops-fables-112-p0001"
+    }
+  ]
+}

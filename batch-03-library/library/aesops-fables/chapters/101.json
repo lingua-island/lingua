@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "101",
+  "order": 103,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Two Dogs",
+  "wordCount": 122,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-104.htm.xhtml",
+  "sourceAnchor": "chap101",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A MAN had two dogs: a Hound, trained to assist him in his sports, and a Housedog, taught to watch the house. When he returned home after a good day’s sport, he always gave the Housedog a large share of his spoil. The Hound, feeling much aggrieved at this, reproached his companion, saying, “It is very hard to have all this labor, while you, who do not assist in the chase, luxuriate on the fruits of my exertions.” The Housedog replied, “Do not blame me, my friend, but find fault with the master, who has not taught me to labor, but to depend for subsistence on the labor of others.”",
+      "id": "aesops-fables-101-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Children are not to be blamed for the faults of their parents.",
+      "id": "aesops-fables-101-p0002"
+    }
+  ]
+}

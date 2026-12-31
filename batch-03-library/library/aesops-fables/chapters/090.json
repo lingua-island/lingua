@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "090",
+  "order": 92,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Æthiop",
+  "wordCount": 67,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-93.htm.xhtml",
+  "sourceAnchor": "chap90",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "THE PURCHASER of a black servant was persuaded that the color of his skin arose from dirt contracted through the neglect of his former masters. On bringing him home he resorted to every means of cleaning, and subjected the man to incessant scrubbings. The servant caught a severe cold, but he never changed his color or complexion.",
+      "id": "aesops-fables-090-p0001"
+    },
+    {
+      "type": "p",
+      "text": "What’s bred in the bone will stick to the flesh.",
+      "id": "aesops-fables-090-p0002"
+    }
+  ]
+}

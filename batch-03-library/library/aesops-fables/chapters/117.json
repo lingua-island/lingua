@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "117",
+  "order": 119,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Three Tradesmen",
+  "wordCount": 85,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-120.htm.xhtml",
+  "sourceAnchor": "chap117",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A GREAT CITY was besieged, and its inhabitants were called together to consider the best means of protecting it from the enemy. A Bricklayer earnestly recommended bricks as affording the best material for an effective resistance. A Carpenter, with equal enthusiasm, proposed timber as a preferable method of defense. Upon which a Currier stood up and said, “Sirs, I differ from you altogether: there is no material for resistance equal to a covering of hides; and nothing so good as leather.”",
+      "id": "aesops-fables-117-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Every man for himself.",
+      "id": "aesops-fables-117-p0002"
+    }
+  ]
+}

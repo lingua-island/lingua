@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "137",
+  "order": 139,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Doe and the Lion",
+  "wordCount": 74,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-140.htm.xhtml",
+  "sourceAnchor": "chap137",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A DOE hard pressed by hunters sought refuge in a cave belonging to a Lion. The Lion concealed himself on seeing her approach, but when she was safe within the cave, sprang upon her and tore her to pieces. “Woe is me,” exclaimed the Doe, “who have escaped from man, only to throw myself into the mouth of a wild beast?”",
+      "id": "aesops-fables-137-p0001"
+    },
+    {
+      "type": "p",
+      "text": "In avoiding one evil, care must be taken not to fall into another.",
+      "id": "aesops-fables-137-p0002"
+    }
+  ]
+}

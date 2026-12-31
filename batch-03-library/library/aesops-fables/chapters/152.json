@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "152",
+  "order": 154,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Seagull and the Kite",
+  "wordCount": 58,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-155.htm.xhtml",
+  "sourceAnchor": "chap152",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A SEAGULL having bolted down too large a fish, burst its deep gullet-bag and lay down on the shore to die. A Kite saw him and exclaimed: “You richly deserve your fate; for a bird of the air has no business to seek its food from the sea.”",
+      "id": "aesops-fables-152-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Every man should be content to mind his own business.",
+      "id": "aesops-fables-152-p0002"
+    }
+  ]
+}

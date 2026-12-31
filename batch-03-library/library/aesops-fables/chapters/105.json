@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "105",
+  "order": 107,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Sick Kite",
+  "wordCount": 78,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-108.htm.xhtml",
+  "sourceAnchor": "chap105",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A KITE, sick unto death, said to his mother: “O Mother! do not mourn, but at once invoke the gods that my life may be prolonged.” She replied, “Alas! my son, which of the gods do you think will pity you? Is there one whom you have not outraged by filching from their very altars a part of the sacrifice offered up to them?”",
+      "id": "aesops-fables-105-p0001"
+    },
+    {
+      "type": "p",
+      "text": "We must make friends in prosperity if we would have their help in adversity.",
+      "id": "aesops-fables-105-p0002"
+    }
+  ]
+}

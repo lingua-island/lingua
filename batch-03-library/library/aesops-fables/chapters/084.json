@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "084",
+  "order": 86,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Shepherd and the Wolf",
+  "wordCount": 60,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-87.htm.xhtml",
+  "sourceAnchor": "chap84",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A SHEPHERD once found the whelp of a Wolf and brought it up, and after a while taught it to steal lambs from the neighboring flocks. The Wolf, having shown himself an apt pupil, said to the Shepherd, “Since you have taught me to steal, you must keep a sharp lookout, or you will lose some of your own flock.”",
+      "id": "aesops-fables-084-p0001"
+    }
+  ]
+}

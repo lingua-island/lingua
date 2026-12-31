@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "106",
+  "order": 108,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Lion and the Boar",
+  "wordCount": 108,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-109.htm.xhtml",
+  "sourceAnchor": "chap106",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "ON A SUMMER DAY, when the great heat induced a general thirst among the beasts, a Lion and a Boar came at the same moment to a small well to drink. They fiercely disputed which of them should drink first, and were soon engaged in the agonies of a mortal combat. When they stopped suddenly to catch their breath for a fiercer renewal of the fight, they saw some Vultures waiting in the distance to feast on the one that should fall first. They at once made up their quarrel, saying, “It is better for us to make friends, than to become the food of Crows or Vultures.”",
+      "id": "aesops-fables-106-p0001"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "099",
+  "order": 101,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Playful Ass",
+  "wordCount": 63,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-102.htm.xhtml",
+  "sourceAnchor": "chap99",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "AN ASS climbed up to the roof of a building, and frisking about there, broke in the tiling. The owner went up after him and quickly drove him down, beating him severely with a thick wooden cudgel. The Ass said, “Why, I saw the Monkey do this very thing yesterday, and you all laughed heartily, as if it afforded you very great amusement.”",
+      "id": "aesops-fables-099-p0001"
+    }
+  ]
+}

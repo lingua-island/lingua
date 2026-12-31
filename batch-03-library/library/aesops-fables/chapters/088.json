@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "088",
+  "order": 90,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Old Man and Death",
+  "wordCount": 80,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-91.htm.xhtml",
+  "sourceAnchor": "chap88",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "AN OLD MAN was employed in cutting wood in the forest, and, in carrying the faggots to the city for sale one day, became very wearied with his long journey. He sat down by the wayside, and throwing down his load, besought “Death” to come. “Death” immediately appeared in answer to his summons and asked for what reason he had called him. The Old Man hurriedly replied, “That, lifting up the load, you may place it again upon my shoulders.”",
+      "id": "aesops-fables-088-p0001"
+    }
+  ]
+}

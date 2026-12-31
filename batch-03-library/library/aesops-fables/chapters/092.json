@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "092",
+  "order": 94,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Fisherman and His Nets",
+  "wordCount": 60,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-95.htm.xhtml",
+  "sourceAnchor": "chap92",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A FISHERMAN, engaged in his calling, made a very successful cast and captured a great haul of fish. He managed by a skillful handling of his net to retain all the large fish and to draw them to the shore; but he could not prevent the smaller fish from falling back through the meshes of the net into the sea.",
+      "id": "aesops-fables-092-p0001"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "094",
+  "order": 96,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Old Woman and the Wine-Jar",
+  "wordCount": 76,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-97.htm.xhtml",
+  "sourceAnchor": "chap94",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "AN OLD WOMAN found an empty jar which had lately been full of prime old wine and which still retained the fragrant smell of its former contents. She greedily placed it several times to her nose, and drawing it backwards and forwards said, “O most delicious! How nice must the Wine itself have been, when it leaves behind in the very vessel which contained it so sweet a perfume!”",
+      "id": "aesops-fables-094-p0001"
+    },
+    {
+      "type": "p",
+      "text": "The memory of a good deed lives.",
+      "id": "aesops-fables-094-p0002"
+    }
+  ]
+}

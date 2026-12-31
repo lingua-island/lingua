@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "121",
+  "order": 123,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Two Travelers and the Axe",
+  "wordCount": 104,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-124.htm.xhtml",
+  "sourceAnchor": "chap121",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "TWO MEN were journeying together. One of them picked up an axe that lay upon the path, and said, “I have found an axe.” “Nay, my friend,” replied the other, “do not say ‘I,’ but ‘We’ have found an axe.” They had not gone far before they saw the owner of the axe pursuing them, and he who had picked up the axe said, “We are undone.” “Nay,” replied the other, “keep to your first mode of speech, my friend; what you thought right then, think right now. Say ‘I,’ not ‘We’ are undone.”",
+      "id": "aesops-fables-121-p0001"
+    },
+    {
+      "type": "p",
+      "text": "He who shares the danger ought to share the prize.",
+      "id": "aesops-fables-121-p0002"
+    }
+  ]
+}

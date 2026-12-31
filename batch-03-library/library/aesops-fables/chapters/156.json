@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "156",
+  "order": 158,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Fox and the Leopard",
+  "wordCount": 51,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-159.htm.xhtml",
+  "sourceAnchor": "chap156",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "THE FOX and the Leopard disputed which was the more beautiful of the two. The Leopard exhibited one by one the various spots which decorated his skin. But the Fox, interrupting him, said, “And how much more beautiful than you am I, who am decorated, not in body, but in mind.”",
+      "id": "aesops-fables-156-p0001"
+    }
+  ]
+}

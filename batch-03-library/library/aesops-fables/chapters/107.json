@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "107",
+  "order": 109,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Mice in Council",
+  "wordCount": 95,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-110.htm.xhtml",
+  "sourceAnchor": "chap107",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "THE MICE summoned a council to decide how they might best devise means of warning themselves of the approach of their great enemy the Cat. Among the many plans suggested, the one that found most favour was the proposal to tie a bell to the neck of the Cat, so that the Mice, being warned by the sound of the tinkling, might run away and hide themselves in their holes at his approach. But when the Mice further debated who among them should thus “bell the Cat,” there was no one found to do it.",
+      "id": "aesops-fables-107-p0001"
+    }
+  ]
+}

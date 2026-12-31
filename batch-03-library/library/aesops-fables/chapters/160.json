@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "160",
+  "order": 162,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Bull and the Goat",
+  "wordCount": 91,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-163.htm.xhtml",
+  "sourceAnchor": "chap160",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A BULL, escaping from a Lion, hid in a cave which some shepherds had recently occupied. As soon as he entered, a He-Goat left in the cave sharply attacked him with his horns. The Bull quietly addressed him: “Butt away as much as you will. I have no fear of you, but of the Lion. Let that monster go away and I will soon let you know what is the respective strength of a Goat and a Bull.”",
+      "id": "aesops-fables-160-p0001"
+    },
+    {
+      "type": "p",
+      "text": "It shows an evil disposition to take advantage of a friend in distress.",
+      "id": "aesops-fables-160-p0002"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "085",
+  "order": 87,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Crab and Its Mother",
+  "wordCount": 68,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-88.htm.xhtml",
+  "sourceAnchor": "chap85",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A CRAB said to her son, “Why do you walk so one-sided, my child? It is far more becoming to go straight forward.” The young Crab replied: “Quite true, dear Mother; and if you will show me the straight way, I will promise to walk in it.” The Mother tried in vain, and submitted without remonstrance to the reproof of her child.",
+      "id": "aesops-fables-085-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Example is more powerful than precept.",
+      "id": "aesops-fables-085-p0002"
+    }
+  ]
+}
