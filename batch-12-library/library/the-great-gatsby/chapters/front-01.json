@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "the-great-gatsby",
+  "chapterId": "front-01",
+  "order": 1,
+  "group": "front",
+  "type": "dedication",
+  "title": "Dedication",
+  "wordCount": 4,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "text/dedication.xhtml",
+  "sourceAnchor": "",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Once again\nto\nZelda",
+      "id": "the-great-gatsby-front-01-p0001"
+    }
+  ]
+}

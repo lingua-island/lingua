@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "the-great-gatsby",
+  "chapterId": "front-02",
+  "order": 2,
+  "group": "front",
+  "type": "epigraph",
+  "title": "Epigraph",
+  "wordCount": 30,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "text/epigraph.xhtml",
+  "sourceAnchor": "",
+  "blocks": [
+    {
+      "type": "poem",
+      "text": "Then wear the gold hat, if that will move her;\nIf you can bounce high, bounce for her too,\nTill she cry “Lover, gold-hatted, high-bouncing lover,\nI must have you!”",
+      "id": "the-great-gatsby-front-02-p0001"
+    }
+  ]
+}

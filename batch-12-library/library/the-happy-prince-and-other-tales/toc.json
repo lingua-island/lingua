@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "bookId": "the-happy-prince-and-other-tales",
+  "title": "The Happy Prince and Other Tales",
+  "titleZh": "快乐王子及其他故事",
+  "chapterCount": 5,
+  "extraCount": 0,
+  "sections": [
+    {
+      "id": "001",
+      "order": 1,
+      "group": "chapter",
+      "type": "story",
+      "title": "The Happy Prince.",
+      "wordCount": 3472,
+      "paragraphCount": 85,
+      "blockCount": 87,
+      "imageCount": 2,
+      "file": "chapters/001.json",
+      "sourceFile": "OEBPS/7505960986668825248_902-h-1.htm.xhtml",
+      "sourceAnchor": "chap01"
+    },
+    {
+      "id": "002",
+      "order": 2,
+      "group": "chapter",
+      "type": "story",
+      "title": "The Nightingale and the Rose.",
+      "wordCount": 2326,
+      "paragraphCount": 62,
+      "blockCount": 64,
+      "imageCount": 2,
+      "file": "chapters/002.json",
+      "sourceFile": "OEBPS/7505960986668825248_902-h-2.htm.xhtml",
+      "sourceAnchor": "chap02"
+    },
+    {
+      "id": "003",
+      "order": 3,
+      "group": "chapter",
+      "type": "story",
+      "title": "The Selfish Giant.",
+      "wordCount": 1652,
+      "paragraphCount": 30,
+      "blockCount": 33,
+      "imageCount": 3,
+      "file": "chapters/003.json",
+      "sourceFile": "OEBPS/7505960986668825248_902-h-3.htm.xhtml",
+      "sourceAnchor": "chap03"
+    },
+    {
+      "id": "004",
+      "order": 4,
+      "group": "chapter",
+      "type": "story",
+      "title": "The Devoted Friend.",
+      "wordCount": 4330,
+      "paragraphCount": 113,
+      "blockCount": 115,
+      "imageCount": 2,
+      "file": "chapters/004.json",
+      "sourceFile": "OEBPS/7505960986668825248_902-h-4.htm.xhtml",
+      "sourceAnchor": "chap04"
+    },
+    {
+      "id": "005",
+      "order": 5,
+      "group": "chapter",
+      "type": "story",
+      "title": "The Remarkable Rocket.",
+      "wordCount": 4382,
+      "paragraphCount": 106,
+      "blockCount": 109,
+      "imageCount": 3,
+      "file": "chapters/005.json",
+      "sourceFile": "OEBPS/7505960986668825248_902-h-5.htm.xhtml",
+      "sourceAnchor": "chap05"
+    }
+  ]
+}

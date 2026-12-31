@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "the-happy-prince-and-other-tales",
+  "order": 8,
+  "title": "The Happy Prince and Other Tales",
+  "titleZh": "快乐王子及其他故事",
+  "author": "Oscar Wilde",
+  "authorZh": "奥斯卡·王尔德",
+  "translator": "",
+  "description": "一只燕子停在快乐王子的雕像肩头，替他摘下宝石送给城中的穷人；夜莺用生命歌唱一朵红玫瑰……王尔德五篇经典童话，完整收录，保留原版插图。",
+  "language": "en",
+  "level": "A2–B1 · 童话经典",
+  "tags": [
+    "童话",
+    "短篇集",
+    "英国文学"
+  ],
+  "cover": "cover.webp",
+  "coverNote": "词屿 Lingua 原创排版封面（未使用来源 edition 的封面图，避免第三方封面版权问题）。",
+  "source": {
+    "provider": "Project Gutenberg",
+    "providerUrl": "https://www.gutenberg.org/ebooks/902",
+    "repoUrl": "",
+    "edition": "Project Gutenberg eBook #902 · ePub3 with images",
+    "editionDate": "1997-05-01",
+    "identifier": "http://www.gutenberg.org/902",
+    "rights": "Public domain in the USA.",
+    "readingOrder": "EPUB OPF spine + EPUB nav/NCX 目录（非文件名排序）",
+    "sourceSpineDocuments": 23,
+    "sourceTocEntries": 8,
+    "excludedDocuments": [
+      {
+        "file": "OEBPS/wrap0000.xhtml",
+        "reason": "封面包装页（原创封面由词屿生成）"
+      },
+      {
+        "file": "OEBPS/7505960986668825248_902-h-0.htm.xhtml",
+        "reason": "Project Gutenberg 文件头（来源与许可信息已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/7505960986668825248_902-h-6.htm.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/6092374831943748603_coverb.jpg.id-7993490591001725093.wrap-0.html.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/6092374831943748603_fpb.jpg.id-1329851264182553735.wrap-0.html.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/6092374831943748603_p0b.jpg.id-5352791248125691364.wrap-0.html.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/6092374831943748603_p3b.jpg.id-5167902899396206246.wrap-0.html.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/6092374831943748603_p24b.jpg.id-1464599534115254743.wrap-0.html.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/6092374831943748603_p27b.jpg.id-6719991669323140737.wrap-0.html.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/6092374831943748603_p41b.jpg.id-5268567128382779079.wrap-0.html.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/6092374831943748603_p44b.jpg.id-5925563507820333657.wrap-0.html.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/6092374831943748603_p45b.jpg.id-6248765364332812836.wrap-0.html.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/6092374831943748603_p55b.jpg.id-874656810189086918.wrap-0.html.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/6092374831943748603_p59b.jpg.id-2851913588776573380.wrap-0.html.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/6092374831943748603_p85b.jpg.id-3042964377327924137.wrap-0.html.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/6092374831943748603_p88b.jpg.id-8735406779899183784.wrap-0.html.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/6092374831943748603_p89b.jpg.id-618805876015615247.wrap-0.html.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/6092374831943748603_p117b.jpg.id-2790019439782576051.wrap-0.html.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      }
+    ],
+    "gutenbergId": 902
+  },
+  "license": {
+    "status": "public-domain-us",
+    "publicDomain": true,
+    "distribution": "public",
+    "summary": "Project Gutenberg 标注为美国公版（Public domain in the USA）。按 Project Gutenberg License 使用，保留 eBook 编号、来源链接与许可说明；其他国家和地区请自行确认当地法律。",
+    "sourceText": "Public domain in the USA.",
+    "editorialContributions": "Project Gutenberg 数字化整理；词屿 Lingua 仅做章节结构提取与排版展示，不改写原文。",
+    "licenseUrl": "https://www.gutenberg.org/policy/license.html",
+    "provider": "Project Gutenberg",
+    "providerUrl": "https://www.gutenberg.org/ebooks/902",
+    "edition": "Project Gutenberg eBook #902 · ePub3 with images",
+    "editionDate": "1997-05-01",
+    "identifier": "http://www.gutenberg.org/902",
+    "attribution": "Project Gutenberg eBook #902 (https://www.gutenberg.org/ebooks/902); by Oscar Wilde."
+  },
+  "illustrations": "正文插图取自 Project Gutenberg eBook（原书公版插图，保留原图内容并转为 WebP 优化显示）。",
+  "translation": {
+    "included": false,
+    "coverage": 0,
+    "note": "公开书库仅收录英文原著完整版，不包含任何现代中文出版社的受版权保护译文；translations/ 目录预留给后续经确认授权的译文。"
+  },
+  "counts": {
+    "chapters": 5,
+    "extras": 0,
+    "totalSections": 5,
+    "words": 16162,
+    "paragraphs": 396,
+    "blocks": 408,
+    "images": 12,
+    "contentWords": 16162,
+    "contentParagraphs": 396,
+    "contentBlocks": 408,
+    "contentImages": 12,
+    "extraWords": 0,
+    "extraParagraphs": 0,
+    "extraBlocks": 0,
+    "extraImages": 0
+  },
+  "stats": {
+    "expectedChapters": 5,
+    "missingChapters": [],
+    "anomalies": [],
+    "warnings": []
+  },
+  "importedAt": "2026-12-31T03:28:00.881Z",
+  "importerVersion": "1.0.0"
+}
