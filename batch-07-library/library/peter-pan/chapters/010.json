@@ -1,0 +1,511 @@
+{
+  "schemaVersion": 1,
+  "bookId": "peter-pan",
+  "chapterId": "010",
+  "order": 10,
+  "group": "chapter",
+  "type": "chapter",
+  "title": "Chapter X. THE HAPPY HOME",
+  "wordCount": 1944,
+  "paragraphCount": 99,
+  "blockCount": 99,
+  "sourceFile": "OEBPS/2104219611549279041_16-h-10.htm.xhtml",
+  "sourceAnchor": "chap10",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "One important result of the brush on the lagoon was that it made the redskins their friends. Peter had saved Tiger Lily from a dreadful fate, and now there was nothing she and her braves would not do for him. All night they sat above, keeping watch over the home under the ground and awaiting the big attack by the pirates which obviously could not be much longer delayed. Even by day they hung about, smoking the pipe of peace, and looking almost as if they wanted tit-bits to eat.",
+      "id": "peter-pan-010-p0001"
+    },
+    {
+      "type": "p",
+      "text": "They called Peter the Great White Father, prostrating themselves before him; and he liked this tremendously, so that it was not really good for him.",
+      "id": "peter-pan-010-p0002"
+    },
+    {
+      "type": "p",
+      "text": "“The great white father,” he would say to them in a very lordly manner, as they grovelled at his feet, “is glad to see the Piccaninny warriors protecting his wigwam from the pirates.”",
+      "id": "peter-pan-010-p0003"
+    },
+    {
+      "type": "p",
+      "text": "“Me Tiger Lily,” that lovely creature would reply. “Peter Pan save me, me his velly nice friend. Me no let pirates hurt him.”",
+      "id": "peter-pan-010-p0004"
+    },
+    {
+      "type": "p",
+      "text": "She was far too pretty to cringe in this way, but Peter thought it his due, and he would answer condescendingly, “It is good. Peter Pan has spoken.”",
+      "id": "peter-pan-010-p0005"
+    },
+    {
+      "type": "p",
+      "text": "Always when he said, “Peter Pan has spoken,” it meant that they must now shut up, and they accepted it humbly in that spirit; but they were by no means so respectful to the other boys, whom they looked upon as just ordinary braves. They said “How-do?” to them, and things like that; and what annoyed the boys was that Peter seemed to think this all right.",
+      "id": "peter-pan-010-p0006"
+    },
+    {
+      "type": "p",
+      "text": "Secretly Wendy sympathised with them a little, but she was far too loyal a housewife to listen to any complaints against father. “Father knows best,” she always said, whatever her private opinion must be. Her private opinion was that the redskins should not call her a squaw.",
+      "id": "peter-pan-010-p0007"
+    },
+    {
+      "type": "p",
+      "text": "We have now reached the evening that was to be known among them as the Night of Nights, because of its adventures and their upshot. The day, as if quietly gathering its forces, had been almost uneventful, and now the redskins in their blankets were at their posts above, while, below, the children were having their evening meal; all except Peter, who had gone out to get the time. The way you got the time on the island was to find the crocodile, and then stay near him till the clock struck.",
+      "id": "peter-pan-010-p0008"
+    },
+    {
+      "type": "p",
+      "text": "The meal happened to be a make-believe tea, and they sat around the board, guzzling in their greed; and really, what with their chatter and recriminations, the noise, as Wendy said, was positively deafening. To be sure, she did not mind noise, but she simply would not have them grabbing things, and then excusing themselves by saying that Tootles had pushed their elbow. There was a fixed rule that they must never hit back at meals, but should refer the matter of dispute to Wendy by raising the right arm politely and saying, “I complain of so-and-so;” but what usually happened was that they forgot to do this or did it too much.",
+      "id": "peter-pan-010-p0009"
+    },
+    {
+      "type": "p",
+      "text": "“Silence,” cried Wendy when for the twentieth time she had told them that they were not all to speak at once. “Is your mug empty, Slightly darling?”",
+      "id": "peter-pan-010-p0010"
+    },
+    {
+      "type": "p",
+      "text": "“Not quite empty, mummy,” Slightly said, after looking into an imaginary mug.",
+      "id": "peter-pan-010-p0011"
+    },
+    {
+      "type": "p",
+      "text": "“He hasn’t even begun to drink his milk,” Nibs interposed.",
+      "id": "peter-pan-010-p0012"
+    },
+    {
+      "type": "p",
+      "text": "This was telling, and Slightly seized his chance.",
+      "id": "peter-pan-010-p0013"
+    },
+    {
+      "type": "p",
+      "text": "“I complain of Nibs,” he cried promptly.",
+      "id": "peter-pan-010-p0014"
+    },
+    {
+      "type": "p",
+      "text": "John, however, had held up his hand first.",
+      "id": "peter-pan-010-p0015"
+    },
+    {
+      "type": "p",
+      "text": "“Well, John?”",
+      "id": "peter-pan-010-p0016"
+    },
+    {
+      "type": "p",
+      "text": "“May I sit in Peter’s chair, as he is not here?”",
+      "id": "peter-pan-010-p0017"
+    },
+    {
+      "type": "p",
+      "text": "“Sit in father’s chair, John!” Wendy was scandalised. “Certainly not.”",
+      "id": "peter-pan-010-p0018"
+    },
+    {
+      "type": "p",
+      "text": "“He is not really our father,” John answered. “He didn’t even know how a father does till I showed him.”",
+      "id": "peter-pan-010-p0019"
+    },
+    {
+      "type": "p",
+      "text": "This was grumbling. “We complain of John,” cried the twins.",
+      "id": "peter-pan-010-p0020"
+    },
+    {
+      "type": "p",
+      "text": "Tootles held up his hand. He was so much the humblest of them, indeed he was the only humble one, that Wendy was specially gentle with him.",
+      "id": "peter-pan-010-p0021"
+    },
+    {
+      "type": "p",
+      "text": "“I don’t suppose,” Tootles said diffidently, “that I could be father.”",
+      "id": "peter-pan-010-p0022"
+    },
+    {
+      "type": "p",
+      "text": "“No, Tootles.”",
+      "id": "peter-pan-010-p0023"
+    },
+    {
+      "type": "p",
+      "text": "Once Tootles began, which was not very often, he had a silly way of going on.",
+      "id": "peter-pan-010-p0024"
+    },
+    {
+      "type": "p",
+      "text": "“As I can’t be father,” he said heavily, “I don’t suppose, Michael, you would let me be baby?”",
+      "id": "peter-pan-010-p0025"
+    },
+    {
+      "type": "p",
+      "text": "“No, I won’t,” Michael rapped out. He was already in his basket.",
+      "id": "peter-pan-010-p0026"
+    },
+    {
+      "type": "p",
+      "text": "“As I can’t be baby,” Tootles said, getting heavier and heavier and heavier, “do you think I could be a twin?”",
+      "id": "peter-pan-010-p0027"
+    },
+    {
+      "type": "p",
+      "text": "“No, indeed,” replied the twins; “it’s awfully difficult to be a twin.”",
+      "id": "peter-pan-010-p0028"
+    },
+    {
+      "type": "p",
+      "text": "“As I can’t be anything important,” said Tootles, “would any of you like to see me do a trick?”",
+      "id": "peter-pan-010-p0029"
+    },
+    {
+      "type": "p",
+      "text": "“No,” they all replied.",
+      "id": "peter-pan-010-p0030"
+    },
+    {
+      "type": "p",
+      "text": "Then at last he stopped. “I hadn’t really any hope,” he said.",
+      "id": "peter-pan-010-p0031"
+    },
+    {
+      "type": "p",
+      "text": "The hateful telling broke out again.",
+      "id": "peter-pan-010-p0032"
+    },
+    {
+      "type": "p",
+      "text": "“Slightly is coughing on the table.”",
+      "id": "peter-pan-010-p0033"
+    },
+    {
+      "type": "p",
+      "text": "“The twins began with cheese-cakes.”",
+      "id": "peter-pan-010-p0034"
+    },
+    {
+      "type": "p",
+      "text": "“Curly is taking both butter and honey.”",
+      "id": "peter-pan-010-p0035"
+    },
+    {
+      "type": "p",
+      "text": "“Nibs is speaking with his mouth full.”",
+      "id": "peter-pan-010-p0036"
+    },
+    {
+      "type": "p",
+      "text": "“I complain of the twins.”",
+      "id": "peter-pan-010-p0037"
+    },
+    {
+      "type": "p",
+      "text": "“I complain of Curly.”",
+      "id": "peter-pan-010-p0038"
+    },
+    {
+      "type": "p",
+      "text": "“I complain of Nibs.”",
+      "id": "peter-pan-010-p0039"
+    },
+    {
+      "type": "p",
+      "text": "“Oh dear, oh dear,” cried Wendy, “I’m sure I sometimes think that spinsters are to be envied.”",
+      "id": "peter-pan-010-p0040"
+    },
+    {
+      "type": "p",
+      "text": "She told them to clear away, and sat down to her work-basket, a heavy load of stockings and every knee with a hole in it as usual.",
+      "id": "peter-pan-010-p0041"
+    },
+    {
+      "type": "p",
+      "text": "“Wendy,” remonstrated Michael, “I’m too big for a cradle.”",
+      "id": "peter-pan-010-p0042"
+    },
+    {
+      "type": "p",
+      "text": "“I must have somebody in a cradle,” she said almost tartly, “and you are the littlest. A cradle is such a nice homely thing to have about a house.”",
+      "id": "peter-pan-010-p0043"
+    },
+    {
+      "type": "p",
+      "text": "While she sewed they played around her; such a group of happy faces and dancing limbs lit up by that romantic fire. It had become a very familiar scene, this, in the home under the ground, but we are looking on it for the last time.",
+      "id": "peter-pan-010-p0044"
+    },
+    {
+      "type": "p",
+      "text": "There was a step above, and Wendy, you may be sure, was the first to recognize it.",
+      "id": "peter-pan-010-p0045"
+    },
+    {
+      "type": "p",
+      "text": "“Children, I hear your father’s step. He likes you to meet him at the door.”",
+      "id": "peter-pan-010-p0046"
+    },
+    {
+      "type": "p",
+      "text": "Above, the redskins crouched before Peter.",
+      "id": "peter-pan-010-p0047"
+    },
+    {
+      "type": "p",
+      "text": "“Watch well, braves. I have spoken.”",
+      "id": "peter-pan-010-p0048"
+    },
+    {
+      "type": "p",
+      "text": "And then, as so often before, the gay children dragged him from his tree. As so often before, but never again.",
+      "id": "peter-pan-010-p0049"
+    },
+    {
+      "type": "p",
+      "text": "He had brought nuts for the boys as well as the correct time for Wendy.",
+      "id": "peter-pan-010-p0050"
+    },
+    {
+      "type": "p",
+      "text": "“Peter, you just spoil them, you know,” Wendy simpered.",
+      "id": "peter-pan-010-p0051"
+    },
+    {
+      "type": "p",
+      "text": "“Ah, old lady,” said Peter, hanging up his gun.",
+      "id": "peter-pan-010-p0052"
+    },
+    {
+      "type": "p",
+      "text": "“It was me told him mothers are called old lady,” Michael whispered to Curly.",
+      "id": "peter-pan-010-p0053"
+    },
+    {
+      "type": "p",
+      "text": "“I complain of Michael,” said Curly instantly.",
+      "id": "peter-pan-010-p0054"
+    },
+    {
+      "type": "p",
+      "text": "The first twin came to Peter. “Father, we want to dance.”",
+      "id": "peter-pan-010-p0055"
+    },
+    {
+      "type": "p",
+      "text": "“Dance away, my little man,” said Peter, who was in high good humour.",
+      "id": "peter-pan-010-p0056"
+    },
+    {
+      "type": "p",
+      "text": "“But we want you to dance.”",
+      "id": "peter-pan-010-p0057"
+    },
+    {
+      "type": "p",
+      "text": "Peter was really the best dancer among them, but he pretended to be scandalised.",
+      "id": "peter-pan-010-p0058"
+    },
+    {
+      "type": "p",
+      "text": "“Me! My old bones would rattle!”",
+      "id": "peter-pan-010-p0059"
+    },
+    {
+      "type": "p",
+      "text": "“And mummy too.”",
+      "id": "peter-pan-010-p0060"
+    },
+    {
+      "type": "p",
+      "text": "“What,” cried Wendy, “the mother of such an armful, dance!”",
+      "id": "peter-pan-010-p0061"
+    },
+    {
+      "type": "p",
+      "text": "“But on a Saturday night,” Slightly insinuated.",
+      "id": "peter-pan-010-p0062"
+    },
+    {
+      "type": "p",
+      "text": "It was not really Saturday night, at least it may have been, for they had long lost count of the days; but always if they wanted to do anything special they said this was Saturday night, and then they did it.",
+      "id": "peter-pan-010-p0063"
+    },
+    {
+      "type": "p",
+      "text": "“Of course it is Saturday night, Peter,” Wendy said, relenting.",
+      "id": "peter-pan-010-p0064"
+    },
+    {
+      "type": "p",
+      "text": "“People of our figure, Wendy!”",
+      "id": "peter-pan-010-p0065"
+    },
+    {
+      "type": "p",
+      "text": "“But it is only among our own progeny.”",
+      "id": "peter-pan-010-p0066"
+    },
+    {
+      "type": "p",
+      "text": "“True, true.”",
+      "id": "peter-pan-010-p0067"
+    },
+    {
+      "type": "p",
+      "text": "So they were told they could dance, but they must put on their nighties first.",
+      "id": "peter-pan-010-p0068"
+    },
+    {
+      "type": "p",
+      "text": "“Ah, old lady,” Peter said aside to Wendy, warming himself by the fire and looking down at her as she sat turning a heel, “there is nothing more pleasant of an evening for you and me when the day’s toil is over than to rest by the fire with the little ones near by.”",
+      "id": "peter-pan-010-p0069"
+    },
+    {
+      "type": "p",
+      "text": "“It is sweet, Peter, isn’t it?” Wendy said, frightfully gratified. “Peter, I think Curly has your nose.”",
+      "id": "peter-pan-010-p0070"
+    },
+    {
+      "type": "p",
+      "text": "“Michael takes after you.”",
+      "id": "peter-pan-010-p0071"
+    },
+    {
+      "type": "p",
+      "text": "She went to him and put her hand on his shoulder.",
+      "id": "peter-pan-010-p0072"
+    },
+    {
+      "type": "p",
+      "text": "“Dear Peter,” she said, “with such a large family, of course, I have now passed my best, but you don’t want to change me, do you?”",
+      "id": "peter-pan-010-p0073"
+    },
+    {
+      "type": "p",
+      "text": "“No, Wendy.”",
+      "id": "peter-pan-010-p0074"
+    },
+    {
+      "type": "p",
+      "text": "Certainly he did not want a change, but he looked at her uncomfortably, blinking, you know, like one not sure whether he was awake or asleep.",
+      "id": "peter-pan-010-p0075"
+    },
+    {
+      "type": "p",
+      "text": "“Peter, what is it?”",
+      "id": "peter-pan-010-p0076"
+    },
+    {
+      "type": "p",
+      "text": "“I was just thinking,” he said, a little scared. “It is only make-believe, isn’t it, that I am their father?”",
+      "id": "peter-pan-010-p0077"
+    },
+    {
+      "type": "p",
+      "text": "“Oh yes,” Wendy said primly.",
+      "id": "peter-pan-010-p0078"
+    },
+    {
+      "type": "p",
+      "text": "“You see,” he continued apologetically, “it would make me seem so old to be their real father.”",
+      "id": "peter-pan-010-p0079"
+    },
+    {
+      "type": "p",
+      "text": "“But they are ours, Peter, yours and mine.”",
+      "id": "peter-pan-010-p0080"
+    },
+    {
+      "type": "p",
+      "text": "“But not really, Wendy?” he asked anxiously.",
+      "id": "peter-pan-010-p0081"
+    },
+    {
+      "type": "p",
+      "text": "“Not if you don’t wish it,” she replied; and she distinctly heard his sigh of relief. “Peter,” she asked, trying to speak firmly, “what are your exact feelings to me?”",
+      "id": "peter-pan-010-p0082"
+    },
+    {
+      "type": "p",
+      "text": "“Those of a devoted son, Wendy.”",
+      "id": "peter-pan-010-p0083"
+    },
+    {
+      "type": "p",
+      "text": "“I thought so,” she said, and went and sat by herself at the extreme end of the room.",
+      "id": "peter-pan-010-p0084"
+    },
+    {
+      "type": "p",
+      "text": "“You are so queer,” he said, frankly puzzled, “and Tiger Lily is just the same. There is something she wants to be to me, but she says it is not my mother.”",
+      "id": "peter-pan-010-p0085"
+    },
+    {
+      "type": "p",
+      "text": "“No, indeed, it is not,” Wendy replied with frightful emphasis. Now we know why she was prejudiced against the redskins.",
+      "id": "peter-pan-010-p0086"
+    },
+    {
+      "type": "p",
+      "text": "“Then what is it?”",
+      "id": "peter-pan-010-p0087"
+    },
+    {
+      "type": "p",
+      "text": "“It isn’t for a lady to tell.”",
+      "id": "peter-pan-010-p0088"
+    },
+    {
+      "type": "p",
+      "text": "“Oh, very well,” Peter said, a little nettled. “Perhaps Tinker Bell will tell me.”",
+      "id": "peter-pan-010-p0089"
+    },
+    {
+      "type": "p",
+      "text": "“Oh yes, Tinker Bell will tell you,” Wendy retorted scornfully. “She is an abandoned little creature.”",
+      "id": "peter-pan-010-p0090"
+    },
+    {
+      "type": "p",
+      "text": "Here Tink, who was in her bedroom, eavesdropping, squeaked out something impudent.",
+      "id": "peter-pan-010-p0091"
+    },
+    {
+      "type": "p",
+      "text": "“She says she glories in being abandoned,” Peter interpreted.",
+      "id": "peter-pan-010-p0092"
+    },
+    {
+      "type": "p",
+      "text": "He had a sudden idea. “Perhaps Tink wants to be my mother?”",
+      "id": "peter-pan-010-p0093"
+    },
+    {
+      "type": "p",
+      "text": "“You silly ass!” cried Tinker Bell in a passion.",
+      "id": "peter-pan-010-p0094"
+    },
+    {
+      "type": "p",
+      "text": "She had said it so often that Wendy needed no translation.",
+      "id": "peter-pan-010-p0095"
+    },
+    {
+      "type": "p",
+      "text": "“I almost agree with her,” Wendy snapped. Fancy Wendy snapping! But she had been much tried, and she little knew what was to happen before the night was out. If she had known she would not have snapped.",
+      "id": "peter-pan-010-p0096"
+    },
+    {
+      "type": "p",
+      "text": "None of them knew. Perhaps it was best not to know. Their ignorance gave them one more glad hour; and as it was to be their last hour on the island, let us rejoice that there were sixty glad minutes in it. They sang and danced in their night-gowns. Such a deliciously creepy song it was, in which they pretended to be frightened at their own shadows, little witting that so soon shadows would close in upon them, from whom they would shrink in real fear. So uproariously gay was the dance, and how they buffeted each other on the bed and out of it! It was a pillow fight rather than a dance, and when it was finished, the pillows insisted on one bout more, like partners who know that they may never meet again. The stories they told, before it was time for Wendy’s good-night story! Even Slightly tried to tell a story that night, but the beginning was so fearfully dull that it appalled not only the others but himself, and he said gloomily:",
+      "id": "peter-pan-010-p0097"
+    },
+    {
+      "type": "p",
+      "text": "“Yes, it is a dull beginning. I say, let us pretend that it is the end.”",
+      "id": "peter-pan-010-p0098"
+    },
+    {
+      "type": "p",
+      "text": "And then at last they all got into bed for Wendy’s story, the story they loved best, the story Peter hated. Usually when she began to tell this story he left the room or put his hands over his ears; and possibly if he had done either of those things this time they might all still be on the island. But to-night he remained on his stool; and we shall see what happened.",
+      "id": "peter-pan-010-p0099"
+    }
+  ]
+}

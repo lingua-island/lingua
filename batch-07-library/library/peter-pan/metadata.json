@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "peter-pan",
+  "order": 12,
+  "title": "Peter Pan",
+  "titleZh": "彼得·潘",
+  "author": "J. M. Barrie",
+  "authorZh": "J. M. 巴里",
+  "translator": "",
+  "description": "永远长不大的彼得·潘带着温迪和弟弟们飞往永无岛，那里有迷失的孩子、人鱼、印第安人和虎克船长。十七个完整章节，从“彼得闯进来”到“温迪长大以后”。",
+  "language": "en",
+  "level": "A2–B1 · 童话经典",
+  "tags": [
+    "童话",
+    "奇幻",
+    "英国文学"
+  ],
+  "cover": "cover.webp",
+  "coverNote": "词屿 Lingua 原创排版封面（未使用来源 edition 的封面图，避免第三方封面版权问题）。",
+  "source": {
+    "provider": "Project Gutenberg",
+    "providerUrl": "https://www.gutenberg.org/ebooks/16",
+    "repoUrl": "",
+    "edition": "Project Gutenberg eBook #16 · ePub3 with images",
+    "editionDate": "2008-06-25",
+    "identifier": "http://www.gutenberg.org/16",
+    "rights": "Public domain in the USA.",
+    "readingOrder": "EPUB OPF spine + EPUB nav/NCX 目录（非文件名排序）",
+    "sourceSpineDocuments": 20,
+    "sourceTocEntries": 21,
+    "excludedDocuments": [
+      {
+        "file": "OEBPS/wrap0000.xhtml",
+        "reason": "封面包装页（原创封面由词屿生成）"
+      },
+      {
+        "file": "OEBPS/2104219611549279041_16-h-0.htm.xhtml",
+        "reason": "Project Gutenberg 文件头（来源与许可信息已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/2104219611549279041_16-h-18.htm.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      }
+    ],
+    "gutenbergId": 16
+  },
+  "license": {
+    "status": "public-domain-us",
+    "publicDomain": true,
+    "distribution": "public",
+    "summary": "Project Gutenberg 标注为美国公版（Public domain in the USA）。按 Project Gutenberg License 使用，保留 eBook 编号、来源链接与许可说明；其他国家和地区请自行确认当地法律。",
+    "sourceText": "Public domain in the USA.",
+    "editorialContributions": "Project Gutenberg 数字化整理；词屿 Lingua 仅做章节结构提取与排版展示，不改写原文。",
+    "licenseUrl": "https://www.gutenberg.org/policy/license.html",
+    "provider": "Project Gutenberg",
+    "providerUrl": "https://www.gutenberg.org/ebooks/16",
+    "edition": "Project Gutenberg eBook #16 · ePub3 with images",
+    "editionDate": "2008-06-25",
+    "identifier": "http://www.gutenberg.org/16",
+    "attribution": "Project Gutenberg eBook #16 (https://www.gutenberg.org/ebooks/16); by J. M. Barrie."
+  },
+  "illustrations": "本书正文无插图。",
+  "translation": {
+    "included": false,
+    "coverage": 0,
+    "note": "公开书库仅收录英文原著完整版，不包含任何现代中文出版社的受版权保护译文；translations/ 目录预留给后续经确认授权的译文。"
+  },
+  "counts": {
+    "chapters": 17,
+    "extras": 0,
+    "totalSections": 17,
+    "words": 47088,
+    "paragraphs": 1654,
+    "blocks": 1654,
+    "images": 0,
+    "contentWords": 47088,
+    "contentParagraphs": 1654,
+    "contentBlocks": 1654,
+    "contentImages": 0,
+    "extraWords": 0,
+    "extraParagraphs": 0,
+    "extraBlocks": 0,
+    "extraImages": 0
+  },
+  "stats": {
+    "expectedChapters": 17,
+    "missingChapters": [],
+    "anomalies": [],
+    "warnings": []
+  },
+  "importedAt": "2026-12-31T03:28:08.035Z",
+  "importerVersion": "1.0.0"
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "bookId": "jane-eyre",
+  "chapterId": "front-02",
+  "order": 2,
+  "group": "front",
+  "type": "editorial-note",
+  "title": "Note to the Third Edition",
+  "wordCount": 93,
+  "paragraphCount": 4,
+  "blockCount": 4,
+  "sourceFile": "text/editorial-note.xhtml",
+  "sourceAnchor": "editorial-note",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "I avail myself of the opportunity which a third edition of Jane Eyre affords me, of again addressing a word to the Public, to explain that my claim to the title of novelist rests on this one work alone. If, therefore, the authorship of other works of fiction has been attributed to me, an honour is awarded where it is not merited; and consequently, denied where it is justly due.",
+      "id": "jane-eyre-front-02-p0001"
+    },
+    {
+      "type": "p",
+      "text": "This explanation will serve to rectify mistakes which may already have been made, and to prevent future errors.",
+      "id": "jane-eyre-front-02-p0002"
+    },
+    {
+      "type": "p",
+      "text": "Currer Bell.",
+      "id": "jane-eyre-front-02-p0003"
+    },
+    {
+      "type": "p",
+      "text": "April 13th, 1848.",
+      "id": "jane-eyre-front-02-p0004"
+    }
+  ]
+}

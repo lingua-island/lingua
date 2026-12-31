@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "bookId": "jane-eyre",
+  "chapterId": "back-01",
+  "order": 41,
+  "group": "back",
+  "type": "endnotes",
+  "title": "Endnotes",
+  "wordCount": 365,
+  "paragraphCount": 52,
+  "blockCount": 52,
+  "sourceFile": "text/endnotes.xhtml",
+  "sourceAnchor": "endnotes",
+  "blocks": [
+    {
+      "type": "footnote",
+      "text": "Is that my governess?",
+      "label": "note-1",
+      "id": "jane-eyre-back-01-p0001"
+    },
+    {
+      "type": "footnote",
+      "text": "Yes, to be sure.",
+      "label": "note-2",
+      "id": "jane-eyre-back-01-p0002"
+    },
+    {
+      "type": "footnote",
+      "text": "The League of the Rats: fable by La Fontaine.",
+      "label": "note-3",
+      "id": "jane-eyre-back-01-p0003"
+    },
+    {
+      "type": "footnote",
+      "text": "What news? what news? I pray you, speak.",
+      "label": "note-4",
+      "id": "jane-eyre-back-01-p0004"
+    },
+    {
+      "type": "footnote",
+      "text": "Ladies, dinner is served! … I’m starved!",
+      "label": "note-5",
+      "id": "jane-eyre-back-01-p0005"
+    },
+    {
+      "type": "footnote",
+      "text": "As an aside.",
+      "label": "note-6",
+      "id": "jane-eyre-back-01-p0006"
+    },
+    {
+      "type": "footnote",
+      "text": "Come",
+      "label": "note-7",
+      "id": "jane-eyre-back-01-p0007"
+    },
+    {
+      "type": "footnote",
+      "text": "That must mean … there is a present for me in it, and maybe for you, too, Mademoiselle. Monsieur has spoken of you: he asked me my governess’ name, and if she were small, rather thin and somewhat pale. I said yes, because it’s true, isn’t it, Mademoiselle?",
+      "label": "note-8",
+      "id": "jane-eyre-back-01-p0008"
+    },
+    {
+      "type": "footnote",
+      "text": "There’s a present in your little trunk for Mademoiselle Eyre, isn’t there?",
+      "label": "note-9",
+      "id": "jane-eyre-back-01-p0009"
+    },
+    {
+      "type": "footnote",
+      "text": "Presents.",
+      "label": "note-10",
+      "id": "jane-eyre-back-01-p0010"
+    },
+    {
+      "type": "footnote",
+      "text": "Little trunk.",
+      "label": "note-11",
+      "id": "jane-eyre-back-01-p0011"
+    },
+    {
+      "type": "footnote",
+      "text": "My box! my box!",
+      "label": "note-12",
+      "id": "jane-eyre-back-01-p0012"
+    },
+    {
+      "type": "footnote",
+      "text": "Be quiet, child; do you understand?",
+      "label": "note-13",
+      "id": "jane-eyre-back-01-p0013"
+    },
+    {
+      "type": "footnote",
+      "text": "Oh, heavens, how beautiful it is!",
+      "label": "note-14",
+      "id": "jane-eyre-back-01-p0014"
+    },
+    {
+      "type": "footnote",
+      "text": "Little nun.",
+      "label": "note-15",
+      "id": "jane-eyre-back-01-p0015"
+    },
+    {
+      "type": "footnote",
+      "text": "And I hold to it.",
+      "label": "note-16",
+      "id": "jane-eyre-back-01-p0016"
+    },
+    {
+      "type": "footnote",
+      "text": "I must try it on … at once!",
+      "label": "note-17",
+      "id": "jane-eyre-back-01-p0017"
+    },
+    {
+      "type": "footnote",
+      "text": "Does my dress not suit me? … and my slippers? and my stockings? I feel like dancing!",
+      "label": "note-18",
+      "id": "jane-eyre-back-01-p0018"
+    },
+    {
+      "type": "footnote",
+      "text": "Thank you a thousand times for your kindness, Monsieur.",
+      "label": "note-19",
+      "id": "jane-eyre-back-01-p0019"
+    },
+    {
+      "type": "footnote",
+      "text": "Mama acted just that way, didn’t she, Monsieur?",
+      "label": "note-20",
+      "id": "jane-eyre-back-01-p0020"
+    },
+    {
+      "type": "footnote",
+      "text": "Just like this.",
+      "label": "note-21",
+      "id": "jane-eyre-back-01-p0021"
+    },
+    {
+      "type": "footnote",
+      "text": "Deep passion.",
+      "label": "note-22",
+      "id": "jane-eyre-back-01-p0022"
+    },
+    {
+      "type": "footnote",
+      "text": "Athlete’s figure.",
+      "label": "note-23",
+      "id": "jane-eyre-back-01-p0023"
+    },
+    {
+      "type": "footnote",
+      "text": "Crunching.",
+      "label": "note-24",
+      "id": "jane-eyre-back-01-p0024"
+    },
+    {
+      "type": "footnote",
+      "text": "My angel.",
+      "label": "note-25",
+      "id": "jane-eyre-back-01-p0025"
+    },
+    {
+      "type": "footnote",
+      "text": "Male beauty.",
+      "label": "note-26",
+      "id": "jane-eyre-back-01-p0026"
+    },
+    {
+      "type": "footnote",
+      "text": "Little girl.",
+      "label": "note-27",
+      "id": "jane-eyre-back-01-p0027"
+    },
+    {
+      "type": "footnote",
+      "text": "What is it, Mademoiselle? … Your fingers are quivering, and your cheeks are red: red like cherries!",
+      "label": "note-28",
+      "id": "jane-eyre-back-01-p0028"
+    },
+    {
+      "type": "footnote",
+      "text": "Out of fashion.",
+      "label": "note-29",
+      "id": "jane-eyre-back-01-p0029"
+    },
+    {
+      "type": "footnote",
+      "text": "They’re changing.",
+      "label": "note-30",
+      "id": "jane-eyre-back-01-p0030"
+    },
+    {
+      "type": "footnote",
+      "text": "At mama’s, … when people came, I followed them everywhere, to the drawing rooms and the bedrooms; often I watched the maids dress the ladies and arrange their hair, and it was so much fun; that’s the way one learns.",
+      "label": "note-31",
+      "id": "jane-eyre-back-01-p0031"
+    },
+    {
+      "type": "footnote",
+      "text": "Yes, Mademoiselle; we haven’t eaten for five or six hours.",
+      "label": "note-32",
+      "id": "jane-eyre-back-01-p0032"
+    },
+    {
+      "type": "footnote",
+      "text": "And what a shame [that would be]!",
+      "label": "note-33",
+      "id": "jane-eyre-back-01-p0033"
+    },
+    {
+      "type": "footnote",
+      "text": "Could I take but one of these wonderful flowers, Mademoiselle? Only to complete my dress.",
+      "label": "note-34",
+      "id": "jane-eyre-back-01-p0034"
+    },
+    {
+      "type": "footnote",
+      "text": "Pretty, but irregular.",
+      "label": "note-35",
+      "id": "jane-eyre-back-01-p0035"
+    },
+    {
+      "type": "footnote",
+      "text": "Greetings, ladies.",
+      "label": "note-36",
+      "id": "jane-eyre-back-01-p0036"
+    },
+    {
+      "type": "footnote",
+      "text": "Father character in tragedy and high comedy.",
+      "label": "note-37",
+      "id": "jane-eyre-back-01-p0037"
+    },
+    {
+      "type": "footnote",
+      "text": "Too bad!",
+      "label": "note-38",
+      "id": "jane-eyre-back-01-p0038"
+    },
+    {
+      "type": "footnote",
+      "text": "The tender passion.",
+      "label": "note-39",
+      "id": "jane-eyre-back-01-p0039"
+    },
+    {
+      "type": "footnote",
+      "text": "Beware of this!",
+      "label": "note-40",
+      "id": "jane-eyre-back-01-p0040"
+    },
+    {
+      "type": "footnote",
+      "text": "Monsieur Rochester is",
+      "label": "note-41",
+      "id": "jane-eyre-back-01-p0041"
+    },
+    {
+      "type": "footnote",
+      "text": "The right opportunity.",
+      "label": "note-42",
+      "id": "jane-eyre-back-01-p0042"
+    },
+    {
+      "type": "footnote",
+      "text": "Good evening.",
+      "label": "note-43",
+      "id": "jane-eyre-back-01-p0043"
+    },
+    {
+      "type": "footnote",
+      "text": "Ready to love her little English mother.",
+      "label": "note-44",
+      "id": "jane-eyre-back-01-p0044"
+    },
+    {
+      "type": "footnote",
+      "text": "Oh, how little comfort there will be for her!",
+      "label": "note-45",
+      "id": "jane-eyre-back-01-p0045"
+    },
+    {
+      "type": "footnote",
+      "text": "A real liar.",
+      "label": "note-46",
+      "id": "jane-eyre-back-01-p0046"
+    },
+    {
+      "type": "footnote",
+      "text": "Fairy-tales.",
+      "label": "note-47",
+      "id": "jane-eyre-back-01-p0047"
+    },
+    {
+      "type": "footnote",
+      "text": "Fairies do not exist anyway, and even if they did:",
+      "label": "note-48",
+      "id": "jane-eyre-back-01-p0048"
+    },
+    {
+      "type": "footnote",
+      "text": "In order to keep me in countenance.",
+      "label": "note-49",
+      "id": "jane-eyre-back-01-p0049"
+    },
+    {
+      "type": "footnote",
+      "text": "And one stepped forth who, to look upon, was like a starlight night.",
+      "label": "note-50",
+      "id": "jane-eyre-back-01-p0050"
+    },
+    {
+      "type": "footnote",
+      "text": "I weigh your thoughts in the balance of my wrath! and your deeds with the weight of my fury!",
+      "label": "note-51",
+      "id": "jane-eyre-back-01-p0051"
+    },
+    {
+      "type": "footnote",
+      "text": "Still young.",
+      "label": "note-52",
+      "id": "jane-eyre-back-01-p0052"
+    }
+  ]
+}
