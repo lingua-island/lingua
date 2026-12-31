@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "202",
+  "order": 204,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Fox and the Monkey",
+  "wordCount": 83,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-205.htm.xhtml",
+  "sourceAnchor": "chap202",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A FOX and a Monkey were traveling together on the same road. As they journeyed, they passed through a cemetery full of monuments. “All these monuments which you see,” said the Monkey, “are erected in honour of my ancestors, who were in their day freedmen and citizens of great renown.” The Fox replied, “You have chosen a most appropriate subject for your falsehoods, as I am sure none of your ancestors will be able to contradict you.”",
+      "id": "aesops-fables-202-p0001"
+    },
+    {
+      "type": "p",
+      "text": "A false tale often betrays itself.",
+      "id": "aesops-fables-202-p0002"
+    }
+  ]
+}

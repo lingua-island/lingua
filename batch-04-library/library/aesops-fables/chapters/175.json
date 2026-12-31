@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "175",
+  "order": 177,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Bowman and Lion",
+  "wordCount": 132,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-178.htm.xhtml",
+  "sourceAnchor": "chap175",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A VERY SKILLFUL BOWMAN went to the mountains in search of game, but all the beasts of the forest fled at his approach. The Lion alone challenged him to combat. The Bowman immediately shot out an arrow and said to the Lion: “I send thee my messenger, that from him thou mayest learn what I myself shall be when I assail thee.” The wounded Lion rushed away in great fear, and when a Fox who had seen it all happen told him to be of good courage and not to back off at the first attack he replied: “You counsel me in vain; for if he sends so fearful a messenger, how shall I abide the attack of the man himself?”",
+      "id": "aesops-fables-175-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Be on guard against men who can strike from a distance.",
+      "id": "aesops-fables-175-p0002"
+    }
+  ]
+}

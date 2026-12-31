@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "167",
+  "order": 169,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Wasp and the Snake",
+  "wordCount": 64,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-170.htm.xhtml",
+  "sourceAnchor": "chap167",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A WASP seated himself upon the head of a Snake and, striking him unceasingly with his stings, wounded him to death. The Snake, being in great torment and not knowing how to rid himself of his enemy, saw a wagon heavily laden with wood, and went and purposely placed his head under the wheels, saying, “At least my enemy and I shall perish together.”",
+      "id": "aesops-fables-167-p0001"
+    }
+  ]
+}

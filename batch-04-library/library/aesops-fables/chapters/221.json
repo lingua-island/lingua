@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "221",
+  "order": 223,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Fox and the Mask",
+  "wordCount": 48,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-224.htm.xhtml",
+  "sourceAnchor": "chap221",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A FOX entered the house of an actor and, rummaging through all his properties, came upon a Mask, an admirable imitation of a human head. He placed his paws on it and said, “What a beautiful head! Yet it is of no value, as it entirely lacks brains.”",
+      "id": "aesops-fables-221-p0001"
+    }
+  ]
+}

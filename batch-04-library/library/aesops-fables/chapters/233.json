@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "233",
+  "order": 235,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Dogs and the Fox",
+  "wordCount": 50,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-236.htm.xhtml",
+  "sourceAnchor": "chap233",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "SOME DOGS, finding the skin of a lion, began to tear it in pieces with their teeth. A Fox, seeing them, said, “If this lion were alive, you would soon find out that his claws were stronger than your teeth.”",
+      "id": "aesops-fables-233-p0001"
+    },
+    {
+      "type": "p",
+      "text": "It is easy to kick a man that is down.",
+      "id": "aesops-fables-233-p0002"
+    }
+  ]
+}

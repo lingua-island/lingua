@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "174",
+  "order": 176,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Bull, the Lioness, and the Wild-Boar Hunter",
+  "wordCount": 63,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-177.htm.xhtml",
+  "sourceAnchor": "chap174",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A BULL finding a lion’s cub asleep gored him to death with his horns. The Lioness came up, and bitterly lamented the death of her whelp. A wild-boar Hunter, seeing her distress, stood at a distance and said to her, “Think how many men there are who have reason to lament the loss of their children, whose deaths have been caused by you.”",
+      "id": "aesops-fables-174-p0001"
+    }
+  ]
+}

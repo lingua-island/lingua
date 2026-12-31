@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "192",
+  "order": 194,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Crow and the Pitcher",
+  "wordCount": 101,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-195.htm.xhtml",
+  "sourceAnchor": "chap192",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A CROW perishing with thirst saw a pitcher, and hoping to find water, flew to it with delight. When he reached it, he discovered to his grief that it contained so little water that he could not possibly get at it. He tried everything he could think of to reach the water, but all his efforts were in vain. At last he collected as many stones as he could carry and dropped them one by one with his beak into the pitcher, until he brought the water within his reach and thus saved his life.",
+      "id": "aesops-fables-192-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Necessity is the mother of invention.",
+      "id": "aesops-fables-192-p0002"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "201",
+  "order": 203,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Jackdaw and the Doves",
+  "wordCount": 106,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-204.htm.xhtml",
+  "sourceAnchor": "chap201",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A JACKDAW, seeing some Doves in a cote abundantly provided with food, painted himself white and joined them in order to share their plentiful maintenance. The Doves, as long as he was silent, supposed him to be one of themselves and admitted him to their cote. But when one day he forgot himself and began to chatter, they discovered his true character and drove him forth, pecking him with their beaks. Failing to obtain food among the Doves, he returned to the Jackdaws. They too, not recognizing him on account of his color, expelled him from living with them. So desiring two ends, he obtained neither.",
+      "id": "aesops-fables-201-p0001"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "240",
+  "order": 242,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Quack Frog",
+  "wordCount": 63,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-243.htm.xhtml",
+  "sourceAnchor": "chap240",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A FROG once upon a time came forth from his home in the marsh and proclaimed to all the beasts that he was a learned physician, skilled in the use of drugs and able to heal all diseases. A Fox asked him, “How can you pretend to prescribe for others, when you are unable to heal your own lame gait and wrinkled skin?”",
+      "id": "aesops-fables-240-p0001"
+    }
+  ]
+}

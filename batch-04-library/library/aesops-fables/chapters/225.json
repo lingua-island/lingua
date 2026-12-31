@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "225",
+  "order": 227,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Lion and the Three Bulls",
+  "wordCount": 64,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-228.htm.xhtml",
+  "sourceAnchor": "chap225",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "THREE BULLS for a long time pastured together. A Lion lay in ambush in the hope of making them his prey, but was afraid to attack them while they kept together. Having at last by guileful speeches succeeded in separating them, he attacked them without fear as they fed alone, and feasted on them one by one at his own leisure.",
+      "id": "aesops-fables-225-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Union is strength.",
+      "id": "aesops-fables-225-p0002"
+    }
+  ]
+}

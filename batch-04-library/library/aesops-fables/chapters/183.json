@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "183",
+  "order": 185,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Hares and the Foxes",
+  "wordCount": 44,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-186.htm.xhtml",
+  "sourceAnchor": "chap183",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "THE HARES waged war with the Eagles, and called upon the Foxes to help them. They replied, “We would willingly have helped you, if we had not known who you were, and with whom you were fighting.”",
+      "id": "aesops-fables-183-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Count the cost before you commit yourselves.",
+      "id": "aesops-fables-183-p0002"
+    }
+  ]
+}

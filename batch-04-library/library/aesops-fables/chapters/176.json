@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "176",
+  "order": 178,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Camel",
+  "wordCount": 73,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-179.htm.xhtml",
+  "sourceAnchor": "chap176",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "WHEN MAN first saw the Camel, he was so frightened at his vast size that he ran away. After a time, perceiving the meekness and gentleness of the beast’s temper, he summoned courage enough to approach him. Soon afterwards, observing that he was an animal altogether deficient in spirit, he assumed such boldness as to put a bridle in his mouth, and to let a child drive him.",
+      "id": "aesops-fables-176-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Use serves to overcome dread.",
+      "id": "aesops-fables-176-p0002"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "161",
+  "order": 163,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Bald Knight",
+  "wordCount": 74,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-164.htm.xhtml",
+  "sourceAnchor": "chap161",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A BALD KNIGHT, who wore a wig, went out to hunt. A sudden puff of wind blew off his hat and wig, at which a loud laugh rang forth from his companions. He pulled up his horse, and with great glee joined in the joke by saying, “What a marvel it is that hairs which are not mine should fly from me, when they have forsaken even the man on whose head they grew.”",
+      "id": "aesops-fables-161-p0001"
+    }
+  ]
+}

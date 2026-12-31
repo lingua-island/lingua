@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "188",
+  "order": 190,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Mule",
+  "wordCount": 75,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-191.htm.xhtml",
+  "sourceAnchor": "chap188",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A MULE, frolicsome from lack of work and from too much corn, galloped about in a very extravagant manner, and said to himself: “My father surely was a high-mettled racer, and I am his own child in speed and spirit.” On the next day, being driven a long journey, and feeling very wearied, he exclaimed in a disconsolate tone: “I must have made a mistake; my father, after all, could have been only an ass.”",
+      "id": "aesops-fables-188-p0001"
+    }
+  ]
+}

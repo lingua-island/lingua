@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "227",
+  "order": 229,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Fly and the Draught-Mule",
+  "wordCount": 86,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-230.htm.xhtml",
+  "sourceAnchor": "chap227",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A FLY sat on the axle-tree of a chariot, and addressing the Draught-Mule said, “How slow you are! Why do you not go faster? See if I do not prick your neck with my sting.” The Draught-Mule replied, “I do not heed your threats; I only care for him who sits above you, and who quickens my pace with his whip, or holds me back with the reins. Away, therefore, with your insolence, for I know well when to go fast, and when to go slow.”",
+      "id": "aesops-fables-227-p0001"
+    }
+  ]
+}

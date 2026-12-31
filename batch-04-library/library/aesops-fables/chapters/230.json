@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "230",
+  "order": 232,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Wolf, the Fox, and the Ape",
+  "wordCount": 69,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-233.htm.xhtml",
+  "sourceAnchor": "chap230",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A WOLF accused a Fox of theft, but the Fox entirely denied the charge. An Ape undertook to adjudge the matter between them. When each had fully stated his case the Ape announced this sentence: “I do not think you, Wolf, ever lost what you claim; and I do believe you, Fox, to have stolen what you so stoutly deny.”",
+      "id": "aesops-fables-230-p0001"
+    },
+    {
+      "type": "p",
+      "text": "The dishonest, if they act honestly, get no credit.",
+      "id": "aesops-fables-230-p0002"
+    }
+  ]
+}

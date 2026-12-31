@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "213",
+  "order": 215,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Seller of Images",
+  "wordCount": 104,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-216.htm.xhtml",
+  "sourceAnchor": "chap213",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A CERTAIN MAN made a wooden image of Mercury and offered it for sale. When no one appeared willing to buy it, in order to attract purchasers, he cried out that he had the statue to sell of a benefactor who bestowed wealth and helped to heap up riches. One of the bystanders said to him, “My good fellow, why do you sell him, being such a one as you describe, when you may yourself enjoy the good things he has to give?” “Why,” he replied, “I am in need of immediate help, and he is wont to give his good gifts very slowly.”",
+      "id": "aesops-fables-213-p0001"
+    }
+  ]
+}

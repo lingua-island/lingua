@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "215",
+  "order": 217,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Lark and Her Young Ones",
+  "wordCount": 214,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-218.htm.xhtml",
+  "sourceAnchor": "chap215",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A LARK had made her nest in the early spring on the young green wheat. The brood had almost grown to their full strength and attained the use of their wings and the full plumage of their feathers, when the owner of the field, looking over his ripe crop, said, “The time has come when I must ask all my neighbors to help me with my harvest.” One of the young Larks heard his speech and related it to his mother, inquiring of her to what place they should move for safety. “There is no occasion to move yet, my son,” she replied; “the man who only sends to his friends to help him with his harvest is not really in earnest.” The owner of the field came again a few days later and saw the wheat shedding the grain from excess of ripeness. He said, “I will come myself tomorrow with my laborers, and with as many reapers as I can hire, and will get in the harvest.” The Lark on hearing these words said to her brood, “It is time now to be off, my little ones, for the man is in earnest this time; he no longer trusts his friends, but will reap the field himself.”",
+      "id": "aesops-fables-215-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Self-help is the best help.",
+      "id": "aesops-fables-215-p0002"
+    }
+  ]
+}

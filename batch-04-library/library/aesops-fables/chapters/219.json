@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "219",
+  "order": 221,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Goat and the Ass",
+  "wordCount": 107,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-222.htm.xhtml",
+  "sourceAnchor": "chap219",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A MAN once kept a Goat and an Ass. The Goat, envying the Ass on account of his greater abundance of food, said, “How shamefully you are treated: at one time grinding in the mill, and at another carrying heavy burdens;” and he further advised him to pretend to be epileptic and fall into a ditch and so obtain rest. The Ass listened to his words, and falling into a ditch, was very much bruised. His master, sending for a leech, asked his advice. He bade him pour upon the wounds the lungs of a Goat. They at once killed the Goat, and so healed the Ass.",
+      "id": "aesops-fables-219-p0001"
+    }
+  ]
+}

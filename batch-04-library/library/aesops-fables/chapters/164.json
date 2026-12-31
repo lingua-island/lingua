@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "164",
+  "order": 166,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Hare and the Hound",
+  "wordCount": 58,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-167.htm.xhtml",
+  "sourceAnchor": "chap164",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A HOUND started a Hare from his lair, but after a long run, gave up the chase. A goat-herd seeing him stop, mocked him, saying “The little one is the best runner of the two.” The Hound replied, “You do not see the difference between us: I was only running for a dinner, but he for his life.”",
+      "id": "aesops-fables-164-p0001"
+    }
+  ]
+}

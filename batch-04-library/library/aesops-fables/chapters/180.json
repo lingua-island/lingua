@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "180",
+  "order": 182,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Woman and Her Hen",
+  "wordCount": 57,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-183.htm.xhtml",
+  "sourceAnchor": "chap180",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A WOMAN possessed a Hen that gave her an egg every day. She often pondered how she might obtain two eggs daily instead of one, and at last, to gain her purpose, determined to give the Hen a double allowance of barley. From that day the Hen became fat and sleek, and never once laid another egg.",
+      "id": "aesops-fables-180-p0001"
+    }
+  ]
+}

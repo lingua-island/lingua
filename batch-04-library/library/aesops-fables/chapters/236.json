@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "236",
+  "order": 238,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Wolf and the Horse",
+  "wordCount": 92,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-239.htm.xhtml",
+  "sourceAnchor": "chap236",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A WOLF coming out of a field of oats met a Horse and thus addressed him: “I would advise you to go into that field. It is full of fine oats, which I have left untouched for you, as you are a friend whom I would love to hear enjoying good eating.” The Horse replied, “If oats had been the food of wolves, you would never have indulged your ears at the cost of your belly.”",
+      "id": "aesops-fables-236-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Men of evil reputation, when they perform a good deed, fail to get credit for it.",
+      "id": "aesops-fables-236-p0002"
+    }
+  ]
+}

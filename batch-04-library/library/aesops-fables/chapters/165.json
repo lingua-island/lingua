@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "165",
+  "order": 167,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Shepherd and the Dog",
+  "wordCount": 45,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-168.htm.xhtml",
+  "sourceAnchor": "chap165",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A SHEPHERD penning his sheep in the fold for the night was about to shut up a wolf with them, when his Dog perceiving the wolf said, “Master, how can you expect the sheep to be safe if you admit a wolf into the fold?”",
+      "id": "aesops-fables-165-p0001"
+    }
+  ]
+}

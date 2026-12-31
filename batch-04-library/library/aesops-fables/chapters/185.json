@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "185",
+  "order": 187,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Stag, the Wolf, and the Sheep",
+  "wordCount": 77,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-188.htm.xhtml",
+  "sourceAnchor": "chap185",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A STAG asked a Sheep to lend him a measure of wheat, and said that the Wolf would be his surety. The Sheep, fearing some fraud was intended, excused herself, saying, “The Wolf is accustomed to seize what he wants and to run off; and you, too, can quickly outstrip me in your rapid flight. How then shall I be able to find you, when the day of payment comes?”",
+      "id": "aesops-fables-185-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Two blacks do not make one white.",
+      "id": "aesops-fables-185-p0002"
+    }
+  ]
+}

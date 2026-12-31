@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "168",
+  "order": 170,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Peacock and the Crane",
+  "wordCount": 88,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-171.htm.xhtml",
+  "sourceAnchor": "chap168",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A PEACOCK spreading its gorgeous tail mocked a Crane that passed by, ridiculing the ashen hue of its plumage and saying, “I am robed, like a king, in gold and purple and all the colors of the rainbow; while you have not a bit of color on your wings.” “True,” replied the Crane; “but I soar to the heights of heaven and lift up my voice to the stars, while you walk below, like a cock, among the birds of the dunghill.”",
+      "id": "aesops-fables-168-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Fine feathers don’t make fine birds.",
+      "id": "aesops-fables-168-p0002"
+    }
+  ]
+}

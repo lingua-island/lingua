@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "181",
+  "order": 183,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Kites and the Swans",
+  "wordCount": 58,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-184.htm.xhtml",
+  "sourceAnchor": "chap181",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "TEE KITES of olden times, as well as the Swans, had the privilege of song. But having heard the neigh of the horse, they were so enchanted with the sound, that they tried to imitate it; and, in trying to neigh, they forgot how to sing.",
+      "id": "aesops-fables-181-p0001"
+    },
+    {
+      "type": "p",
+      "text": "The desire for imaginary benefits often involves the loss of present blessings.",
+      "id": "aesops-fables-181-p0002"
+    }
+  ]
+}

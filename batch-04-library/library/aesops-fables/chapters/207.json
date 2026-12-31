@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "207",
+  "order": 209,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Fox and the Lion",
+  "wordCount": 81,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-210.htm.xhtml",
+  "sourceAnchor": "chap207",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "WHEN A FOX who had never yet seen a Lion, fell in with him by chance for the first time in the forest, he was so frightened that he nearly died with fear. On meeting him for the second time, he was still much alarmed, but not to the same extent as at first. On seeing him the third time, he so increased in boldness that he went up to him and commenced a familiar conversation with him.",
+      "id": "aesops-fables-207-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Acquaintance softens prejudices.",
+      "id": "aesops-fables-207-p0002"
+    }
+  ]
+}

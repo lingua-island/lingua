@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "217",
+  "order": 219,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Geese and the Cranes",
+  "wordCount": 46,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-220.htm.xhtml",
+  "sourceAnchor": "chap217",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "THE GEESE and the Cranes were feeding in the same meadow, when a birdcatcher came to ensnare them in his nets. The Cranes, being light of wing, fled away at his approach; while the Geese, being slower of flight and heavier in their bodies, were captured.",
+      "id": "aesops-fables-217-p0001"
+    }
+  ]
+}

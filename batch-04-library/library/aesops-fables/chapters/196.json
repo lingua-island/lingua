@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "196",
+  "order": 198,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Fox and the Grapes",
+  "wordCount": 56,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-199.htm.xhtml",
+  "sourceAnchor": "chap196",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A FAMISHED FOX saw some clusters of ripe black grapes hanging from a trellised vine. She resorted to all her tricks to get at them, but wearied herself in vain, for she could not reach them. At last she turned away, hiding her disappointment and saying: “The Grapes are sour, and not ripe as I thought.”",
+      "id": "aesops-fables-196-p0001"
+    }
+  ]
+}

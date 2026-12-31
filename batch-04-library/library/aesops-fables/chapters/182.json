@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "182",
+  "order": 184,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Dog and the Hare",
+  "wordCount": 99,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-185.htm.xhtml",
+  "sourceAnchor": "chap182",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A HOUND having started a Hare on the hillside pursued her for some distance, at one time biting her with his teeth as if he would take her life, and at another fawning upon her, as if in play with another dog. The Hare said to him, “I wish you would act sincerely by me, and show yourself in your true colors. If you are a friend, why do you bite me so hard? If an enemy, why do you fawn on me?”",
+      "id": "aesops-fables-182-p0001"
+    },
+    {
+      "type": "p",
+      "text": "No one can be a friend if you know not whether to trust or distrust him.",
+      "id": "aesops-fables-182-p0002"
+    }
+  ]
+}

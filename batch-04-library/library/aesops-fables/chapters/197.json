@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "197",
+  "order": 199,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Walnut-Tree",
+  "wordCount": 50,
+  "paragraphCount": 1,
+  "blockCount": 1,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-200.htm.xhtml",
+  "sourceAnchor": "chap197",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A WALNUT TREE standing by the roadside bore an abundant crop of fruit. For the sake of the nuts, the passers-by broke its branches with stones and sticks. The Walnut-Tree piteously exclaimed, “O wretched me! that those whom I cheer with my fruit should repay me with these painful requitals!”",
+      "id": "aesops-fables-197-p0001"
+    }
+  ]
+}

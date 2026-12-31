@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "aesops-fables",
+  "chapterId": "209",
+  "order": 211,
+  "group": "chapter",
+  "type": "fable",
+  "title": "The Boy Bathing",
+  "wordCount": 59,
+  "paragraphCount": 2,
+  "blockCount": 2,
+  "sourceFile": "OEBPS/1921880951563966176_21-h-212.htm.xhtml",
+  "sourceAnchor": "chap209",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A BOY bathing in a river was in danger of being drowned. He called out to a passing traveler for help, but instead of holding out a helping hand, the man stood by unconcernedly, and scolded the boy for his imprudence. “Oh, sir!” cried the youth, “pray help me now and scold me afterwards.”",
+      "id": "aesops-fables-209-p0001"
+    },
+    {
+      "type": "p",
+      "text": "Counsel without help is useless.",
+      "id": "aesops-fables-209-p0002"
+    }
+  ]
+}
