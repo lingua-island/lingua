@@ -1,0 +1,601 @@
+{
+  "schemaVersion": 1,
+  "bookId": "the-adventures-of-tom-sawyer",
+  "chapterId": "001",
+  "order": 2,
+  "group": "chapter",
+  "type": "chapter",
+  "title": "CHAPTER I",
+  "wordCount": 2409,
+  "paragraphCount": 110,
+  "blockCount": 115,
+  "sourceFile": "OEBPS/4181023443023872616_74-h-4.htm.xhtml",
+  "sourceAnchor": "pgepubid00004",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "images/img-03ab37e30f93.webp",
+      "alt": "01-017.jpg (182K)",
+      "caption": "",
+      "id": "the-adventures-of-tom-sawyer-001-p0001"
+    },
+    {
+      "type": "p",
+      "text": "“Tom!”",
+      "id": "the-adventures-of-tom-sawyer-001-p0002"
+    },
+    {
+      "type": "p",
+      "text": "No answer.",
+      "id": "the-adventures-of-tom-sawyer-001-p0003"
+    },
+    {
+      "type": "p",
+      "text": "“TOM!”",
+      "id": "the-adventures-of-tom-sawyer-001-p0004"
+    },
+    {
+      "type": "p",
+      "text": "No answer.",
+      "id": "the-adventures-of-tom-sawyer-001-p0005"
+    },
+    {
+      "type": "p",
+      "text": "“What’s gone with that boy, I wonder? You TOM!”",
+      "id": "the-adventures-of-tom-sawyer-001-p0006"
+    },
+    {
+      "type": "p",
+      "text": "No answer.",
+      "id": "the-adventures-of-tom-sawyer-001-p0007"
+    },
+    {
+      "type": "p",
+      "text": "The old lady pulled her spectacles down and looked over them about the room; then she put them up and looked out under them. She seldom or never looked through them for so small a thing as a boy; they were her state pair, the pride of her heart, and were built for “style,” not service—she could have seen through a pair of stove-lids just as well. She looked perplexed for a moment, and then said, not fiercely, but still loud enough for the furniture to hear:",
+      "id": "the-adventures-of-tom-sawyer-001-p0008"
+    },
+    {
+      "type": "p",
+      "text": "“Well, I lay if I get hold of you I’ll—”",
+      "id": "the-adventures-of-tom-sawyer-001-p0009"
+    },
+    {
+      "type": "p",
+      "text": "She did not finish, for by this time she was bending down and punching under the bed with the broom, and so she needed breath to punctuate the punches with. She resurrected nothing but the cat.",
+      "id": "the-adventures-of-tom-sawyer-001-p0010"
+    },
+    {
+      "type": "p",
+      "text": "“I never did see the beat of that boy!”",
+      "id": "the-adventures-of-tom-sawyer-001-p0011"
+    },
+    {
+      "type": "p",
+      "text": "She went to the open door and stood in it and looked out among the tomato vines and “jimpson” weeds that constituted the garden. No Tom. So she lifted up her voice at an angle calculated for distance and shouted:",
+      "id": "the-adventures-of-tom-sawyer-001-p0012"
+    },
+    {
+      "type": "p",
+      "text": "“Y-o-u-u TOM!”",
+      "id": "the-adventures-of-tom-sawyer-001-p0013"
+    },
+    {
+      "type": "p",
+      "text": "There was a slight noise behind her and she turned just in time to seize a small boy by the slack of his roundabout and arrest his flight.",
+      "id": "the-adventures-of-tom-sawyer-001-p0014"
+    },
+    {
+      "type": "p",
+      "text": "“There! I might ’a’ thought of that closet. What you been doing in there?”",
+      "id": "the-adventures-of-tom-sawyer-001-p0015"
+    },
+    {
+      "type": "p",
+      "text": "“Nothing.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0016"
+    },
+    {
+      "type": "p",
+      "text": "“Nothing! Look at your hands. And look at your mouth. What is that truck?”",
+      "id": "the-adventures-of-tom-sawyer-001-p0017"
+    },
+    {
+      "type": "p",
+      "text": "“I don’t know, aunt.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0018"
+    },
+    {
+      "type": "p",
+      "text": "“Well, I know. It’s jam—that’s what it is. Forty times I’ve said if you didn’t let that jam alone I’d skin you. Hand me that switch.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0019"
+    },
+    {
+      "type": "p",
+      "text": "The switch hovered in the air—the peril was desperate—",
+      "id": "the-adventures-of-tom-sawyer-001-p0020"
+    },
+    {
+      "type": "p",
+      "text": "“My! Look behind you, aunt!”",
+      "id": "the-adventures-of-tom-sawyer-001-p0021"
+    },
+    {
+      "type": "p",
+      "text": "The old lady whirled round, and snatched her skirts out of danger. The lad fled on the instant, scrambled up the high board-fence, and disappeared over it.",
+      "id": "the-adventures-of-tom-sawyer-001-p0022"
+    },
+    {
+      "type": "image",
+      "src": "images/img-94a2bca07411.webp",
+      "alt": "01-018.jpg (54K)",
+      "caption": "",
+      "id": "the-adventures-of-tom-sawyer-001-p0023"
+    },
+    {
+      "type": "p",
+      "text": "His aunt Polly stood surprised a moment, and then broke into a gentle laugh.",
+      "id": "the-adventures-of-tom-sawyer-001-p0024"
+    },
+    {
+      "type": "p",
+      "text": "“Hang the boy, can’t I never learn anything? Ain’t he played me tricks enough like that for me to be looking out for him by this time? But old fools is the biggest fools there is. Can’t learn an old dog new tricks, as the saying is. But my goodness, he never plays them alike, two days, and how is a body to know what’s coming? He ’pears to know just how long he can torment me before I get my dander up, and he knows if he can make out to put me off for a minute or make me laugh, it’s all down again and I can’t hit him a lick. I ain’t doing my duty by that boy, and that’s the Lord’s truth, goodness knows. Spare the rod and spile the child, as the Good Book says. I’m a laying up sin and suffering for us both, I know. He’s full of the Old Scratch, but laws-a-me! he’s my own dead sister’s boy, poor thing, and I ain’t got the heart to lash him, somehow. Every time I let him off, my conscience does hurt me so, and every time I hit him my old heart most breaks. Well-a-well, man that is born of woman is of few days and full of trouble, as the Scripture says, and I reckon it’s so. He’ll play hookey this evening,[*] and I’ll just be obleeged to make him work, tomorrow, to punish him. It’s mighty hard to make him work Saturdays, when all the boys is having holiday, but he hates work more than he hates anything else, and I’ve got to do some of my duty by him, or I’ll be the ruination of the child.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0025"
+    },
+    {
+      "type": "p",
+      "text": "[*] Southwestern for “afternoon”",
+      "id": "the-adventures-of-tom-sawyer-001-p0026"
+    },
+    {
+      "type": "p",
+      "text": "Tom did play hookey, and he had a very good time. He got back home barely in season to help Jim, the small colored boy, saw next-day’s wood and split the kindlings before supper—at least he was there in time to tell his adventures to Jim while Jim did three-fourths of the work. Tom’s younger brother (or rather half-brother) Sid was already through with his part of the work (picking up chips), for he was a quiet boy, and had no adventurous, trouble-some ways.",
+      "id": "the-adventures-of-tom-sawyer-001-p0027"
+    },
+    {
+      "type": "image",
+      "src": "images/img-647b1ccd74f5.webp",
+      "alt": "01-019.jpg (48K)",
+      "caption": "",
+      "id": "the-adventures-of-tom-sawyer-001-p0028"
+    },
+    {
+      "type": "p",
+      "text": "While Tom was eating his supper, and stealing sugar as opportunity offered, Aunt Polly asked him questions that were full of guile, and very deep—for she wanted to trap him into damaging revealments. Like many other simple-hearted souls, it was her pet vanity to believe she was endowed with a talent for dark and mysterious diplomacy, and she loved to contemplate her most transparent devices as marvels of low cunning. Said she:",
+      "id": "the-adventures-of-tom-sawyer-001-p0029"
+    },
+    {
+      "type": "p",
+      "text": "“Tom, it was middling warm in school, warn’t it?”",
+      "id": "the-adventures-of-tom-sawyer-001-p0030"
+    },
+    {
+      "type": "p",
+      "text": "“Yes’m.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0031"
+    },
+    {
+      "type": "p",
+      "text": "“Powerful warm, warn’t it?”",
+      "id": "the-adventures-of-tom-sawyer-001-p0032"
+    },
+    {
+      "type": "p",
+      "text": "“Yes’m.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0033"
+    },
+    {
+      "type": "p",
+      "text": "“Didn’t you want to go in a-swimming, Tom?”",
+      "id": "the-adventures-of-tom-sawyer-001-p0034"
+    },
+    {
+      "type": "p",
+      "text": "A bit of a scare shot through Tom—a touch of uncomfortable suspicion. He searched Aunt Polly’s face, but it told him nothing. So he said:",
+      "id": "the-adventures-of-tom-sawyer-001-p0035"
+    },
+    {
+      "type": "p",
+      "text": "“No’m—well, not very much.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0036"
+    },
+    {
+      "type": "p",
+      "text": "The old lady reached out her hand and felt Tom’s shirt, and said:",
+      "id": "the-adventures-of-tom-sawyer-001-p0037"
+    },
+    {
+      "type": "p",
+      "text": "“But you ain’t too warm now, though.” And it flattered her to reflect that she had discovered that the shirt was dry without anybody knowing that that was what she had in her mind. But in spite of her, Tom knew where the wind lay, now. So he forestalled what might be the next move:",
+      "id": "the-adventures-of-tom-sawyer-001-p0038"
+    },
+    {
+      "type": "p",
+      "text": "“Some of us pumped on our heads—mine’s damp yet. See?”",
+      "id": "the-adventures-of-tom-sawyer-001-p0039"
+    },
+    {
+      "type": "p",
+      "text": "Aunt Polly was vexed to think she had overlooked that bit of circumstantial evidence, and missed a trick. Then she had a new inspiration:",
+      "id": "the-adventures-of-tom-sawyer-001-p0040"
+    },
+    {
+      "type": "p",
+      "text": "“Tom, you didn’t have to undo your shirt collar where I sewed it, to pump on your head, did you? Unbutton your jacket!”",
+      "id": "the-adventures-of-tom-sawyer-001-p0041"
+    },
+    {
+      "type": "p",
+      "text": "The trouble vanished out of Tom’s face. He opened his jacket. His shirt collar was securely sewed.",
+      "id": "the-adventures-of-tom-sawyer-001-p0042"
+    },
+    {
+      "type": "p",
+      "text": "“Bother! Well, go ’long with you. I’d made sure you’d played hookey and been a-swimming. But I forgive ye, Tom. I reckon you’re a kind of a singed cat, as the saying is—better’n you look. This time.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0043"
+    },
+    {
+      "type": "p",
+      "text": "She was half sorry her sagacity had miscarried, and half glad that Tom had stumbled into obedient conduct for once.",
+      "id": "the-adventures-of-tom-sawyer-001-p0044"
+    },
+    {
+      "type": "p",
+      "text": "But Sidney said:",
+      "id": "the-adventures-of-tom-sawyer-001-p0045"
+    },
+    {
+      "type": "p",
+      "text": "“Well, now, if I didn’t think you sewed his collar with white thread, but it’s black.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0046"
+    },
+    {
+      "type": "p",
+      "text": "“Why, I did sew it with white! Tom!”",
+      "id": "the-adventures-of-tom-sawyer-001-p0047"
+    },
+    {
+      "type": "p",
+      "text": "But Tom did not wait for the rest. As he went out at the door he said:",
+      "id": "the-adventures-of-tom-sawyer-001-p0048"
+    },
+    {
+      "type": "p",
+      "text": "“Siddy, I’ll lick you for that.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0049"
+    },
+    {
+      "type": "p",
+      "text": "In a safe place Tom examined two large needles which were thrust into the lapels of his jacket, and had thread bound about them—one needle carried white thread and the other black. He said:",
+      "id": "the-adventures-of-tom-sawyer-001-p0050"
+    },
+    {
+      "type": "p",
+      "text": "“She’d never noticed if it hadn’t been for Sid. Confound it! sometimes she sews it with white, and sometimes she sews it with black. I wish to gee-miny she’d stick to one or t’other—I can’t keep the run of ’em. But I bet you I’ll lam Sid for that. I’ll learn him!”",
+      "id": "the-adventures-of-tom-sawyer-001-p0051"
+    },
+    {
+      "type": "p",
+      "text": "He was not the Model Boy of the village. He knew the model boy very well though—and loathed him.",
+      "id": "the-adventures-of-tom-sawyer-001-p0052"
+    },
+    {
+      "type": "p",
+      "text": "Within two minutes, or even less, he had forgotten all his troubles. Not because his troubles were one whit less heavy and bitter to him than a man’s are to a man, but because a new and powerful interest bore them down and drove them out of his mind for the time—just as men’s misfortunes are forgotten in the excitement of new enterprises. This new interest was a valued novelty in whistling, which he had just acquired from a negro, and he was suffering to practise it undisturbed. It consisted in a peculiar bird-like turn, a sort of liquid warble, produced by touching the tongue to the roof of the mouth at short intervals in the midst of the music—the reader probably remembers how to do it, if he has ever been a boy. Diligence and attention soon gave him the knack of it, and he strode down the street with his mouth full of harmony and his soul full of gratitude. He felt much as an astronomer feels who has discovered a new planet—no doubt, as far as strong, deep, unalloyed pleasure is concerned, the advantage was with the boy, not the astronomer.",
+      "id": "the-adventures-of-tom-sawyer-001-p0053"
+    },
+    {
+      "type": "p",
+      "text": "The summer evenings were long. It was not dark, yet. Presently Tom checked his whistle. A stranger was before him—a boy a shade larger than himself. A new-comer of any age or either sex was an impressive curiosity in the poor little shabby village of St. Petersburg. This boy was well dressed, too—well dressed on a week-day. This was simply astounding. His cap was a dainty thing, his close-buttoned blue cloth roundabout was new and natty, and so were his pantaloons. He had shoes on—and it was only Friday. He even wore a necktie, a bright bit of ribbon. He had a citified air about him that ate into Tom’s vitals. The more Tom stared at the splendid marvel, the higher he turned up his nose at his finery and the shabbier and shabbier his own outfit seemed to him to grow. Neither boy spoke. If one moved, the other moved—but only sidewise, in a circle; they kept face to face and eye to eye all the time. Finally Tom said:",
+      "id": "the-adventures-of-tom-sawyer-001-p0054"
+    },
+    {
+      "type": "p",
+      "text": "“I can lick you!”",
+      "id": "the-adventures-of-tom-sawyer-001-p0055"
+    },
+    {
+      "type": "p",
+      "text": "“I’d like to see you try it.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0056"
+    },
+    {
+      "type": "p",
+      "text": "“Well, I can do it.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0057"
+    },
+    {
+      "type": "p",
+      "text": "“No you can’t, either.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0058"
+    },
+    {
+      "type": "p",
+      "text": "“Yes I can.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0059"
+    },
+    {
+      "type": "p",
+      "text": "“No you can’t.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0060"
+    },
+    {
+      "type": "p",
+      "text": "“I can.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0061"
+    },
+    {
+      "type": "p",
+      "text": "“You can’t.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0062"
+    },
+    {
+      "type": "p",
+      "text": "“Can!”",
+      "id": "the-adventures-of-tom-sawyer-001-p0063"
+    },
+    {
+      "type": "p",
+      "text": "“Can’t!”",
+      "id": "the-adventures-of-tom-sawyer-001-p0064"
+    },
+    {
+      "type": "p",
+      "text": "An uncomfortable pause. Then Tom said:",
+      "id": "the-adventures-of-tom-sawyer-001-p0065"
+    },
+    {
+      "type": "p",
+      "text": "“What’s your name?”",
+      "id": "the-adventures-of-tom-sawyer-001-p0066"
+    },
+    {
+      "type": "p",
+      "text": "“’Tisn’t any of your business, maybe.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0067"
+    },
+    {
+      "type": "p",
+      "text": "“Well I ’low I’ll make it my business.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0068"
+    },
+    {
+      "type": "p",
+      "text": "“Well why don’t you?”",
+      "id": "the-adventures-of-tom-sawyer-001-p0069"
+    },
+    {
+      "type": "p",
+      "text": "“If you say much, I will.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0070"
+    },
+    {
+      "type": "p",
+      "text": "“Much—much—much. There now.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0071"
+    },
+    {
+      "type": "p",
+      "text": "“Oh, you think you’re mighty smart, don’t you? I could lick you with one hand tied behind me, if I wanted to.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0072"
+    },
+    {
+      "type": "p",
+      "text": "“Well why don’t you do it? You say you can do it.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0073"
+    },
+    {
+      "type": "p",
+      "text": "“Well I will, if you fool with me.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0074"
+    },
+    {
+      "type": "p",
+      "text": "“Oh yes—I’ve seen whole families in the same fix.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0075"
+    },
+    {
+      "type": "p",
+      "text": "“Smarty! You think you’re some, now, don’t you? Oh, what a hat!”",
+      "id": "the-adventures-of-tom-sawyer-001-p0076"
+    },
+    {
+      "type": "p",
+      "text": "“You can lump that hat if you don’t like it. I dare you to knock it off—and anybody that’ll take a dare will suck eggs.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0077"
+    },
+    {
+      "type": "p",
+      "text": "“You’re a liar!”",
+      "id": "the-adventures-of-tom-sawyer-001-p0078"
+    },
+    {
+      "type": "p",
+      "text": "“You’re another.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0079"
+    },
+    {
+      "type": "p",
+      "text": "“You’re a fighting liar and dasn’t take it up.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0080"
+    },
+    {
+      "type": "p",
+      "text": "“Aw—take a walk!”",
+      "id": "the-adventures-of-tom-sawyer-001-p0081"
+    },
+    {
+      "type": "p",
+      "text": "“Say—if you give me much more of your sass I’ll take and bounce a rock off’n your head.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0082"
+    },
+    {
+      "type": "p",
+      "text": "“Oh, of course you will.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0083"
+    },
+    {
+      "type": "p",
+      "text": "“Well I will.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0084"
+    },
+    {
+      "type": "p",
+      "text": "“Well why don’t you do it then? What do you keep saying you will for? Why don’t you do it? It’s because you’re afraid.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0085"
+    },
+    {
+      "type": "p",
+      "text": "“I ain’t afraid.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0086"
+    },
+    {
+      "type": "p",
+      "text": "“You are.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0087"
+    },
+    {
+      "type": "p",
+      "text": "“I ain’t.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0088"
+    },
+    {
+      "type": "p",
+      "text": "“You are.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0089"
+    },
+    {
+      "type": "image",
+      "src": "images/img-ad68852febf1.webp",
+      "alt": "01-023.jpg (55K)",
+      "caption": "",
+      "id": "the-adventures-of-tom-sawyer-001-p0090"
+    },
+    {
+      "type": "p",
+      "text": "Another pause, and more eying and sidling around each other. Presently they were shoulder to shoulder. Tom said:",
+      "id": "the-adventures-of-tom-sawyer-001-p0091"
+    },
+    {
+      "type": "p",
+      "text": "“Get away from here!”",
+      "id": "the-adventures-of-tom-sawyer-001-p0092"
+    },
+    {
+      "type": "p",
+      "text": "“Go away yourself!”",
+      "id": "the-adventures-of-tom-sawyer-001-p0093"
+    },
+    {
+      "type": "p",
+      "text": "“I won’t.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0094"
+    },
+    {
+      "type": "p",
+      "text": "“I won’t either.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0095"
+    },
+    {
+      "type": "p",
+      "text": "So they stood, each with a foot placed at an angle as a brace, and both shoving with might and main, and glowering at each other with hate. But neither could get an advantage. After struggling till both were hot and flushed, each relaxed his strain with watchful caution, and Tom said:",
+      "id": "the-adventures-of-tom-sawyer-001-p0096"
+    },
+    {
+      "type": "p",
+      "text": "“You’re a coward and a pup. I’ll tell my big brother on you, and he can thrash you with his little finger, and I’ll make him do it, too.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0097"
+    },
+    {
+      "type": "p",
+      "text": "“What do I care for your big brother? I’ve got a brother that’s bigger than he is—and what’s more, he can throw him over that fence, too.” [Both brothers were imaginary.]",
+      "id": "the-adventures-of-tom-sawyer-001-p0098"
+    },
+    {
+      "type": "p",
+      "text": "“That’s a lie.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0099"
+    },
+    {
+      "type": "p",
+      "text": "“Your saying so don’t make it so.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0100"
+    },
+    {
+      "type": "p",
+      "text": "Tom drew a line in the dust with his big toe, and said:",
+      "id": "the-adventures-of-tom-sawyer-001-p0101"
+    },
+    {
+      "type": "p",
+      "text": "“I dare you to step over that, and I’ll lick you till you can’t stand up. Anybody that’ll take a dare will steal sheep.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0102"
+    },
+    {
+      "type": "p",
+      "text": "The new boy stepped over promptly, and said:",
+      "id": "the-adventures-of-tom-sawyer-001-p0103"
+    },
+    {
+      "type": "p",
+      "text": "“Now you said you’d do it, now let’s see you do it.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0104"
+    },
+    {
+      "type": "p",
+      "text": "“Don’t you crowd me now; you better look out.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0105"
+    },
+    {
+      "type": "p",
+      "text": "“Well, you said you’d do it—why don’t you do it?”",
+      "id": "the-adventures-of-tom-sawyer-001-p0106"
+    },
+    {
+      "type": "p",
+      "text": "“By jingo! for two cents I will do it.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0107"
+    },
+    {
+      "type": "p",
+      "text": "The new boy took two broad coppers out of his pocket and held them out with derision. Tom struck them to the ground. In an instant both boys were rolling and tumbling in the dirt, gripped together like cats; and for the space of a minute they tugged and tore at each other’s hair and clothes, punched and scratched each other’s nose, and covered themselves with dust and glory. Presently the confusion took form, and through the fog of battle Tom appeared, seated astride the new boy, and pounding him with his fists. “Holler ’nuff!” said he.",
+      "id": "the-adventures-of-tom-sawyer-001-p0108"
+    },
+    {
+      "type": "p",
+      "text": "The boy only struggled to free himself. He was crying—mainly from rage.",
+      "id": "the-adventures-of-tom-sawyer-001-p0109"
+    },
+    {
+      "type": "p",
+      "text": "“Holler ’nuff!”—and the pounding went on.",
+      "id": "the-adventures-of-tom-sawyer-001-p0110"
+    },
+    {
+      "type": "p",
+      "text": "At last the stranger got out a smothered “’Nuff!” and Tom let him up and said:",
+      "id": "the-adventures-of-tom-sawyer-001-p0111"
+    },
+    {
+      "type": "p",
+      "text": "“Now that’ll learn you. Better look out who you’re fooling with next time.”",
+      "id": "the-adventures-of-tom-sawyer-001-p0112"
+    },
+    {
+      "type": "p",
+      "text": "The new boy went off brushing the dust from his clothes, sobbing, snuffling, and occasionally looking back and shaking his head and threatening what he would do to Tom the “next time he caught him out.” To which Tom responded with jeers, and started off in high feather, and as soon as his back was turned the new boy snatched up a stone, threw it and hit him between the shoulders and then turned tail and ran like an antelope. Tom chased the traitor home, and thus found out where he lived. He then held a position at the gate for some time, daring the enemy to come outside, but the enemy only made faces at him through the window and declined. At last the enemy’s mother appeared, and called Tom a bad, vicious, vulgar child, and ordered him away. So he went away; but he said he “’lowed” to “lay” for that boy.",
+      "id": "the-adventures-of-tom-sawyer-001-p0113"
+    },
+    {
+      "type": "image",
+      "src": "images/img-7957532fe8b5.webp",
+      "alt": "01-025.jpg (55K)",
+      "caption": "",
+      "id": "the-adventures-of-tom-sawyer-001-p0114"
+    },
+    {
+      "type": "p",
+      "text": "He got home pretty late that night, and when he climbed cautiously in at the window, he uncovered an ambuscade, in the person of his aunt; and when she saw the state his clothes were in her resolution to turn his Saturday holiday into captivity at hard labor became adamantine in its firmness.",
+      "id": "the-adventures-of-tom-sawyer-001-p0115"
+    }
+  ]
+}

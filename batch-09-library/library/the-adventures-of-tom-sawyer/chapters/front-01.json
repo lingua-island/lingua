@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "bookId": "the-adventures-of-tom-sawyer",
+  "chapterId": "front-01",
+  "order": 1,
+  "group": "front",
+  "type": "preface",
+  "title": "PREFACE",
+  "wordCount": 161,
+  "paragraphCount": 5,
+  "blockCount": 5,
+  "sourceFile": "OEBPS/4181023443023872616_74-h-3.htm.xhtml",
+  "sourceAnchor": "pgepubid00003",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Most of the adventures recorded in this book really occurred; one or two were experiences of my own, the rest those of boys who were schoolmates of mine. Huck Finn is drawn from life; Tom Sawyer also, but not from an individual—he is a combination of the characteristics of three boys whom I knew, and therefore belongs to the composite order of architecture.",
+      "id": "the-adventures-of-tom-sawyer-front-01-p0001"
+    },
+    {
+      "type": "p",
+      "text": "The odd superstitions touched upon were all prevalent among children and slaves in the West at the period of this story—that is to say, thirty or forty years ago.",
+      "id": "the-adventures-of-tom-sawyer-front-01-p0002"
+    },
+    {
+      "type": "p",
+      "text": "Although my book is intended mainly for the entertainment of boys and girls, I hope it will not be shunned by men and women on that account, for part of my plan has been to try to pleasantly remind adults of what they once were themselves, and of how they felt and thought and talked, and what queer enterprises they sometimes engaged in.",
+      "id": "the-adventures-of-tom-sawyer-front-01-p0003"
+    },
+    {
+      "type": "p",
+      "text": "THE AUTHOR.",
+      "id": "the-adventures-of-tom-sawyer-front-01-p0004"
+    },
+    {
+      "type": "p",
+      "text": "HARTFORD, 1876.",
+      "id": "the-adventures-of-tom-sawyer-front-01-p0005"
+    }
+  ]
+}

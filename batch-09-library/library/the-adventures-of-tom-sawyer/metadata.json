@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "the-adventures-of-tom-sawyer",
+  "order": 10,
+  "title": "The Adventures of Tom Sawyer",
+  "titleZh": "汤姆·索亚历险记",
+  "author": "Mark Twain",
+  "authorZh": "马克·吐温",
+  "translator": "",
+  "description": "刷篱笆、逃学、当海盗、参加自己的葬礼，还在山洞里撞见一桩谋杀案——密西西比河畔的汤姆·索亚把童年过成了冒险。完整三十五章，保留原书插图。",
+  "language": "en",
+  "level": "A2–B2 · 冒险经典",
+  "tags": [
+    "冒险",
+    "成长",
+    "美国文学"
+  ],
+  "cover": "cover.webp",
+  "coverNote": "词屿 Lingua 原创排版封面（未使用来源 edition 的封面图，避免第三方封面版权问题）。",
+  "source": {
+    "provider": "Project Gutenberg",
+    "providerUrl": "https://www.gutenberg.org/ebooks/74",
+    "repoUrl": "",
+    "edition": "Project Gutenberg eBook #74 · ePub3 with images",
+    "editionDate": "2004-07-01",
+    "identifier": "http://www.gutenberg.org/74",
+    "rights": "Public domain in the USA.",
+    "readingOrder": "EPUB OPF spine + EPUB nav/NCX 目录（非文件名排序）",
+    "sourceSpineDocuments": 41,
+    "sourceTocEntries": 40,
+    "excludedDocuments": [
+      {
+        "file": "OEBPS/wrap0000.xhtml",
+        "reason": "封面包装页（原创封面由词屿生成）"
+      },
+      {
+        "file": "OEBPS/4181023443023872616_74-h-0.htm.xhtml",
+        "reason": "Project Gutenberg 文件头（来源与许可信息已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/4181023443023872616_74-h-1.htm.xhtml",
+        "reason": "目录/插图目录/索引页（CONTENTS），不属原著正文"
+      },
+      {
+        "file": "OEBPS/4181023443023872616_74-h-2.htm.xhtml",
+        "reason": "目录/插图目录/索引页（ILLUSTRATIONS），不属原著正文"
+      },
+      {
+        "file": "OEBPS/4181023443023872616_74-h-39.htm.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      }
+    ],
+    "gutenbergId": 74
+  },
+  "license": {
+    "status": "public-domain-us",
+    "publicDomain": true,
+    "distribution": "public",
+    "summary": "Project Gutenberg 标注为美国公版（Public domain in the USA）。按 Project Gutenberg License 使用，保留 eBook 编号、来源链接与许可说明；其他国家和地区请自行确认当地法律。",
+    "sourceText": "Public domain in the USA.",
+    "editorialContributions": "Project Gutenberg 数字化整理；词屿 Lingua 仅做章节结构提取与排版展示，不改写原文。",
+    "licenseUrl": "https://www.gutenberg.org/policy/license.html",
+    "provider": "Project Gutenberg",
+    "providerUrl": "https://www.gutenberg.org/ebooks/74",
+    "edition": "Project Gutenberg eBook #74 · ePub3 with images",
+    "editionDate": "2004-07-01",
+    "identifier": "http://www.gutenberg.org/74",
+    "attribution": "Project Gutenberg eBook #74 (https://www.gutenberg.org/ebooks/74); by Mark Twain."
+  },
+  "illustrations": "正文插图取自 Project Gutenberg eBook（原书公版插图，保留原图内容并转为 WebP 优化显示）。",
+  "translation": {
+    "included": false,
+    "coverage": 0,
+    "note": "公开书库仅收录英文原著完整版，不包含任何现代中文出版社的受版权保护译文；translations/ 目录预留给后续经确认授权的译文。"
+  },
+  "counts": {
+    "chapters": 35,
+    "extras": 1,
+    "totalSections": 36,
+    "words": 70684,
+    "paragraphs": 1863,
+    "blocks": 2024,
+    "images": 161,
+    "contentWords": 70523,
+    "contentParagraphs": 1858,
+    "contentBlocks": 2019,
+    "contentImages": 161,
+    "extraWords": 161,
+    "extraParagraphs": 5,
+    "extraBlocks": 5,
+    "extraImages": 0
+  },
+  "stats": {
+    "expectedChapters": 35,
+    "missingChapters": [],
+    "anomalies": [],
+    "warnings": []
+  },
+  "importedAt": "2026-12-31T03:28:07.488Z",
+  "importerVersion": "1.0.0"
+}

@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 1,
+  "bookId": "the-adventures-of-tom-sawyer",
+  "chapterId": "030",
+  "order": 31,
+  "group": "chapter",
+  "type": "chapter",
+  "title": "CHAPTER XXX",
+  "wordCount": 3052,
+  "paragraphCount": 81,
+  "blockCount": 88,
+  "sourceFile": "OEBPS/4181023443023872616_74-h-33.htm.xhtml",
+  "sourceAnchor": "pgepubid00033",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "images/img-964122c3c76f.webp",
+      "alt": "30-226.jpg (183K)",
+      "caption": "",
+      "id": "the-adventures-of-tom-sawyer-030-p0001"
+    },
+    {
+      "type": "p",
+      "text": "As the earliest suspicion of dawn appeared on Sunday morning, Huck came groping up the hill and rapped gently at the old Welshman’s door. The inmates were asleep, but it was a sleep that was set on a hair-trigger, on account of the exciting episode of the night. A call came from a window:",
+      "id": "the-adventures-of-tom-sawyer-030-p0002"
+    },
+    {
+      "type": "p",
+      "text": "“Who’s there!”",
+      "id": "the-adventures-of-tom-sawyer-030-p0003"
+    },
+    {
+      "type": "p",
+      "text": "Huck’s scared voice answered in a low tone:",
+      "id": "the-adventures-of-tom-sawyer-030-p0004"
+    },
+    {
+      "type": "p",
+      "text": "“Please let me in! It’s only Huck Finn!”",
+      "id": "the-adventures-of-tom-sawyer-030-p0005"
+    },
+    {
+      "type": "p",
+      "text": "“It’s a name that can open this door night or day, lad!—and welcome!”",
+      "id": "the-adventures-of-tom-sawyer-030-p0006"
+    },
+    {
+      "type": "p",
+      "text": "These were strange words to the vagabond boy’s ears, and the pleasantest he had ever heard. He could not recollect that the closing word had ever been applied in his case before. The door was quickly unlocked, and he entered. Huck was given a seat and the old man and his brace of tall sons speedily dressed themselves.",
+      "id": "the-adventures-of-tom-sawyer-030-p0007"
+    },
+    {
+      "type": "p",
+      "text": "“Now, my boy, I hope you’re good and hungry, because breakfast will be ready as soon as the sun’s up, and we’ll have a piping hot one, too—make yourself easy about that! I and the boys hoped you’d turn up and stop here last night.”",
+      "id": "the-adventures-of-tom-sawyer-030-p0008"
+    },
+    {
+      "type": "p",
+      "text": "“I was awful scared,” said Huck, “and I run. I took out when the pistols went off, and I didn’t stop for three mile. I’ve come now becuz I wanted to know about it, you know; and I come before daylight becuz I didn’t want to run across them devils, even if they was dead.”",
+      "id": "the-adventures-of-tom-sawyer-030-p0009"
+    },
+    {
+      "type": "p",
+      "text": "“Well, poor chap, you do look as if you’d had a hard night of it—but there’s a bed here for you when you’ve had your breakfast. No, they ain’t dead, lad—we are sorry enough for that. You see we knew right where to put our hands on them, by your description; so we crept along on tiptoe till we got within fifteen feet of them—dark as a cellar that sumach path was—and just then I found I was going to sneeze. It was the meanest kind of luck! I tried to keep it back, but no use—’twas bound to come, and it did come! I was in the lead with my pistol raised, and when the sneeze started those scoundrels a-rustling to get out of the path, I sung out, ‘Fire boys!’ and blazed away at the place where the rustling was. So did the boys. But they were off in a jiffy, those villains, and we after them, down through the woods. I judge we never touched them. They fired a shot apiece as they started, but their bullets whizzed by and didn’t do us any harm. As soon as we lost the sound of their feet we quit chasing, and went down and stirred up the constables. They got a posse together, and went off to guard the river bank, and as soon as it is light the sheriff and a gang are going to beat up the woods. My boys will be with them presently. I wish we had some sort of description of those rascals—’twould help a good deal. But you couldn’t see what they were like, in the dark, lad, I suppose?”",
+      "id": "the-adventures-of-tom-sawyer-030-p0010"
+    },
+    {
+      "type": "image",
+      "src": "images/img-4fc1f90f76b1.webp",
+      "alt": "30-227.jpg (48K)",
+      "caption": "",
+      "id": "the-adventures-of-tom-sawyer-030-p0011"
+    },
+    {
+      "type": "p",
+      "text": "“Oh yes; I saw them downtown and follered them.”",
+      "id": "the-adventures-of-tom-sawyer-030-p0012"
+    },
+    {
+      "type": "p",
+      "text": "“Splendid! Describe them—describe them, my boy!”",
+      "id": "the-adventures-of-tom-sawyer-030-p0013"
+    },
+    {
+      "type": "p",
+      "text": "“One’s the old deaf and dumb Spaniard that’s ben around here once or twice, and t’other’s a mean-looking, ragged—”",
+      "id": "the-adventures-of-tom-sawyer-030-p0014"
+    },
+    {
+      "type": "p",
+      "text": "“That’s enough, lad, we know the men! Happened on them in the woods back of the widow’s one day, and they slunk away. Off with you, boys, and tell the sheriff—get your breakfast tomorrow morning!”",
+      "id": "the-adventures-of-tom-sawyer-030-p0015"
+    },
+    {
+      "type": "p",
+      "text": "The Welshman’s sons departed at once. As they were leaving the room Huck sprang up and exclaimed:",
+      "id": "the-adventures-of-tom-sawyer-030-p0016"
+    },
+    {
+      "type": "p",
+      "text": "“Oh, please don’t tell anybody it was me that blowed on them! Oh, please!”",
+      "id": "the-adventures-of-tom-sawyer-030-p0017"
+    },
+    {
+      "type": "p",
+      "text": "“All right if you say it, Huck, but you ought to have the credit of what you did.”",
+      "id": "the-adventures-of-tom-sawyer-030-p0018"
+    },
+    {
+      "type": "p",
+      "text": "“Oh no, no! Please don’t tell!”",
+      "id": "the-adventures-of-tom-sawyer-030-p0019"
+    },
+    {
+      "type": "p",
+      "text": "When the young men were gone, the old Welshman said:",
+      "id": "the-adventures-of-tom-sawyer-030-p0020"
+    },
+    {
+      "type": "p",
+      "text": "“They won’t tell—and I won’t. But why don’t you want it known?”",
+      "id": "the-adventures-of-tom-sawyer-030-p0021"
+    },
+    {
+      "type": "p",
+      "text": "Huck would not explain, further than to say that he already knew too much about one of those men and would not have the man know that he knew anything against him for the whole world—he would be killed for knowing it, sure.",
+      "id": "the-adventures-of-tom-sawyer-030-p0022"
+    },
+    {
+      "type": "p",
+      "text": "The old man promised secrecy once more, and said:",
+      "id": "the-adventures-of-tom-sawyer-030-p0023"
+    },
+    {
+      "type": "p",
+      "text": "“How did you come to follow these fellows, lad? Were they looking suspicious?”",
+      "id": "the-adventures-of-tom-sawyer-030-p0024"
+    },
+    {
+      "type": "p",
+      "text": "Huck was silent while he framed a duly cautious reply. Then he said:",
+      "id": "the-adventures-of-tom-sawyer-030-p0025"
+    },
+    {
+      "type": "p",
+      "text": "“Well, you see, I’m a kind of a hard lot,—least everybody says so, and I don’t see nothing agin it—and sometimes I can’t sleep much, on account of thinking about it and sort of trying to strike out a new way of doing. That was the way of it last night. I couldn’t sleep, and so I come along upstreet ’bout midnight, a-turning it all over, and when I got to that old shackly brick store by the Temperance Tavern, I backed up agin the wall to have another think. Well, just then along comes these two chaps slipping along close by me, with something under their arm, and I reckoned they’d stole it. One was a-smoking, and t’other one wanted a light; so they stopped right before me and the cigars lit up their faces and I see that the big one was the deaf and dumb Spaniard, by his white whiskers and the patch on his eye, and t’other one was a rusty, ragged-looking devil.”",
+      "id": "the-adventures-of-tom-sawyer-030-p0026"
+    },
+    {
+      "type": "p",
+      "text": "“Could you see the rags by the light of the cigars?”",
+      "id": "the-adventures-of-tom-sawyer-030-p0027"
+    },
+    {
+      "type": "p",
+      "text": "This staggered Huck for a moment. Then he said:",
+      "id": "the-adventures-of-tom-sawyer-030-p0028"
+    },
+    {
+      "type": "image",
+      "src": "images/img-24a713e911ed.webp",
+      "alt": "30-229.jpg (55K)",
+      "caption": "",
+      "id": "the-adventures-of-tom-sawyer-030-p0029"
+    },
+    {
+      "type": "p",
+      "text": "“Well, I don’t know—but somehow it seems as if I did.”",
+      "id": "the-adventures-of-tom-sawyer-030-p0030"
+    },
+    {
+      "type": "p",
+      "text": "“Then they went on, and you—”",
+      "id": "the-adventures-of-tom-sawyer-030-p0031"
+    },
+    {
+      "type": "p",
+      "text": "“Follered ’em—yes. That was it. I wanted to see what was up—they sneaked along so. I dogged ’em to the widder’s stile, and stood in the dark and heard the ragged one beg for the widder, and the Spaniard swear he’d spile her looks just as I told you and your two—”",
+      "id": "the-adventures-of-tom-sawyer-030-p0032"
+    },
+    {
+      "type": "p",
+      "text": "“What! The deaf and dumb man said all that!”",
+      "id": "the-adventures-of-tom-sawyer-030-p0033"
+    },
+    {
+      "type": "p",
+      "text": "Huck had made another terrible mistake! He was trying his best to keep the old man from getting the faintest hint of who the Spaniard might be, and yet his tongue seemed determined to get him into trouble in spite of all he could do. He made several efforts to creep out of his scrape, but the old man’s eye was upon him and he made blunder after blunder. Presently the Welshman said:",
+      "id": "the-adventures-of-tom-sawyer-030-p0034"
+    },
+    {
+      "type": "p",
+      "text": "“My boy, don’t be afraid of me. I wouldn’t hurt a hair of your head for all the world. No—I’d protect you—I’d protect you. This Spaniard is not deaf and dumb; you’ve let that slip without intending it; you can’t cover that up now. You know something about that Spaniard that you want to keep dark. Now trust me—tell me what it is, and trust me—I won’t betray you.”",
+      "id": "the-adventures-of-tom-sawyer-030-p0035"
+    },
+    {
+      "type": "p",
+      "text": "Huck looked into the old man’s honest eyes a moment, then bent over and whispered in his ear:",
+      "id": "the-adventures-of-tom-sawyer-030-p0036"
+    },
+    {
+      "type": "p",
+      "text": "“’Tain’t a Spaniard—it’s Injun Joe!”",
+      "id": "the-adventures-of-tom-sawyer-030-p0037"
+    },
+    {
+      "type": "p",
+      "text": "The Welshman almost jumped out of his chair. In a moment he said:",
+      "id": "the-adventures-of-tom-sawyer-030-p0038"
+    },
+    {
+      "type": "p",
+      "text": "“It’s all plain enough, now. When you talked about notching ears and slitting noses I judged that that was your own embellishment, because white men don’t take that sort of revenge. But an Injun! That’s a different matter altogether.”",
+      "id": "the-adventures-of-tom-sawyer-030-p0039"
+    },
+    {
+      "type": "p",
+      "text": "During breakfast the talk went on, and in the course of it the old man said that the last thing which he and his sons had done, before going to bed, was to get a lantern and examine the stile and its vicinity for marks of blood. They found none, but captured a bulky bundle of—",
+      "id": "the-adventures-of-tom-sawyer-030-p0040"
+    },
+    {
+      "type": "p",
+      "text": "“Of what?”",
+      "id": "the-adventures-of-tom-sawyer-030-p0041"
+    },
+    {
+      "type": "p",
+      "text": "If the words had been lightning they could not have leaped with a more stunning suddenness from Huck’s blanched lips. His eyes were staring wide, now, and his breath suspended—waiting for the answer. The Welshman started—stared in return—three seconds—five seconds—ten—then replied:",
+      "id": "the-adventures-of-tom-sawyer-030-p0042"
+    },
+    {
+      "type": "p",
+      "text": "“Of burglar’s tools. Why, what’s the matter with you?”",
+      "id": "the-adventures-of-tom-sawyer-030-p0043"
+    },
+    {
+      "type": "p",
+      "text": "Huck sank back, panting gently, but deeply, unutterably grateful. The Welshman eyed him gravely, curiously—and presently said:",
+      "id": "the-adventures-of-tom-sawyer-030-p0044"
+    },
+    {
+      "type": "p",
+      "text": "“Yes, burglar’s tools. That appears to relieve you a good deal. But what did give you that turn? What were you expecting we’d found?”",
+      "id": "the-adventures-of-tom-sawyer-030-p0045"
+    },
+    {
+      "type": "p",
+      "text": "Huck was in a close place—the inquiring eye was upon him—he would have given anything for material for a plausible answer—nothing suggested itself—the inquiring eye was boring deeper and deeper—a senseless reply offered—there was no time to weigh it, so at a venture he uttered it—feebly:",
+      "id": "the-adventures-of-tom-sawyer-030-p0046"
+    },
+    {
+      "type": "p",
+      "text": "“Sunday-school books, maybe.”",
+      "id": "the-adventures-of-tom-sawyer-030-p0047"
+    },
+    {
+      "type": "p",
+      "text": "Poor Huck was too distressed to smile, but the old man laughed loud and joyously, shook up the details of his anatomy from head to foot, and ended by saying that such a laugh was money in a man’s pocket, because it cut down the doctor’s bill like everything. Then he added:",
+      "id": "the-adventures-of-tom-sawyer-030-p0048"
+    },
+    {
+      "type": "p",
+      "text": "“Poor old chap, you’re white and jaded—you ain’t well a bit—no wonder you’re a little flighty and off your balance. But you’ll come out of it. Rest and sleep will fetch you out all right, I hope.”",
+      "id": "the-adventures-of-tom-sawyer-030-p0049"
+    },
+    {
+      "type": "p",
+      "text": "Huck was irritated to think he had been such a goose and betrayed such a suspicious excitement, for he had dropped the idea that the parcel brought from the tavern was the treasure, as soon as he had heard the talk at the widow’s stile. He had only thought it was not the treasure, however—he had not known that it wasn’t—and so the suggestion of a captured bundle was too much for his self-possession. But on the whole he felt glad the little episode had happened, for now he knew beyond all question that that bundle was not the bundle, and so his mind was at rest and exceedingly comfortable. In fact, everything seemed to be drifting just in the right direction, now; the treasure must be still in No. 2, the men would be captured and jailed that day, and he and Tom could seize the gold that night without any trouble or any fear of interruption.",
+      "id": "the-adventures-of-tom-sawyer-030-p0050"
+    },
+    {
+      "type": "p",
+      "text": "Just as breakfast was completed there was a knock at the door. Huck jumped for a hiding-place, for he had no mind to be connected even remotely with the late event. The Welshman admitted several ladies and gentlemen, among them the Widow Douglas, and noticed that groups of citizens were climbing up the hill—to stare at the stile. So the news had spread. The Welshman had to tell the story of the night to the visitors. The widow’s gratitude for her preservation was outspoken.",
+      "id": "the-adventures-of-tom-sawyer-030-p0051"
+    },
+    {
+      "type": "p",
+      "text": "“Don’t say a word about it, madam. There’s another that you’re more beholden to than you are to me and my boys, maybe, but he don’t allow me to tell his name. We wouldn’t have been there but for him.”",
+      "id": "the-adventures-of-tom-sawyer-030-p0052"
+    },
+    {
+      "type": "p",
+      "text": "Of course this excited a curiosity so vast that it almost belittled the main matter—but the Welshman allowed it to eat into the vitals of his visitors, and through them be transmitted to the whole town, for he refused to part with his secret. When all else had been learned, the widow said:",
+      "id": "the-adventures-of-tom-sawyer-030-p0053"
+    },
+    {
+      "type": "p",
+      "text": "“I went to sleep reading in bed and slept straight through all that noise. Why didn’t you come and wake me?”",
+      "id": "the-adventures-of-tom-sawyer-030-p0054"
+    },
+    {
+      "type": "p",
+      "text": "“We judged it warn’t worth while. Those fellows warn’t likely to come again—they hadn’t any tools left to work with, and what was the use of waking you up and scaring you to death? My three negro men stood guard at your house all the rest of the night. They’ve just come back.”",
+      "id": "the-adventures-of-tom-sawyer-030-p0055"
+    },
+    {
+      "type": "p",
+      "text": "More visitors came, and the story had to be told and retold for a couple of hours more.",
+      "id": "the-adventures-of-tom-sawyer-030-p0056"
+    },
+    {
+      "type": "p",
+      "text": "There was no Sabbath-school during day-school vacation, but everybody was early at church. The stirring event was well canvassed. News came that not a sign of the two villains had been yet discovered. When the sermon was finished, Judge Thatcher’s wife dropped alongside of Mrs. Harper as she moved down the aisle with the crowd and said:",
+      "id": "the-adventures-of-tom-sawyer-030-p0057"
+    },
+    {
+      "type": "p",
+      "text": "“Is my Becky going to sleep all day? I just expected she would be tired to death.”",
+      "id": "the-adventures-of-tom-sawyer-030-p0058"
+    },
+    {
+      "type": "p",
+      "text": "“Your Becky?”",
+      "id": "the-adventures-of-tom-sawyer-030-p0059"
+    },
+    {
+      "type": "p",
+      "text": "“Yes,” with a startled look—“didn’t she stay with you last night?”",
+      "id": "the-adventures-of-tom-sawyer-030-p0060"
+    },
+    {
+      "type": "image",
+      "src": "images/img-d62a7207b64d.webp",
+      "alt": "30-232.jpg (59K)",
+      "caption": "",
+      "id": "the-adventures-of-tom-sawyer-030-p0061"
+    },
+    {
+      "type": "p",
+      "text": "“Why, no.”",
+      "id": "the-adventures-of-tom-sawyer-030-p0062"
+    },
+    {
+      "type": "p",
+      "text": "Mrs. Thatcher turned pale, and sank into a pew, just as Aunt Polly, talking briskly with a friend, passed by. Aunt Polly said:",
+      "id": "the-adventures-of-tom-sawyer-030-p0063"
+    },
+    {
+      "type": "p",
+      "text": "“Goodmorning, Mrs. Thatcher. Goodmorning, Mrs. Harper. I’ve got a boy that’s turned up missing. I reckon my Tom stayed at your house last night—one of you. And now he’s afraid to come to church. I’ve got to settle with him.”",
+      "id": "the-adventures-of-tom-sawyer-030-p0064"
+    },
+    {
+      "type": "p",
+      "text": "Mrs. Thatcher shook her head feebly and turned paler than ever.",
+      "id": "the-adventures-of-tom-sawyer-030-p0065"
+    },
+    {
+      "type": "p",
+      "text": "“He didn’t stay with us,” said Mrs. Harper, beginning to look uneasy. A marked anxiety came into Aunt Polly’s face.",
+      "id": "the-adventures-of-tom-sawyer-030-p0066"
+    },
+    {
+      "type": "p",
+      "text": "“Joe Harper, have you seen my Tom this morning?”",
+      "id": "the-adventures-of-tom-sawyer-030-p0067"
+    },
+    {
+      "type": "p",
+      "text": "“No’m.”",
+      "id": "the-adventures-of-tom-sawyer-030-p0068"
+    },
+    {
+      "type": "p",
+      "text": "“When did you see him last?”",
+      "id": "the-adventures-of-tom-sawyer-030-p0069"
+    },
+    {
+      "type": "p",
+      "text": "Joe tried to remember, but was not sure he could say. The people had stopped moving out of church. Whispers passed along, and a boding uneasiness took possession of every countenance. Children were anxiously questioned, and young teachers. They all said they had not noticed whether Tom and Becky were on board the ferryboat on the homeward trip; it was dark; no one thought of inquiring if any one was missing. One young man finally blurted out his fear that they were still in the cave! Mrs. Thatcher swooned away. Aunt Polly fell to crying and wringing her hands.",
+      "id": "the-adventures-of-tom-sawyer-030-p0070"
+    },
+    {
+      "type": "p",
+      "text": "The alarm swept from lip to lip, from group to group, from street to street, and within five minutes the bells were wildly clanging and the whole town was up! The Cardiff Hill episode sank into instant insignificance, the burglars were forgotten, horses were saddled, skiffs were manned, the ferryboat ordered out, and before the horror was half an hour old, two hundred men were pouring down highroad and river toward the cave.",
+      "id": "the-adventures-of-tom-sawyer-030-p0071"
+    },
+    {
+      "type": "image",
+      "src": "images/img-f4e1d13ccd3a.webp",
+      "alt": "30-233.jpg (93K)",
+      "caption": "",
+      "id": "the-adventures-of-tom-sawyer-030-p0072"
+    },
+    {
+      "type": "p",
+      "text": "All the long afternoon the village seemed empty and dead. Many women visited Aunt Polly and Mrs. Thatcher and tried to comfort them. They cried with them, too, and that was still better than words. All the tedious night the town waited for news; but when the morning dawned at last, all the word that came was, “Send more candles—and send food.” Mrs. Thatcher was almost crazed; and Aunt Polly, also. Judge Thatcher sent messages of hope and encouragement from the cave, but they conveyed no real cheer.",
+      "id": "the-adventures-of-tom-sawyer-030-p0073"
+    },
+    {
+      "type": "p",
+      "text": "The old Welshman came home toward daylight, spattered with candle-grease, smeared with clay, and almost worn out. He found Huck still in the bed that had been provided for him, and delirious with fever. The physicians were all at the cave, so the Widow Douglas came and took charge of the patient. She said she would do her best by him, because, whether he was good, bad, or indifferent, he was the Lord’s, and nothing that was the Lord’s was a thing to be neglected. The Welshman said Huck had good spots in him, and the widow said:",
+      "id": "the-adventures-of-tom-sawyer-030-p0074"
+    },
+    {
+      "type": "p",
+      "text": "“You can depend on it. That’s the Lord’s mark. He don’t leave it off. He never does. Puts it somewhere on every creature that comes from his hands.”",
+      "id": "the-adventures-of-tom-sawyer-030-p0075"
+    },
+    {
+      "type": "p",
+      "text": "Early in the forenoon parties of jaded men began to straggle into the village, but the strongest of the citizens continued searching. All the news that could be gained was that remotenesses of the cavern were being ransacked that had never been visited before; that every corner and crevice was going to be thoroughly searched; that wherever one wandered through the maze of passages, lights were to be seen flitting hither and thither in the distance, and shoutings and pistol-shots sent their hollow reverberations to the ear down the sombre aisles. In one place, far from the section usually traversed by tourists, the names “BECKY & TOM” had been found traced upon the rocky wall with candle-smoke, and near at hand a grease-soiled bit of ribbon. Mrs. Thatcher recognized the ribbon and cried over it. She said it was the last relic she should ever have of her child; and that no other memorial of her could ever be so precious, because this one parted latest from the living body before the awful death came. Some said that now and then, in the cave, a far-away speck of light would glimmer, and then a glorious shout would burst forth and a score of men go trooping down the echoing aisle—and then a sickening disappointment always followed; the children were not there; it was only a searcher’s light.",
+      "id": "the-adventures-of-tom-sawyer-030-p0076"
+    },
+    {
+      "type": "image",
+      "src": "images/img-ccadcc10d69b.webp",
+      "alt": "30-234.jpg (53K)",
+      "caption": "",
+      "id": "the-adventures-of-tom-sawyer-030-p0077"
+    },
+    {
+      "type": "p",
+      "text": "Three dreadful days and nights dragged their tedious hours along, and the village sank into a hopeless stupor. No one had heart for anything. The accidental discovery, just made, that the proprietor of the Temperance Tavern kept liquor on his premises, scarcely fluttered the public pulse, tremendous as the fact was. In a lucid interval, Huck feebly led up to the subject of taverns, and finally asked—dimly dreading the worst—if anything had been discovered at the Temperance Tavern since he had been ill.",
+      "id": "the-adventures-of-tom-sawyer-030-p0078"
+    },
+    {
+      "type": "p",
+      "text": "“Yes,” said the widow.",
+      "id": "the-adventures-of-tom-sawyer-030-p0079"
+    },
+    {
+      "type": "p",
+      "text": "Huck started up in bed, wild-eyed:",
+      "id": "the-adventures-of-tom-sawyer-030-p0080"
+    },
+    {
+      "type": "p",
+      "text": "“What? What was it?”",
+      "id": "the-adventures-of-tom-sawyer-030-p0081"
+    },
+    {
+      "type": "p",
+      "text": "“Liquor!—and the place has been shut up. Lie down, child—what a turn you did give me!”",
+      "id": "the-adventures-of-tom-sawyer-030-p0082"
+    },
+    {
+      "type": "p",
+      "text": "“Only tell me just one thing—only just one—please! Was it Tom Sawyer that found it?”",
+      "id": "the-adventures-of-tom-sawyer-030-p0083"
+    },
+    {
+      "type": "image",
+      "src": "images/img-74b82e8cdc8c.webp",
+      "alt": "30-235.jpg (58K)",
+      "caption": "",
+      "id": "the-adventures-of-tom-sawyer-030-p0084"
+    },
+    {
+      "type": "p",
+      "text": "The widow burst into tears. “Hush, hush, child, hush! I’ve told you before, you must not talk. You are very, very sick!”",
+      "id": "the-adventures-of-tom-sawyer-030-p0085"
+    },
+    {
+      "type": "p",
+      "text": "Then nothing but liquor had been found; there would have been a great powwow if it had been the gold. So the treasure was gone forever—gone forever! But what could she be crying about? Curious that she should cry.",
+      "id": "the-adventures-of-tom-sawyer-030-p0086"
+    },
+    {
+      "type": "p",
+      "text": "These thoughts worked their dim way through Huck’s mind, and under the weariness they gave him he fell asleep. The widow said to herself:",
+      "id": "the-adventures-of-tom-sawyer-030-p0087"
+    },
+    {
+      "type": "p",
+      "text": "“There—he’s asleep, poor wreck. Tom Sawyer find it! Pity but somebody could find Tom Sawyer! Ah, there ain’t many left, now, that’s got hope enough, or strength enough, either, to go on searching.”",
+      "id": "the-adventures-of-tom-sawyer-030-p0088"
+    }
+  ]
+}
