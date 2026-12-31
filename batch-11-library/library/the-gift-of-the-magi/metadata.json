@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "the-gift-of-the-magi",
+  "order": 6,
+  "title": "The Gift of the Magi",
+  "titleZh": "麦琪的礼物",
+  "author": "O. Henry",
+  "authorZh": "欧·亨利",
+  "translator": "",
+  "description": "德拉与吉姆只有一块八毛七分钱，却都想在圣诞前夜送出最好的礼物。欧·亨利最著名的短篇，完整保留原文，从第一句读到最后一句。",
+  "language": "en",
+  "level": "A2–B1 · 短篇经典",
+  "tags": [
+    "短篇",
+    "美国文学",
+    "温情"
+  ],
+  "cover": "cover.webp",
+  "coverNote": "词屿 Lingua 原创排版封面（未使用来源 edition 的封面图，避免第三方封面版权问题）。",
+  "source": {
+    "provider": "Project Gutenberg",
+    "providerUrl": "https://www.gutenberg.org/ebooks/7256",
+    "repoUrl": "",
+    "edition": "Project Gutenberg eBook #7256 · ePub3 with images",
+    "editionDate": "2005-01-01",
+    "identifier": "http://www.gutenberg.org/7256",
+    "rights": "Public domain in the USA.",
+    "readingOrder": "EPUB OPF spine + EPUB nav/NCX 目录（非文件名排序）",
+    "sourceSpineDocuments": 4,
+    "sourceTocEntries": 2,
+    "excludedDocuments": [
+      {
+        "file": "OEBPS/wrap0000.xhtml",
+        "reason": "封面包装页（原创封面由词屿生成）"
+      },
+      {
+        "file": "OEBPS/552477806298674715_7256-h-0.htm.xhtml",
+        "reason": "Project Gutenberg 文件头（来源与许可信息已保留在 metadata）"
+      },
+      {
+        "file": "OEBPS/552477806298674715_7256-h-2.htm.xhtml",
+        "reason": "Project Gutenberg 文件尾/许可页（许可说明已保留在 metadata）"
+      }
+    ],
+    "gutenbergId": 7256
+  },
+  "license": {
+    "status": "public-domain-us",
+    "publicDomain": true,
+    "distribution": "public",
+    "summary": "Project Gutenberg 标注为美国公版（Public domain in the USA）。按 Project Gutenberg License 使用，保留 eBook 编号、来源链接与许可说明；其他国家和地区请自行确认当地法律。",
+    "sourceText": "Public domain in the USA.",
+    "editorialContributions": "Project Gutenberg 数字化整理；词屿 Lingua 仅做章节结构提取与排版展示，不改写原文。",
+    "licenseUrl": "https://www.gutenberg.org/policy/license.html",
+    "provider": "Project Gutenberg",
+    "providerUrl": "https://www.gutenberg.org/ebooks/7256",
+    "edition": "Project Gutenberg eBook #7256 · ePub3 with images",
+    "editionDate": "2005-01-01",
+    "identifier": "http://www.gutenberg.org/7256",
+    "attribution": "Project Gutenberg eBook #7256 (https://www.gutenberg.org/ebooks/7256); by O. Henry."
+  },
+  "illustrations": "本书正文无插图。",
+  "translation": {
+    "included": false,
+    "coverage": 0,
+    "note": "公开书库仅收录英文原著完整版，不包含任何现代中文出版社的受版权保护译文；translations/ 目录预留给后续经确认授权的译文。"
+  },
+  "counts": {
+    "chapters": 1,
+    "extras": 0,
+    "totalSections": 1,
+    "words": 2073,
+    "paragraphs": 45,
+    "blocks": 45,
+    "images": 0,
+    "contentWords": 2073,
+    "contentParagraphs": 45,
+    "contentBlocks": 45,
+    "contentImages": 0,
+    "extraWords": 0,
+    "extraParagraphs": 0,
+    "extraBlocks": 0,
+    "extraImages": 0
+  },
+  "stats": {
+    "expectedChapters": 1,
+    "missingChapters": [],
+    "anomalies": [],
+    "warnings": []
+  },
+  "importedAt": "2026-12-31T03:27:58.538Z",
+  "importerVersion": "1.0.0"
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "bookId": "the-gift-of-the-magi",
+  "title": "The Gift of the Magi",
+  "titleZh": "麦琪的礼物",
+  "chapterCount": 1,
+  "extraCount": 0,
+  "sections": [
+    {
+      "id": "001",
+      "order": 1,
+      "group": "chapter",
+      "type": "story",
+      "title": "The Gift of the Magi",
+      "wordCount": 2073,
+      "paragraphCount": 45,
+      "blockCount": 45,
+      "imageCount": 0,
+      "file": "chapters/001.json",
+      "sourceFile": "OEBPS/552477806298674715_7256-h-1.htm.xhtml",
+      "sourceAnchor": ""
+    }
+  ]
+}
